@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://c67gagydgwh56"]
+
+[ext_resource type="PackedScene" uid="uid://dydo5w31fpq8q" path="res://scenes/characters/Player.tscn" id="1_pof1r"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ty2qq"]
+size = Vector2(4238, 42)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pof1r"]
+size = Vector2(275.00275, 74.26636)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pof1r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_alkij"]
+size = Vector2(1375.1211, 107.08032)
+
+[node name="LevelTest" type="Node2D" unique_id=1149413414]
+
+[node name="Tanah" type="StaticBody2D" parent="." unique_id=1166164298]
+physics_material_override = SubResource("PhysicsMaterial_pq8s5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tanah" unique_id=906643190]
+position = Vector2(2109, 11)
+shape = SubResource("RectangleShape2D_ty2qq")
+
+[node name="ColorRect" type="ColorRect" parent="Tanah" unique_id=599778298]
+offset_left = -10.0
+offset_top = -9.0
+offset_right = 4230.0
+offset_bottom = 31.0
+color = Color(0.16862746, 0.078431375, 0.03529412, 1)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1325556889]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=837849013]
+position = Vector2(1092.16, 3.2452621)
+rotation = -0.22623244
+scale = Vector2(0.99999976, 0.99999976)
+shape = SubResource("RectangleShape2D_pof1r")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D" unique_id=779276987]
+offset_left = 950.0
+offset_top = 1.9999981
+offset_right = 1226.9141
+offset_bottom = 122.536804
+rotation = -0.22543669
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1371583994]
+physics_material_override = SubResource("PhysicsMaterial_pof1r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1075590850]
+position = Vector2(2551.103, -155.14357)
+rotation = -0.37292853
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_alkij")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D2" unique_id=1700220784]
+offset_left = 1892.0001
+offset_top = 47.0
+offset_right = 3267.987
+offset_bottom = 154.3172
+rotation = -0.37348184
+
+[node name="Player" parent="." unique_id=366290242 instance=ExtResource("1_pof1r")]
+position = Vector2(97, -322)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1430702250]
+offset = Vector2(300, 0)
+position_smoothing_enabled = true

@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://dydo5w31fpq8q"]
+
+[ext_resource type="Script" uid="uid://b0hs245eldbwk" path="res://scripts/player/Player.gd" id="1_pq8s5"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_alkij"]
+size = Vector2(120, 40)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_2r5lb"]
+size = Vector2(40, 40)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_msnu2"]
+radius = 17.262676
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_iaoxa"]
+size = Vector2(40, 40)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_alkij"]
+radius = 19.0
+
+[node name="Player" type="RigidBody2D" unique_id=366290242]
+gravity_scale = 1.8
+script = ExtResource("1_pq8s5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=384961609]
+texture = SubResource("PlaceholderTexture2D_alkij")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1450884569]
+position = Vector2(-3, -56)
+polygon = PackedVector2Array(64, 77, 64, 37, -56, 37, -56, 77)
+
+[node name="RodaBelakang" type="RigidBody2D" parent="." unique_id=89788851]
+position = Vector2(-56, 24)
+physics_material_override = SubResource("PhysicsMaterial_pq8s5")
+
+[node name="Sprite2D" type="Sprite2D" parent="RodaBelakang" unique_id=1435001464]
+position = Vector2(-2, -1)
+texture = SubResource("PlaceholderTexture2D_2r5lb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RodaBelakang" unique_id=31634565]
+shape = SubResource("CircleShape2D_msnu2")
+
+[node name="RodaDepan" type="RigidBody2D" parent="." unique_id=1315940475]
+position = Vector2(61, 23)
+
+[node name="Sprite2D" type="Sprite2D" parent="RodaDepan" unique_id=755313013]
+texture = SubResource("PlaceholderTexture2D_iaoxa")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RodaDepan" unique_id=472227297]
+shape = SubResource("CircleShape2D_alkij")
+
+[node name="JointBelakang" type="PinJoint2D" parent="." unique_id=83692430]
+position = Vector2(-56, 24)
+node_a = NodePath("..")
+node_b = NodePath("../RodaBelakang")
+softness = 4.0
+
+[node name="JointDepan" type="PinJoint2D" parent="." unique_id=616545296]
+position = Vector2(61, 23)
+node_a = NodePath("..")
+node_b = NodePath("../RodaDepan")
+softness = 4.0
+
+[node name="DetektorTanah" type="RayCast2D" parent="." unique_id=759340400]
+target_position = Vector2(70, 35)
