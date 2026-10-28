@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c7gkaogx340hl"]
+
+[ext_resource type="Script" uid="uid://drkcl1ng8chtc" path="res://scripts/tests/DistanceTest.gd" id="1_31qao"]
+
+[node name="DistanceTest" type="Node2D" unique_id=1398443519]
+script = ExtResource("1_31qao")

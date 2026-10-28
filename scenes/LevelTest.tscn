@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://c67gagydgwh56"]
 
+[ext_resource type="Script" uid="uid://dx07fardry5c8" path="res://scenes/level_test.gd" id="1_pjgkr"]
 [ext_resource type="PackedScene" uid="uid://dydo5w31fpq8q" path="res://scenes/characters/Player.tscn" id="1_pof1r"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
@@ -16,6 +17,7 @@ size = Vector2(275.00275, 74.26636)
 size = Vector2(1375.1211, 107.08032)
 
 [node name="LevelTest" type="Node2D" unique_id=1149413414]
+script = ExtResource("1_pjgkr")
 
 [node name="Tanah" type="StaticBody2D" parent="." unique_id=1166164298]
 physics_material_override = SubResource("PhysicsMaterial_pq8s5")
@@ -68,3 +70,12 @@ position = Vector2(97, -322)
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1430702250]
 offset = Vector2(300, 0)
 position_smoothing_enabled = true
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1031808748]
+
+[node name="DistanceLabel" type="Label" parent="HUD" unique_id=1811095667]
+offset_left = 30.0
+offset_top = 30.0
+offset_right = 138.0
+offset_bottom = 53.0
+text = "Distance: 0.00	"
