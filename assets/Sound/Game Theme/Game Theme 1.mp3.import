@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://baknicoivlopk"
+path="res://.godot/imported/Game Theme 1.mp3-50d029f37d0da918edca5f35698512ee.mp3str"
+
+[deps]
+
+source_file="res://assets/Sound/Game Theme/Game Theme 1.mp3"
+dest_files=["res://.godot/imported/Game Theme 1.mp3-50d029f37d0da918edca5f35698512ee.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
