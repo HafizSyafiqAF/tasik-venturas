@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3rr0j4keh12"
-path="res://.godot/imported/Ban Belakang.png-1c6277e41acfe17a00288f2db2a4806b.ctex"
+uid="uid://cudvmqqcfca7o"
+path="res://.godot/imported/Body_motor_1orang.png-adc5ad760272f6406a71817fd376a9db.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Asset/Begal/Ban Belakang.png"
-dest_files=["res://.godot/imported/Ban Belakang.png-1c6277e41acfe17a00288f2db2a4806b.ctex"]
+source_file="res://assets/sprites/Asset/Begal/Body_motor_1orang.png"
+dest_files=["res://.godot/imported/Body_motor_1orang.png-adc5ad760272f6406a71817fd376a9db.ctex"]
 
 [params]
 

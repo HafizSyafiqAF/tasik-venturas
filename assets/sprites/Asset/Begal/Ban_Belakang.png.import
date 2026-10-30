@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ccky6gyw44acg"
-path="res://.godot/imported/Ban depan.png-9f812a9de5453b41490efd59d653fd37.ctex"
+uid="uid://b3rr0j4keh12"
+path="res://.godot/imported/Ban_Belakang.png-36291e17adb5365795e29e7add2f51de.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Asset/Begal/Ban depan.png"
-dest_files=["res://.godot/imported/Ban depan.png-9f812a9de5453b41490efd59d653fd37.ctex"]
+source_file="res://assets/sprites/Asset/Begal/Ban_Belakang.png"
+dest_files=["res://.godot/imported/Ban_Belakang.png-36291e17adb5365795e29e7add2f51de.ctex"]
 
 [params]
 

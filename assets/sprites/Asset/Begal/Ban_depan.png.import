@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cudvmqqcfca7o"
-path="res://.godot/imported/Body motor 1 orang.png-696e5400173e58b600d9d0660e068796.ctex"
+uid="uid://ccky6gyw44acg"
+path="res://.godot/imported/Ban_depan.png-9d684c12f32ed8d2c1f20e9f4e7f4d43.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Asset/Begal/Body motor 1 orang.png"
-dest_files=["res://.godot/imported/Body motor 1 orang.png-696e5400173e58b600d9d0660e068796.ctex"]
+source_file="res://assets/sprites/Asset/Begal/Ban_depan.png"
+dest_files=["res://.godot/imported/Ban_depan.png-9d684c12f32ed8d2c1f20e9f4e7f4d43.ctex"]
 
 [params]
 

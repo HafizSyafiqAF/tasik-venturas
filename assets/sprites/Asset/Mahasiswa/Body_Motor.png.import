@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bln7ie2fqvbfp"
-path="res://.godot/imported/Ban depan.png-11b74886d66590da1735ab114a2b15cc.ctex"
+uid="uid://ceul6ca26731c"
+path="res://.godot/imported/Body_Motor.png-c1c93f0b30ee5691316021e6efee8953.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Asset/Mahasiswa/Ban depan.png"
-dest_files=["res://.godot/imported/Ban depan.png-11b74886d66590da1735ab114a2b15cc.ctex"]
+source_file="res://assets/sprites/Asset/Mahasiswa/Body_Motor.png"
+dest_files=["res://.godot/imported/Body_Motor.png-c1c93f0b30ee5691316021e6efee8953.ctex"]
 
 [params]
 
