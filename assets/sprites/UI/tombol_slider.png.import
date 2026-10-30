@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://big45yf6j41el"
-path="res://.godot/imported/tombol_slider.png-63d4aefbca3211ea7e17772922c7a548.ctex"
+path="res://.godot/imported/tombol_slider.png-bdcbbfb00be34145481364b86f892663.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/ui/tombol_slider.png"
-dest_files=["res://.godot/imported/tombol_slider.png-63d4aefbca3211ea7e17772922c7a548.ctex"]
+source_file="res://assets/sprites/UI/tombol_slider.png"
+dest_files=["res://.godot/imported/tombol_slider.png-bdcbbfb00be34145481364b86f892663.ctex"]
 
 [params]
 

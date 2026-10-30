@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d0gvcaeogkqw7"
-path="res://.godot/imported/NoQuit_normal.png-50dcc8cbb18c685c093079a0706e3a22.ctex"
+path="res://.godot/imported/NoQuit_normal.png-bf5e144e7683ebbc1f089a2cc78aa1a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/ui/NoQuit_normal.png"
-dest_files=["res://.godot/imported/NoQuit_normal.png-50dcc8cbb18c685c093079a0706e3a22.ctex"]
+source_file="res://assets/sprites/UI/NoQuit_normal.png"
+dest_files=["res://.godot/imported/NoQuit_normal.png-bf5e144e7683ebbc1f089a2cc78aa1a9.ctex"]
 
 [params]
 
