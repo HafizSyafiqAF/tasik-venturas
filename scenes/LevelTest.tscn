@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://cfpkj3j2r4nhl" path="res://assets/sprites/environment/LAYER4-NANJAK.png" id="18_gclbs"]
 [ext_resource type="Texture2D" uid="uid://cfq6gvianxmh0" path="res://assets/sprites/environment/LAYER4-LURUSJEMBATAN.png" id="19_jg2xp"]
 [ext_resource type="Texture2D" uid="uid://do5igmqat460c" path="res://assets/sprites/environment/LAYER4-TURUN.png" id="20_nrp8u"]
+<<<<<<< HEAD
 [ext_resource type="Texture2D" uid="uid://c306oxawnjgy5" path="res://assets/sprites/ui/ui-game/gas-normal.png" id="23_3hjqj"]
 [ext_resource type="Texture2D" uid="uid://cu6mesp5uqobh" path="res://assets/sprites/ui/ui-game/rem-normal.png" id="24_f1deq"]
 [ext_resource type="Texture2D" uid="uid://b8ft6eayv4cpc" path="res://assets/sprites/ui/ui-game/gas-press.png" id="24_ha6qo"]
@@ -31,6 +32,10 @@
 [ext_resource type="Texture2D" uid="uid://dgvhswywqhvwm" path="res://assets/sprites/ui/ui-game/bg-speedo.png" id="29_gclbs"]
 [ext_resource type="Texture2D" uid="uid://cv4e8oqms488x" path="res://assets/sprites/ui/ui-game/jarum-speedo.png" id="30_jg2xp"]
 [ext_resource type="Texture2D" uid="uid://c5t5ocqr7oewl" path="res://assets/sprites/ui/ui-game/Pause.png" id="31_jg2xp"]
+=======
+[ext_resource type="Texture2D" uid="uid://c306oxawnjgy5" path="res://assets/sprites/UI/Frame 150.png" id="23_3hjqj"]
+[ext_resource type="Texture2D" uid="uid://cu6mesp5uqobh" path="res://assets/sprites/UI/Frame 152.png" id="24_f1deq"]
+>>>>>>> 470aca4d5cb592fbd315406dbea11ef276e2e22b
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
 
