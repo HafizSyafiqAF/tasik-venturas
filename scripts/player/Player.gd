@@ -1,9 +1,10 @@
 
 extends RigidBody2D
 @onready var bar_bensin = $"../MobileUI/BarBensin"
-@onready var panel_pause = $"../MobileUI/Panel_Pause"
 @onready var jarum_speedo = $"../MobileUI/Speedometer/Jarum"
 
+var pause_scene = preload("res://pause_menu.tscn") # Sesuaikan path folder file pause_menu.tscn milikmu
+var pause_instance = null
 var bensin_maksimal : float = 100.0
 var bensin_saat_ini : float = 100.0
 
@@ -96,3 +97,23 @@ func get_distance_traveled() -> float:
 func _input(event):
 	if event.is_action_pressed("ui_accept") and not event.is_echo():
 		print("Distance Tracking: ", get_distance_traveled())
+
+func isi_bensin(jumlah: float):
+	bensin_saat_ini += jumlah
+	
+	# Cegah bensin melebihi batas maksimal (100)
+	if bensin_saat_ini > bensin_maksimal:
+		bensin_saat_ini = bensin_maksimal
+		
+	# Langsung perbarui tampilan bar kuning di UI
+	if bar_bensin != null:
+		bar_bensin.value = bensin_saat_ini
+
+func _on_btn_pause_pressed():
+	if pause_instance == null:
+		pause_instance = pause_scene.instantiate()
+		$"../MobileUI".add_child(pause_instance)
+	else:
+		pause_instance.show()
+
+	get_tree().paused = true

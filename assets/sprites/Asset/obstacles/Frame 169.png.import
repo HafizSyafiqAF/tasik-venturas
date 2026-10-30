@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ld6ugxbyymih"
-path="res://.godot/imported/LAYER4-BERLUBANG (1).png-80651b16856f4233df176954a9f490ef.ctex"
+uid="uid://cxr7dvhycmns4"
+path="res://.godot/imported/Frame 169.png-0f499e8c18337c19d317518196b226e6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Asset/environment/LAYER4-BERLUBANG (1).png"
-dest_files=["res://.godot/imported/LAYER4-BERLUBANG (1).png-80651b16856f4233df176954a9f490ef.ctex"]
+source_file="res://assets/sprites/Asset/obstacles/Frame 169.png"
+dest_files=["res://.godot/imported/Frame 169.png-0f499e8c18337c19d317518196b226e6.ctex"]
 
 [params]
 

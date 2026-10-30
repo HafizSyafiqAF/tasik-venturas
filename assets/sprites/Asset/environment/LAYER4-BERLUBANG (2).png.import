@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://su2165w3lr0w"
-path="res://.godot/imported/LAYER3-CHAPTER1(SAWAHJALANBERLUBANG).png-668a6fa6614964a79470b49aaf93289a.ctex"
+uid="uid://ce4fa8aexcfwp"
+path="res://.godot/imported/LAYER4-BERLUBANG (2).png-0c9d262f92f6adc39e55f7cb4a0a41da.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Asset/environment/chapter-1/LAYER3-CHAPTER1(SAWAHJALANBERLUBANG).png"
-dest_files=["res://.godot/imported/LAYER3-CHAPTER1(SAWAHJALANBERLUBANG).png-668a6fa6614964a79470b49aaf93289a.ctex"]
+source_file="res://assets/sprites/Asset/environment/LAYER4-BERLUBANG (2).png"
+dest_files=["res://.godot/imported/LAYER4-BERLUBANG (2).png-0c9d262f92f6adc39e55f7cb4a0a41da.ctex"]
 
 [params]
 

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bmwn6oifkkslx"]
+
+[ext_resource type="Texture2D" uid="uid://bb5i6vixqruy2" path="res://assets/sprites/Asset/claimable/Bensin.png" id="1_bv8pg"]
+[ext_resource type="Script" uid="uid://d2vpc2rt4eb0a" path="res://scenes/ItemBensin.gd" id="1_jgjws"]
+
+[node name="ItemBensin" type="Area2D" unique_id=32021198]
+script = ExtResource("1_jgjws")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=227072278]
+texture = ExtResource("1_bv8pg")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1074924793]
+polygon = PackedVector2Array(-51, -27, -52, 66, -44, 73, 43, 73, 55, 61, 54, -24, 40, -43, 40, -67, 31, -76, -16, -74, -21, -64, -20, -54, -50, -58, -47, -38)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

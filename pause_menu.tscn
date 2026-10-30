@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bhipplgf7d8ud"]
 
 [ext_resource type="Texture2D" uid="uid://ij8almtxooiu" path="res://assets/sprites/Asset/ui/pop_up.png" id="1_a32ks"]
+[ext_resource type="Script" uid="uid://bqvby1k1cq7jf" path="res://pause_menu.gd" id="1_dhsdr"]
 [ext_resource type="Texture2D" uid="uid://grgos6urgums" path="res://assets/sprites/Asset/ui/Title_Paused.png" id="2_g7dbl"]
 [ext_resource type="Texture2D" uid="uid://b1e48c0aewt1p" path="res://assets/sprites/Asset/ui/RESUME_normal.png" id="3_lv42l"]
 [ext_resource type="Texture2D" uid="uid://c3tbstdkok4ly" path="res://assets/sprites/Asset/ui/RESUME_pressed.png" id="4_ub45p"]
@@ -44,12 +45,14 @@ bg_color = Color(0.99215686, 0.8352941, 0.007843138, 1)
 bg_color = Color(0.99215686, 0.8352941, 0.007843138, 1)
 
 [node name="PauseMenu" type="Control" unique_id=639357882]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_dhsdr")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=572859831]
 layout_mode = 1
@@ -305,3 +308,8 @@ offset_right = 899.5
 offset_bottom = 618.0
 texture_normal = ExtResource("28_fgo16")
 texture_pressed = ExtResource("29_gb0yf")
+
+[connection signal="pressed" from="Popup_Paused/Btn_Resume" to="." method="_on_btn_resume_pressed"]
+[connection signal="pressed" from="Popup_Paused/Btn_Restart" to="." method="_on_btn_restart_pressed"]
+[connection signal="pressed" from="Popup_Paused/Btn_Settings2" to="." method="_on_btn_settings_2_pressed"]
+[connection signal="pressed" from="Popup_Paused/Btn_QuitGame" to="." method="_on_btn_quit_game_pressed"]
