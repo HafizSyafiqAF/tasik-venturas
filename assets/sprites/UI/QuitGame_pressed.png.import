@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dkarclgb4v2ev"
-path="res://.godot/imported/QuitGame_pressed.png-dc68dd83f3536d5c362b12448aca8e2f.ctex"
+path="res://.godot/imported/QuitGame_pressed.png-ceb77c71051c7ec59d385af449d7c52d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/ui/QuitGame_pressed.png"
-dest_files=["res://.godot/imported/QuitGame_pressed.png-dc68dd83f3536d5c362b12448aca8e2f.ctex"]
+source_file="res://assets/sprites/UI/QuitGame_pressed.png"
+dest_files=["res://.godot/imported/QuitGame_pressed.png-ceb77c71051c7ec59d385af449d7c52d.ctex"]
 
 [params]
 

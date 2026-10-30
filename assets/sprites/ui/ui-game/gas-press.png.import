@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8ft6eayv4cpc"
-path="res://.godot/imported/gas-press.png-692399b20c3f8bf809f0588cafd65036.ctex"
+path="res://.godot/imported/gas-press.png-05dceddba8b1350d824b502e8b85e419.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/ui/ui-game/gas-press.png"
-dest_files=["res://.godot/imported/gas-press.png-692399b20c3f8bf809f0588cafd65036.ctex"]
+source_file="res://assets/sprites/UI/ui-game/gas-press.png"
+dest_files=["res://.godot/imported/gas-press.png-05dceddba8b1350d824b502e8b85e419.ctex"]
 
 [params]
 
