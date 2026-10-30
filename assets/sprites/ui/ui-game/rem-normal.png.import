@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://lom0urelotio"
-path="res://.godot/imported/rem-normal.png-212d2986722e652c2d1f95a43fca875b.ctex"
+path="res://.godot/imported/rem-normal.png-c0326a6126334bffb416b31810a89c7f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/UI/ui-game/rem-normal.png"
-dest_files=["res://.godot/imported/rem-normal.png-212d2986722e652c2d1f95a43fca875b.ctex"]
+source_file="res://assets/sprites/ui/ui-game/rem-normal.png"
+dest_files=["res://.godot/imported/rem-normal.png-c0326a6126334bffb416b31810a89c7f.ctex"]
 
 [params]
 

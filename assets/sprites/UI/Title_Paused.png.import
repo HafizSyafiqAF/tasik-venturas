@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://grgos6urgums"
-path="res://.godot/imported/Title_Paused.png-eb26d5c5432e1c9bfc70afcde472f45c.ctex"
+path="res://.godot/imported/Title_Paused.png-8782a2a0f1e62415bb4fe4234c1903e8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/UI/Title_Paused.png"
-dest_files=["res://.godot/imported/Title_Paused.png-eb26d5c5432e1c9bfc70afcde472f45c.ctex"]
+source_file="res://assets/sprites/ui/Title_Paused.png"
+dest_files=["res://.godot/imported/Title_Paused.png-8782a2a0f1e62415bb4fe4234c1903e8.ctex"]
 
 [params]
 

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b8376gfvc7ac6"]
 
-[ext_resource type="Texture2D" uid="uid://brra50juekl6c" path="res://assets/sprites/UI/BGMENU.png" id="1_431fx"]
-[ext_resource type="Texture2D" uid="uid://ij8almtxooiu" path="res://assets/sprites/UI/pop_up.png" id="2_3gmym"]
+[ext_resource type="Texture2D" uid="uid://brra50juekl6c" path="res://assets/sprites/ui/BGMENU.png" id="1_431fx"]
+[ext_resource type="Texture2D" uid="uid://ij8almtxooiu" path="res://assets/sprites/ui/pop_up.png" id="2_3gmym"]
 
 [node name="ChapterComplete" type="Control" unique_id=506696837]
 layout_mode = 3
