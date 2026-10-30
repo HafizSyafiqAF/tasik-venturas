@@ -1,0 +1,307 @@
+[gd_scene format=3 uid="uid://bhipplgf7d8ud"]
+
+[ext_resource type="Texture2D" uid="uid://ij8almtxooiu" path="res://assets/sprites/UI/pop_up.png" id="1_a32ks"]
+[ext_resource type="Texture2D" uid="uid://grgos6urgums" path="res://assets/sprites/UI/Title_Paused.png" id="2_g7dbl"]
+[ext_resource type="Texture2D" uid="uid://b1e48c0aewt1p" path="res://assets/sprites/UI/RESUME_normal.png" id="3_lv42l"]
+[ext_resource type="Texture2D" uid="uid://c3tbstdkok4ly" path="res://assets/sprites/UI/RESUME_pressed.png" id="4_ub45p"]
+[ext_resource type="Texture2D" uid="uid://djv2qprd4xlsa" path="res://assets/sprites/UI/RESTART_normal.png" id="5_42xcf"]
+[ext_resource type="Texture2D" uid="uid://dn7aq3xsf64fs" path="res://assets/sprites/UI/RESTART_pressed.png" id="6_1meuf"]
+[ext_resource type="Texture2D" uid="uid://dnlsjv7bin30v" path="res://assets/sprites/UI/SETTINGS2_normal.png" id="7_0q2ao"]
+[ext_resource type="Texture2D" uid="uid://fni62rdm57q6" path="res://assets/sprites/UI/SETTINGS2_pressed.png" id="8_oasv2"]
+[ext_resource type="Texture2D" uid="uid://fvrcmgrk3atj" path="res://assets/sprites/UI/QuitGame_normal.png" id="9_udgxo"]
+[ext_resource type="Texture2D" uid="uid://dkarclgb4v2ev" path="res://assets/sprites/UI/QuitGame_pressed.png" id="10_fijrc"]
+[ext_resource type="Texture2D" uid="uid://c7sqpnk5kdllj" path="res://assets/sprites/UI/close_normal.png" id="11_jpy7o"]
+[ext_resource type="Texture2D" uid="uid://bofwmfnvxusbx" path="res://assets/sprites/UI/close_pressed.png" id="12_dhsdr"]
+[ext_resource type="Texture2D" uid="uid://dmx4tipfwooaf" path="res://assets/sprites/UI/Title_Settings.png" id="13_do3q5"]
+[ext_resource type="Texture2D" uid="uid://bpmtmje6u2xu1" path="res://assets/sprites/UI/Title_Music.png" id="14_yx0aj"]
+[ext_resource type="Texture2D" uid="uid://big45yf6j41el" path="res://assets/sprites/UI/tombol_slider.png" id="15_0cee4"]
+[ext_resource type="Texture2D" uid="uid://crn5wnwt8g4hw" path="res://assets/sprites/UI/Title_SFX.png" id="16_q77ma"]
+[ext_resource type="Texture2D" uid="uid://5l2x2shpojmu" path="res://assets/sprites/UI/Title_Credits.png" id="17_jpy7o"]
+[ext_resource type="Texture2D" uid="uid://bog6y3yqqa376" path="res://assets/sprites/UI/Title_QuitGame.png" id="18_dhsdr"]
+[ext_resource type="Texture2D" uid="uid://dag101dfvimpd" path="res://assets/sprites/UI/QuitConfirm.png" id="19_wpuol"]
+[ext_resource type="Texture2D" uid="uid://8jf8wmt1qkvi" path="res://assets/sprites/UI/YesQuit_normal.png" id="20_g8p0d"]
+[ext_resource type="Texture2D" uid="uid://c6gscoev28xya" path="res://assets/sprites/UI/YesQuit_pressed.png" id="21_fgo16"]
+[ext_resource type="Texture2D" uid="uid://d0gvcaeogkqw7" path="res://assets/sprites/UI/NoQuit_normal.png" id="22_gb0yf"]
+[ext_resource type="Texture2D" uid="uid://dsxai47ttmswh" path="res://assets/sprites/UI/NoQuit_pressed.png" id="23_cyhcl"]
+[ext_resource type="Texture2D" uid="uid://brokiidiv3ttm" path="res://assets/sprites/UI/Title_Restart.png" id="24_jpy7o"]
+[ext_resource type="Texture2D" uid="uid://5yxdoxg47sgf" path="res://assets/sprites/UI/RestartConfirm.png" id="25_dhsdr"]
+[ext_resource type="Texture2D" uid="uid://gmgdkce7b8cg" path="res://assets/sprites/UI/Restart2_normal.png" id="26_wpuol"]
+[ext_resource type="Texture2D" uid="uid://c2cqw3df6n5rc" path="res://assets/sprites/UI/Restart2_pressed.png" id="27_g8p0d"]
+[ext_resource type="Texture2D" uid="uid://bk33s4ie3nwmu" path="res://assets/sprites/UI/cancel_normal.png" id="28_fgo16"]
+[ext_resource type="Texture2D" uid="uid://t1l2gij3bbyf" path="res://assets/sprites/UI/cancel_pressed.png" id="29_gb0yf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2aoyq"]
+content_margin_top = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.30588236, 0.3764706, 0.42352942, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nwqid"]
+content_margin_top = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.99215686, 0.8352941, 0.007843138, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0uddq"]
+bg_color = Color(0.99215686, 0.8352941, 0.007843138, 1)
+
+[node name="PauseMenu" type="Control" unique_id=639357882]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=572859831]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="Popup_Paused" type="TextureRect" parent="." unique_id=931017907]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_a32ks")
+
+[node name="Title_Paused" type="TextureRect" parent="Popup_Paused" unique_id=1747914114]
+layout_mode = 0
+offset_left = 494.0
+offset_top = 79.0
+offset_right = 718.0
+offset_bottom = 137.0
+texture = ExtResource("2_g7dbl")
+
+[node name="Btn_Resume" type="TextureButton" parent="Popup_Paused" unique_id=1954770676]
+layout_mode = 0
+offset_left = 533.5
+offset_top = 294.0
+offset_right = 677.5
+offset_bottom = 334.0
+texture_normal = ExtResource("3_lv42l")
+texture_pressed = ExtResource("4_ub45p")
+
+[node name="Btn_Restart" type="TextureButton" parent="Popup_Paused" unique_id=311050545]
+layout_mode = 0
+offset_left = 523.0
+offset_top = 394.0
+offset_right = 688.0
+offset_bottom = 434.0
+texture_normal = ExtResource("5_42xcf")
+texture_pressed = ExtResource("6_1meuf")
+
+[node name="Btn_Settings2" type="TextureButton" parent="Popup_Paused" unique_id=898145333]
+layout_mode = 0
+offset_left = 511.0
+offset_top = 494.0
+offset_right = 700.0
+offset_bottom = 534.0
+texture_normal = ExtResource("7_0q2ao")
+texture_pressed = ExtResource("8_oasv2")
+
+[node name="Btn_QuitGame" type="TextureButton" parent="Popup_Paused" unique_id=1205579387]
+layout_mode = 0
+offset_left = 483.0
+offset_top = 613.0
+offset_right = 729.0
+offset_bottom = 702.0
+texture_normal = ExtResource("9_udgxo")
+texture_pressed = ExtResource("10_fijrc")
+
+[node name="Popup_Settings" type="TextureRect" parent="." unique_id=205510419]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_a32ks")
+
+[node name="Btn_Close" type="TextureButton" parent="Popup_Settings" unique_id=1920721678]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 68.0
+offset_right = 250.0
+offset_bottom = 148.0
+texture_normal = ExtResource("11_jpy7o")
+texture_pressed = ExtResource("12_dhsdr")
+
+[node name="Title_Settings" type="TextureRect" parent="Popup_Settings" unique_id=80973321]
+layout_mode = 0
+offset_left = 456.0
+offset_top = 83.0
+offset_right = 755.0
+offset_bottom = 133.0
+texture = ExtResource("13_do3q5")
+
+[node name="Music" type="TextureRect" parent="Popup_Settings" unique_id=765999719]
+layout_mode = 0
+offset_left = 137.0
+offset_top = 244.0
+offset_right = 1111.0
+offset_bottom = 294.0
+texture = ExtResource("14_yx0aj")
+
+[node name="Slider_Music" type="HSlider" parent="Popup_Settings" unique_id=2097880156]
+custom_minimum_size = Vector2(900, 0)
+custom_maximum_size = Vector2(900, -1)
+layout_mode = 0
+offset_left = 174.0
+offset_top = 306.0
+offset_right = 1074.0
+offset_bottom = 340.0
+theme_override_icons/grabber = ExtResource("15_0cee4")
+theme_override_icons/grabber_highlight = ExtResource("15_0cee4")
+theme_override_styles/slider = SubResource("StyleBoxFlat_2aoyq")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_nwqid")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_0uddq")
+value = 50.0
+
+[node name="SFX" type="TextureRect" parent="Popup_Settings" unique_id=2030903148]
+layout_mode = 0
+offset_left = 137.0
+offset_top = 371.0
+offset_right = 1111.0
+offset_bottom = 421.0
+texture = ExtResource("16_q77ma")
+
+[node name="Slider_SFX" type="HSlider" parent="Popup_Settings" unique_id=226856665]
+custom_minimum_size = Vector2(900, 0)
+custom_maximum_size = Vector2(900, -1)
+layout_mode = 0
+offset_left = 174.0
+offset_top = 441.0
+offset_right = 1074.0
+offset_bottom = 475.0
+theme_override_icons/grabber = ExtResource("15_0cee4")
+theme_override_icons/grabber_highlight = ExtResource("15_0cee4")
+theme_override_styles/slider = SubResource("StyleBoxFlat_2aoyq")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_nwqid")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_0uddq")
+value = 50.0
+
+[node name="Credits" type="TextureRect" parent="Popup_Settings" unique_id=2064447589]
+layout_mode = 0
+offset_left = 137.0
+offset_top = 498.0
+offset_right = 1111.0
+offset_bottom = 753.0
+texture = ExtResource("17_jpy7o")
+
+[node name="Popup_QuitGame" type="TextureRect" parent="." unique_id=908045011]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_a32ks")
+
+[node name="Title_QuitGame" type="TextureRect" parent="Popup_QuitGame" unique_id=1961248292]
+layout_mode = 0
+offset_left = 445.0
+offset_top = 85.0
+offset_right = 766.0
+offset_bottom = 144.0
+texture = ExtResource("18_dhsdr")
+
+[node name="QuitConfirm" type="TextureRect" parent="Popup_QuitGame" unique_id=1097196453]
+layout_mode = 0
+offset_left = 283.5
+offset_top = 387.5
+offset_right = 925.5
+offset_bottom = 427.5
+texture = ExtResource("19_wpuol")
+
+[node name="Btn_QuitYes" type="TextureButton" parent="Popup_QuitGame" unique_id=1181361350]
+layout_mode = 0
+offset_left = 391.0
+offset_top = 535.5
+offset_right = 484.0
+offset_bottom = 610.5
+texture_normal = ExtResource("20_g8p0d")
+texture_pressed = ExtResource("21_fgo16")
+
+[node name="Btn_QuitNo" type="TextureButton" parent="Popup_QuitGame" unique_id=1650945250]
+layout_mode = 0
+offset_left = 731.0
+offset_top = 535.5
+offset_right = 824.0
+offset_bottom = 610.5
+texture_normal = ExtResource("22_gb0yf")
+texture_pressed = ExtResource("23_cyhcl")
+
+[node name="Popup_Restart" type="TextureRect" parent="." unique_id=418261386]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_a32ks")
+
+[node name="Title_RestartGame" type="TextureRect" parent="Popup_Restart" unique_id=1272145891]
+layout_mode = 0
+offset_left = 387.0
+offset_top = 85.0
+offset_right = 814.0
+offset_bottom = 133.0
+texture = ExtResource("24_jpy7o")
+
+[node name="RestartConfirm" type="TextureRect" parent="Popup_Restart" unique_id=1362454838]
+layout_mode = 0
+offset_left = 224.0
+offset_top = 347.0
+offset_right = 985.0
+offset_bottom = 431.0
+texture = ExtResource("25_dhsdr")
+
+[node name="Btn_Restart2" type="TextureButton" parent="Popup_Restart" unique_id=897245045]
+layout_mode = 0
+offset_left = 316.5
+offset_top = 543.0
+offset_right = 459.5
+offset_bottom = 618.0
+texture_normal = ExtResource("26_wpuol")
+texture_pressed = ExtResource("27_g8p0d")
+
+[node name="Btn_Cancel" type="TextureButton" parent="Popup_Restart" unique_id=2069959944]
+layout_mode = 0
+offset_left = 756.5
+offset_top = 543.0
+offset_right = 899.5
+offset_bottom = 618.0
+texture_normal = ExtResource("28_fgo16")
+texture_pressed = ExtResource("29_gb0yf")
