@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmb7s521ts1np"
-path="res://.godot/imported/bar-penuh.png-516a23073b2d0205b0e6a4b0228b5452.ctex"
+path="res://.godot/imported/bar-penuh.png-1736979f0c7edb4db8a5c4978767fc81.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/ui/ui-game/bar-penuh.png"
-dest_files=["res://.godot/imported/bar-penuh.png-516a23073b2d0205b0e6a4b0228b5452.ctex"]
+source_file="res://assets/sprites/UI/ui-game/bar-penuh.png"
+dest_files=["res://.godot/imported/bar-penuh.png-1736979f0c7edb4db8a5c4978767fc81.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://brra50juekl6c"
-path="res://.godot/imported/BGMENU.png-2e1c16c3e8ddba342a3c072ada715b6a.ctex"
+path="res://.godot/imported/BGMENU.png-178dc2b2976ec0e028b469fdd064faf2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/ui/BGMENU.png"
-dest_files=["res://.godot/imported/BGMENU.png-2e1c16c3e8ddba342a3c072ada715b6a.ctex"]
+source_file="res://assets/sprites/UI/BGMENU.png"
+dest_files=["res://.godot/imported/BGMENU.png-178dc2b2976ec0e028b469fdd064faf2.ctex"]
 
 [params]
 

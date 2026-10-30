@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://brokiidiv3ttm"
-path="res://.godot/imported/Title_Restart.png-586e722272545335c40ab2f9a087b5ee.ctex"
+path="res://.godot/imported/Title_Restart.png-de62ae6d9365c6798370db3202a31a03.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/ui/Title_Restart.png"
-dest_files=["res://.godot/imported/Title_Restart.png-586e722272545335c40ab2f9a087b5ee.ctex"]
+source_file="res://assets/sprites/UI/Title_Restart.png"
+dest_files=["res://.godot/imported/Title_Restart.png-de62ae6d9365c6798370db3202a31a03.ctex"]
 
 [params]
 
