@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cteliykyugy35"
-path="res://.godot/imported/Frame 157.png-8e211ef5057555345780b3464a6da814.ctex"
+uid="uid://c306oxawnjgy5"
+path="res://.godot/imported/gas-normal.png-6f455ebc91d91b8bf6323f6b7e3bc19e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Frame 157.png"
-dest_files=["res://.godot/imported/Frame 157.png-8e211ef5057555345780b3464a6da814.ctex"]
+source_file="res://assets/sprites/ui/ui-game/gas-normal.png"
+dest_files=["res://.godot/imported/gas-normal.png-6f455ebc91d91b8bf6323f6b7e3bc19e.ctex"]
 
 [params]
 

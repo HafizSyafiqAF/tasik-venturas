@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://srrwds27vuon"
-path="res://.godot/imported/Frame 158.png-b62a15c5554fc71e66e5abe35933c658.ctex"
+uid="uid://cv4e8oqms488x"
+path="res://.godot/imported/jarum-speedo.png-7348dec19b78dd1ca12b3fdde8482858.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Frame 158.png"
-dest_files=["res://.godot/imported/Frame 158.png-b62a15c5554fc71e66e5abe35933c658.ctex"]
+source_file="res://assets/sprites/ui/ui-game/jarum-speedo.png"
+dest_files=["res://.godot/imported/jarum-speedo.png-7348dec19b78dd1ca12b3fdde8482858.ctex"]
 
 [params]
 

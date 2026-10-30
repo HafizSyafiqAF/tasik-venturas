@@ -22,8 +22,15 @@
 [ext_resource type="Texture2D" uid="uid://cfpkj3j2r4nhl" path="res://assets/sprites/environment/LAYER4-NANJAK.png" id="18_gclbs"]
 [ext_resource type="Texture2D" uid="uid://cfq6gvianxmh0" path="res://assets/sprites/environment/LAYER4-LURUSJEMBATAN.png" id="19_jg2xp"]
 [ext_resource type="Texture2D" uid="uid://do5igmqat460c" path="res://assets/sprites/environment/LAYER4-TURUN.png" id="20_nrp8u"]
-[ext_resource type="Texture2D" uid="uid://c306oxawnjgy5" path="res://assets/Frame 150.png" id="23_3hjqj"]
-[ext_resource type="Texture2D" uid="uid://cu6mesp5uqobh" path="res://assets/Frame 152.png" id="24_f1deq"]
+[ext_resource type="Texture2D" uid="uid://c306oxawnjgy5" path="res://assets/sprites/ui/ui-game/gas-normal.png" id="23_3hjqj"]
+[ext_resource type="Texture2D" uid="uid://cu6mesp5uqobh" path="res://assets/sprites/ui/ui-game/rem-normal.png" id="24_f1deq"]
+[ext_resource type="Texture2D" uid="uid://b8ft6eayv4cpc" path="res://assets/sprites/ui/ui-game/gas-press.png" id="24_ha6qo"]
+[ext_resource type="Texture2D" uid="uid://cqu63w2h64i2i" path="res://assets/sprites/ui/ui-game/rem-press.png" id="26_k6cyc"]
+[ext_resource type="Texture2D" uid="uid://cel3358x50ec8" path="res://assets/sprites/ui/ui-game/bar-kosong.png" id="27_rcuj4"]
+[ext_resource type="Texture2D" uid="uid://ceo4teubdmb1y" path="res://assets/sprites/ui/ui-game/bar-penuh.png" id="28_p0n0l"]
+[ext_resource type="Texture2D" uid="uid://dgvhswywqhvwm" path="res://assets/sprites/ui/ui-game/bg-speedo.png" id="29_gclbs"]
+[ext_resource type="Texture2D" uid="uid://cv4e8oqms488x" path="res://assets/sprites/ui/ui-game/jarum-speedo.png" id="30_jg2xp"]
+[ext_resource type="Texture2D" uid="uid://c5t5ocqr7oewl" path="res://assets/sprites/ui/ui-game/Pause.png" id="31_jg2xp"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
 
@@ -387,13 +394,45 @@ metadata/_edit_use_anchors_ = true
 [node name="MobileUI" type="CanvasLayer" parent="." unique_id=219618247]
 
 [node name="Btn_Gas" type="TouchScreenButton" parent="MobileUI" unique_id=29448081]
-position = Vector2(753, 145)
-scale = Vector2(0.7989418, 0.6938776)
+position = Vector2(1387.0001, 800)
+scale = Vector2(0.909, 0.784)
 texture_normal = ExtResource("23_3hjqj")
+texture_pressed = ExtResource("24_ha6qo")
 shape_centered = false
+action = "gas"
 
 [node name="Btn_Rem" type="TouchScreenButton" parent="MobileUI" unique_id=1314027493]
-position = Vector2(-522, 151)
-scale = Vector2(0.799, 0.694)
+position = Vector2(368, 800)
+scale = Vector2(0.909, 0.784)
 texture_normal = ExtResource("24_f1deq")
+texture_pressed = ExtResource("26_k6cyc")
 shape_centered = false
+action = "rem"
+
+[node name="BarBensin" type="TextureProgressBar" parent="MobileUI" unique_id=1350165083]
+offset_left = 613.0
+offset_top = 53.0
+offset_right = 1307.0
+offset_bottom = 161.0
+texture_under = ExtResource("27_rcuj4")
+texture_progress = ExtResource("28_p0n0l")
+
+[node name="Speedometer" type="TextureRect" parent="MobileUI" unique_id=101079604]
+offset_left = 812.0
+offset_top = 801.0
+offset_right = 1324.0
+offset_bottom = 1313.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("29_gclbs")
+
+[node name="Jarum" type="TextureRect" parent="MobileUI/Speedometer" unique_id=1175134845]
+layout_mode = 0
+offset_top = 75.0
+offset_right = 512.0
+offset_bottom = 587.0
+pivot_offset = Vector2(257, 232.56)
+texture = ExtResource("30_jg2xp")
+
+[node name="Btn_Pause" type="TouchScreenButton" parent="MobileUI" unique_id=323172025]
+position = Vector2(1744, 50)
+texture_normal = ExtResource("31_jg2xp")

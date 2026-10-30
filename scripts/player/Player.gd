@@ -1,5 +1,11 @@
 
 extends RigidBody2D
+@onready var bar_bensin = $"../MobileUI/BarBensin"
+@onready var panel_pause = $"../MobileUI/Panel_Pause"
+@onready var jarum_speedo = $"../MobileUI/Speedometer/Jarum"
+
+var bensin_maksimal : float = 100.0
+var bensin_saat_ini : float = 100.0
 
 # --- Parameter Fisika ---
 @export var engine_power: float = 35000.0
@@ -25,12 +31,38 @@ var distance_traveled: float = 0.0
 func _ready() -> void:
 	start_position_x = global_position.x
 	distance_traveled = 0.0
+	
+	# Inisialisasi tampilan bar bensin agar langsung penuh saat mulai
+	if bar_bensin != null:
+		bar_bensin.max_value = bensin_maksimal
+		bar_bensin.value = bensin_saat_ini
 
 func _physics_process(_delta):
 	var gas = Input.is_action_pressed("gas")
 	var rem = Input.is_action_pressed("rem")
 
 	var on_ground = detektor_tanah.is_colliding()
+	# --- LOGIKA BENSIN ---
+	# Ganti "ui_right" dengan nama Action untuk gas jika kamu menggunakan nama lain
+	if Input.is_action_pressed("gas"):
+		# Kurangi bensin perlahan (misal 5 poin per detik)
+		bensin_saat_ini -= 5.0 * _delta
+		
+		# Jangan biarkan bensin kurang dari 0
+		if bensin_saat_ini < 0:
+			bensin_saat_ini = 0
+			
+		# Perbarui tampilan bar kuning
+		if bar_bensin != null:
+			bar_bensin.value = bensin_saat_ini
+
+	# --- LOGIKA SPEEDOMETER ---
+	if jarum_speedo != null:
+		# Karena kamu pakai RigidBody2D, gunakan linear_velocity
+		var kecepatan = abs(linear_velocity.x) 
+		
+		# Putar jarum (Angka 10.0 bisa dibesarkan/dikecilkan agar rotasinya pas dengan gambar angka di speedometer)
+		jarum_speedo.rotation_degrees = -100 + (kecepatan / 10.0)
 
 	if on_ground:
 		# --- KONTROL DI DARAT ---
