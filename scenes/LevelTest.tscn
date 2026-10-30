@@ -22,8 +22,8 @@
 [ext_resource type="Texture2D" uid="uid://cfpkj3j2r4nhl" path="res://assets/sprites/environment/LAYER4-NANJAK.png" id="18_gclbs"]
 [ext_resource type="Texture2D" uid="uid://cfq6gvianxmh0" path="res://assets/sprites/environment/LAYER4-LURUSJEMBATAN.png" id="19_jg2xp"]
 [ext_resource type="Texture2D" uid="uid://do5igmqat460c" path="res://assets/sprites/environment/LAYER4-TURUN.png" id="20_nrp8u"]
-[ext_resource type="Texture2D" uid="uid://c306oxawnjgy5" path="res://assets/Frame 150.png" id="23_3hjqj"]
-[ext_resource type="Texture2D" uid="uid://cu6mesp5uqobh" path="res://assets/Frame 152.png" id="24_f1deq"]
+[ext_resource type="Texture2D" uid="uid://c306oxawnjgy5" path="res://assets/sprites/UI/Frame 150.png" id="23_3hjqj"]
+[ext_resource type="Texture2D" uid="uid://cu6mesp5uqobh" path="res://assets/sprites/UI/Frame 152.png" id="24_f1deq"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
 
