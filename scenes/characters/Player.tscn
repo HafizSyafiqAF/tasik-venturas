@@ -13,6 +13,9 @@ radius = 22.0
 [sub_resource type="CircleShape2D" id="CircleShape2D_alkij"]
 radius = 21.834934
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_ty2qq"]
+radius = 12.0
+
 [node name="Player" type="RigidBody2D" unique_id=366290242]
 gravity_scale = 1.8
 script = ExtResource("1_pq8s5")
@@ -71,3 +74,11 @@ target_position = Vector2(75, 59)
 position = Vector2(3.0517578e-05, 3.8146973e-06)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("4_rpfb3")
+
+[node name="AreaKepala" type="Area2D" parent="." unique_id=1631979440]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaKepala" unique_id=732849041]
+position = Vector2(-13, -67)
+shape = SubResource("CircleShape2D_ty2qq")
+
+[connection signal="body_entered" from="AreaKepala" to="." method="_on_area_kepala_body_entered"]

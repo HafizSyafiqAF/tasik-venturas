@@ -26,6 +26,7 @@
 [ext_resource type="Texture2D" uid="uid://do5igmqat460c" path="res://assets/sprites/Asset/environment/LAYER4-TURUN.png" id="21_8uy4y"]
 [ext_resource type="PackedScene" uid="uid://dydo5w31fpq8q" path="res://scenes/characters/Player.tscn" id="22_3ae1f"]
 [ext_resource type="PackedScene" uid="uid://dyej0yubr4mb" path="res://scenes/hud.tscn" id="26_kg7hy"]
+[ext_resource type="PackedScene" uid="uid://b4eeuamoc6eax" path="res://Begal.tscn" id="27_rdd6j"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
 
@@ -67,7 +68,7 @@ size = Vector2(4511, 79)
 [node name="Chapter1" type="Node2D" unique_id=1149413414]
 script = ExtResource("1_sirbm")
 
-[node name="Tanah" type="StaticBody2D" parent="." unique_id=1166164298]
+[node name="Tanah" type="StaticBody2D" parent="." unique_id=1166164298 groups=["bahaya"]]
 physics_material_override = SubResource("PhysicsMaterial_pq8s5")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Tanah" unique_id=906643190]
@@ -175,7 +176,7 @@ scale = Vector2(0.5, 0.5)
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Claimable" unique_id=627655844]
 polygon = PackedVector2Array(3, -236, 1, -211, 63, -216)
 
-[node name="Obstacle" type="StaticBody2D" parent="." unique_id=1325556889]
+[node name="Obstacle" type="StaticBody2D" parent="." unique_id=1325556889 groups=["bahaya"]]
 
 [node name="Kayu" type="Sprite2D" parent="Obstacle" unique_id=1766718960]
 position = Vector2(939.00006, -80.99997)
@@ -580,7 +581,7 @@ texture = ExtResource("17_dv6x6")
 centered = false
 
 [node name="Player" parent="." unique_id=366290242 instance=ExtResource("22_3ae1f")]
-position = Vector2(-83, -53)
+position = Vector2(-83, -73)
 wheelie_sensitivity = 40.0
 stoppie_sensitivity = 60.0
 air_rotation_speed = 20.0
@@ -591,3 +592,6 @@ position_smoothing_enabled = true
 
 [node name="MobileUI" parent="." unique_id=102324405 instance=ExtResource("26_kg7hy")]
 process_mode = 3
+
+[node name="Begal" parent="." unique_id=1345782394 instance=ExtResource("27_rdd6j")]
+position = Vector2(-2476, -73)
