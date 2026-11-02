@@ -1,66 +1,73 @@
 [gd_scene format=3 uid="uid://dydo5w31fpq8q"]
 
 [ext_resource type="Script" uid="uid://b0hs245eldbwk" path="res://scripts/player/Player.gd" id="1_pq8s5"]
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_alkij"]
-size = Vector2(120, 40)
+[ext_resource type="Texture2D" uid="uid://bf8lypexwojib" path="res://assets/sprites/Asset/characters/Mahasiswa/Ban_belakang.png" id="2_7wym0"]
+[ext_resource type="Texture2D" uid="uid://bln7ie2fqvbfp" path="res://assets/sprites/Asset/characters/Mahasiswa/Ban_depan.png" id="3_gj1sn"]
+[ext_resource type="Texture2D" uid="uid://ceul6ca26731c" path="res://assets/sprites/Asset/characters/Mahasiswa/Body_Motor.png" id="4_rpfb3"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
 
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_2r5lb"]
-size = Vector2(40, 40)
-
 [sub_resource type="CircleShape2D" id="CircleShape2D_msnu2"]
-radius = 17.262676
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_iaoxa"]
-size = Vector2(40, 40)
+radius = 22.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_alkij"]
-radius = 19.0
+radius = 21.834934
 
 [node name="Player" type="RigidBody2D" unique_id=366290242]
 gravity_scale = 1.8
 script = ExtResource("1_pq8s5")
+wheelie_sensitivity = 8.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=384961609]
-texture = SubResource("PlaceholderTexture2D_alkij")
+position = Vector2(3.0517578e-05, 3.8146973e-06)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("4_rpfb3")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1450884569]
-position = Vector2(-3, -56)
-polygon = PackedVector2Array(64, 77, 64, 37, -56, 37, -56, 77)
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1112923345]
+scale = Vector2(1.66, 1.66)
+polygon = PackedVector2Array(-46, -8, -46, -3, -41.56626, 3.012048, -43.37349, 7.8313246, -51.204815, 17.46988, -38, 2, -33, 7, -30, 9, -30.12048, 12.650601, -27.710842, 15.662649, -27.710842, 18.674698, -24.096384, 30.722889, 21.084335, 35.542168, 23.493975, 19.879517, 28, 13, 30.722889, 18.072289, 39, 15, 48.795177, 18.072289, 45, 13, 39, 10, 36, 10, 42, 7, 44, 3, 38, -1, 26, -10, 21, -18, 15, -16, 11, -11, 14, -11, 17, -5, 18, 2, 17, 13, 16, 24, 5, 20, 4, 3, -22, -4)
 
 [node name="RodaBelakang" type="RigidBody2D" parent="." unique_id=89788851]
-position = Vector2(-56, 24)
+position = Vector2(-65, 46)
 physics_material_override = SubResource("PhysicsMaterial_pq8s5")
 
 [node name="Sprite2D" type="Sprite2D" parent="RodaBelakang" unique_id=1435001464]
-position = Vector2(-2, -1)
-texture = SubResource("PlaceholderTexture2D_2r5lb")
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_7wym0")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="RodaBelakang" unique_id=31634565]
 shape = SubResource("CircleShape2D_msnu2")
 
 [node name="RodaDepan" type="RigidBody2D" parent="." unique_id=1315940475]
-position = Vector2(61, 23)
+position = Vector2(63, 50)
 
 [node name="Sprite2D" type="Sprite2D" parent="RodaDepan" unique_id=755313013]
-texture = SubResource("PlaceholderTexture2D_iaoxa")
+position = Vector2(0.16526985, 0.09375)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("3_gj1sn")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="RodaDepan" unique_id=472227297]
+position = Vector2(0.16526985, 0.09375)
 shape = SubResource("CircleShape2D_alkij")
 
 [node name="JointBelakang" type="PinJoint2D" parent="." unique_id=83692430]
-position = Vector2(-56, 24)
+position = Vector2(-65, 46)
+scale = Vector2(2.05, 2.05)
 node_a = NodePath("..")
 node_b = NodePath("../RodaBelakang")
-softness = 4.0
+softness = 2.5
 
 [node name="JointDepan" type="PinJoint2D" parent="." unique_id=616545296]
-position = Vector2(61, 23)
+position = Vector2(63, 50)
+scale = Vector2(2.08, 2.08)
 node_a = NodePath("..")
 node_b = NodePath("../RodaDepan")
-softness = 4.0
+softness = 3.0
 
 [node name="DetektorTanah" type="RayCast2D" parent="." unique_id=759340400]
-target_position = Vector2(70, 35)
+target_position = Vector2(75, 59)
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=205230222]
+position = Vector2(3.0517578e-05, 3.8146973e-06)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("4_rpfb3")

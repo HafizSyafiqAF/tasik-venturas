@@ -25,15 +25,7 @@
 [ext_resource type="Texture2D" uid="uid://cfq6gvianxmh0" path="res://assets/sprites/Asset/environment/LAYER4-LURUSJEMBATAN.png" id="20_1y7dh"]
 [ext_resource type="Texture2D" uid="uid://do5igmqat460c" path="res://assets/sprites/Asset/environment/LAYER4-TURUN.png" id="21_8uy4y"]
 [ext_resource type="PackedScene" uid="uid://dydo5w31fpq8q" path="res://scenes/characters/Player.tscn" id="22_3ae1f"]
-[ext_resource type="Texture2D" uid="uid://ddmii55xjokhv" path="res://assets/sprites/Asset/ui/ui-game/gas-normal.png" id="23_47sh7"]
-[ext_resource type="Texture2D" uid="uid://b8ft6eayv4cpc" path="res://assets/sprites/Asset/ui/ui-game/gas-press.png" id="24_y4nd6"]
-[ext_resource type="Texture2D" uid="uid://lom0urelotio" path="res://assets/sprites/Asset/ui/ui-game/rem-normal.png" id="25_tstgp"]
-[ext_resource type="Texture2D" uid="uid://cqu63w2h64i2i" path="res://assets/sprites/Asset/ui/ui-game/rem-press.png" id="26_f4ojf"]
-[ext_resource type="Texture2D" uid="uid://cel3358x50ec8" path="res://assets/sprites/Asset/ui/ui-game/bar-kosong.png" id="27_nk4x4"]
-[ext_resource type="Texture2D" uid="uid://bmb7s521ts1np" path="res://assets/sprites/Asset/ui/ui-game/bar-penuh.png" id="28_3m71o"]
-[ext_resource type="Texture2D" uid="uid://dgvhswywqhvwm" path="res://assets/sprites/Asset/ui/ui-game/bg-speedo.png" id="29_julxu"]
-[ext_resource type="Texture2D" uid="uid://cv4e8oqms488x" path="res://assets/sprites/Asset/ui/ui-game/jarum-speedo.png" id="30_i5imn"]
-[ext_resource type="Texture2D" uid="uid://cepa6gqwmc24o" path="res://assets/sprites/Asset/ui/ui-game/Pause.png" id="31_31b3g"]
+[ext_resource type="PackedScene" uid="uid://dyej0yubr4mb" path="res://scenes/hud.tscn" id="26_kg7hy"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
 
@@ -50,7 +42,7 @@ size = Vector2(8225, 120)
 size = Vector2(1018, 120)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kaflu"]
-size = Vector2(4522, 75)
+size = Vector2(8223, 75)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lnujg"]
 size = Vector2(1315.3289, 74.54523)
@@ -62,7 +54,13 @@ size = Vector2(1920, 76)
 size = Vector2(1337.5562, 94.80591)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_11fle"]
-size = Vector2(2576, 88)
+size = Vector2(4485.3984, 88)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8qkr8"]
+size = Vector2(1021, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7juvr"]
+size = Vector2(4511, 79)
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ty2qq"]
 
@@ -104,26 +102,40 @@ position = Vector2(16590, 50)
 shape = SubResource("RectangleShape2D_iaoxa")
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="Tanah" unique_id=400880051]
-position = Vector2(19481, 27.5)
+position = Vector2(21331.5, 27.5)
 shape = SubResource("RectangleShape2D_kaflu")
 
 [node name="CollisionShape2D6" type="CollisionShape2D" parent="Tanah" unique_id=688782371]
-position = Vector2(22391.396, -49.868183)
+position = Vector2(31989, -49.86818)
 rotation = -0.11868239
 shape = SubResource("RectangleShape2D_lnujg")
 
 [node name="CollisionShape2D7" type="CollisionShape2D" parent="Tanah" unique_id=1050370710]
-position = Vector2(24000, -127)
+position = Vector2(33595, -127)
 shape = SubResource("RectangleShape2D_jnimo")
 
 [node name="CollisionShape2D8" type="CollisionShape2D" parent="Tanah" unique_id=328223410]
-position = Vector2(25615.682, -37.529198)
+position = Vector2(35213.28, -37.529205)
 rotation = 0.11868239
 shape = SubResource("RectangleShape2D_0auxq")
 
 [node name="CollisionShape2D9" type="CollisionShape2D" parent="Tanah" unique_id=428254457]
-position = Vector2(27513, 35)
+position = Vector2(38065.3, 35)
 shape = SubResource("RectangleShape2D_11fle")
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="Tanah" unique_id=455934555]
+polygon = PackedVector2Array(25441, -11, 25470, 24, 25512, 40, 25567, 44, 25636, 37, 25681, -10, 25680, 67, 25440, 67)
+
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="Tanah" unique_id=619253314]
+polygon = PackedVector2Array(26701, -11, 26712, 17, 26767, 34, 26812, 17, 26824, -10, 26824, 67, 26699, 67)
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="Tanah" unique_id=992296607]
+position = Vector2(26191.5, 30)
+shape = SubResource("RectangleShape2D_8qkr8")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="Tanah" unique_id=1368197398]
+position = Vector2(29079.5, 29.5)
+shape = SubResource("RectangleShape2D_7juvr")
 
 [node name="Claimable" type="StaticBody2D" parent="." unique_id=220404692]
 physics_material_override = SubResource("PhysicsMaterial_ty2qq")
@@ -148,8 +160,16 @@ scale = Vector2(0.5, 0.5)
 position = Vector2(20335, -209)
 scale = Vector2(0.5, 0.5)
 
+[node name="ItemBensin7" parent="Claimable" unique_id=1869771580 instance=ExtResource("2_8bl2g")]
+position = Vector2(25753, -149)
+scale = Vector2(0.5, 0.5)
+
+[node name="ItemBensin8" parent="Claimable" unique_id=1206763567 instance=ExtResource("2_8bl2g")]
+position = Vector2(28168, -308)
+scale = Vector2(0.5, 0.5)
+
 [node name="ItemBensin6" parent="Claimable" unique_id=1855320066 instance=ExtResource("2_8bl2g")]
-position = Vector2(26093, -390)
+position = Vector2(35689.258, -388)
 scale = Vector2(0.5, 0.5)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Claimable" unique_id=627655844]
@@ -174,7 +194,7 @@ polygon = PackedVector2Array(-127.51929, -59.444336, -135.38916, -26.126709, -13
 position = Vector2(2681, -21)
 texture = ExtResource("3_e1f6u")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Obstacle" unique_id=2004676121]
+[node name="CollBatu" type="CollisionPolygon2D" parent="Obstacle" unique_id=2004676121]
 position = Vector2(0, -9)
 polygon = PackedVector2Array(2633, 8, 2672, 12, 2673, -4, 2686, 7, 2710, 10, 2726, 8, 2730, -4, 2727, -19, 2713, -34, 2696, -35, 2682, -33, 2675, -24, 2672, -4, 2659, -17, 2644, -14, 2634, -3)
 
@@ -182,7 +202,7 @@ polygon = PackedVector2Array(2633, 8, 2672, 12, 2673, -4, 2686, 7, 2710, 10, 272
 position = Vector2(8803.1, -26)
 texture = ExtResource("3_e1f6u")
 
-[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Obstacle" unique_id=1336295461]
+[node name="CollBatu2" type="CollisionPolygon2D" parent="Obstacle" unique_id=1336295461]
 position = Vector2(6122.0996, -14)
 polygon = PackedVector2Array(2633, 8, 2672, 12, 2673, -4, 2686, 7, 2710, 10, 2726, 8, 2730, -4, 2727, -19, 2713, -34, 2696, -35, 2682, -33, 2675, -24, 2672, -4, 2659, -17, 2644, -14, 2634, -3)
 
@@ -190,7 +210,7 @@ polygon = PackedVector2Array(2633, 8, 2672, 12, 2673, -4, 2686, 7, 2710, 10, 272
 position = Vector2(17800.1, -25.900002)
 texture = ExtResource("3_e1f6u")
 
-[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="Obstacle" unique_id=1084245009]
+[node name="CollBatu3" type="CollisionPolygon2D" parent="Obstacle" unique_id=1084245009]
 position = Vector2(15119.1, -13.900002)
 polygon = PackedVector2Array(2633, 8, 2672, 12, 2673, -4, 2686, 7, 2710, 10, 2726, 8, 2730, -4, 2727, -19, 2713, -34, 2696, -35, 2682, -33, 2675, -24, 2672, -4, 2659, -17, 2644, -14, 2634, -3)
 
@@ -224,19 +244,34 @@ polygon = PackedVector2Array(-127.51929, -59.444336, -135.38916, -26.126709, -13
 position = Vector2(14210, -11)
 texture = ExtResource("5_e1f6u")
 
-[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="Obstacle" unique_id=1011833821]
+[node name="CollLampu" type="CollisionPolygon2D" parent="Obstacle" unique_id=1011833821]
 position = Vector2(14210, -11)
 polygon = PackedVector2Array(-231, 1, 120, -140, 175, -129, 232, 10)
 
+[node name="Lampu3" type="Sprite2D" parent="Obstacle" unique_id=16749155]
+position = Vector2(27712.9, -11)
+texture = ExtResource("5_e1f6u")
+
+[node name="CollLampu3" type="CollisionPolygon2D" parent="Obstacle" unique_id=1434210383]
+position = Vector2(27712.9, -11)
+polygon = PackedVector2Array(-231, 1, 120, -140, 175, -129, 232, 10)
+
 [node name="Lampu2" type="Sprite2D" parent="Obstacle" unique_id=1364122712]
-position = Vector2(25588.982, -94.7861)
+position = Vector2(35185.242, -92.786026)
 rotation = 0.075049154
 texture = ExtResource("5_e1f6u")
 
-[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="Obstacle" unique_id=2093178752]
-position = Vector2(25588.982, -94.7861)
+[node name="CollLampu2" type="CollisionPolygon2D" parent="Obstacle" unique_id=2093178752]
+position = Vector2(35183.984, -94.786026)
 rotation = 0.075049154
 polygon = PackedVector2Array(-231, 1, 120, -140, 175, -129, 232, 10)
+
+[node name="Batu4" type="Sprite2D" parent="Obstacle" unique_id=1352381317]
+position = Vector2(24072, -29)
+texture = ExtResource("3_e1f6u")
+
+[node name="CollBatu4" type="CollisionPolygon2D" parent="Obstacle" unique_id=1833357704]
+polygon = PackedVector2Array(24021, -6, 24028, -29, 24044, -35, 24065, -26, 24074, -47, 24097, -58, 24113, -45, 24119, -22, 24106, -3, 24074, -8, 24060, -1)
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=280840075]
 
@@ -255,7 +290,22 @@ texture = ExtResource("3_8bl2g")
 centered = false
 
 [node name="Sprite2D8" type="Sprite2D" parent="ParallaxBackground/Layer1_Langit" unique_id=531875964]
-position = Vector2(26880, -1080)
+position = Vector2(26880, -1079)
+texture = ExtResource("3_8bl2g")
+centered = false
+
+[node name="Sprite2D10" type="Sprite2D" parent="ParallaxBackground/Layer1_Langit" unique_id=254684235]
+position = Vector2(30720, -1079)
+texture = ExtResource("3_8bl2g")
+centered = false
+
+[node name="Sprite2D11" type="Sprite2D" parent="ParallaxBackground/Layer1_Langit" unique_id=1442673493]
+position = Vector2(34560, -1079)
+texture = ExtResource("3_8bl2g")
+centered = false
+
+[node name="Sprite2D12" type="Sprite2D" parent="ParallaxBackground/Layer1_Langit" unique_id=661970017]
+position = Vector2(38400, -1079)
 texture = ExtResource("3_8bl2g")
 centered = false
 
@@ -304,8 +354,18 @@ position = Vector2(7385.927, -612)
 texture = ExtResource("5_obmab")
 centered = false
 
+[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/Layer2_Gunung" unique_id=345298694]
+position = Vector2(17351.64, -612)
+texture = ExtResource("5_obmab")
+centered = false
+
 [node name="Layer3_Pohon" type="ParallaxLayer" parent="ParallaxBackground" unique_id=687354050]
 motion_scale = Vector2(1, 0.985)
+
+[node name="segmensblm" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=1532640512]
+position = Vector2(-1920, -600)
+texture = ExtResource("7_brmf5")
+centered = false
 
 [node name="segmen1" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=670291436]
 position = Vector2(0, -600)
@@ -362,30 +422,45 @@ position = Vector2(19200, -600)
 texture = ExtResource("12_nchwu")
 centered = false
 
-[node name="segmen12" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=1771873463]
-position = Vector2(21120, -600)
+[node name="segmen12" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=452601378]
+position = Vector2(22080, -301)
+texture = ExtResource("7_brmf5")
+
+[node name="segmen17" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=1771873463]
+position = Vector2(30715, -600)
 texture = ExtResource("13_jl0o5")
 centered = false
 
-[node name="segmen13" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=413459293]
-position = Vector2(23040, -759)
+[node name="segmen18" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=413459293]
+position = Vector2(32635, -759)
 texture = ExtResource("14_27rn8")
 centered = false
 
-[node name="segmen14" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=490308858]
-position = Vector2(24960, -600)
+[node name="segmen19" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=490308858]
+position = Vector2(34555, -600)
 texture = ExtResource("15_g70tv")
 centered = false
 
-[node name="segmen15" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=1327019265]
-position = Vector2(26880, -600)
+[node name="segmen20" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=1327019265]
+position = Vector2(36475, -600)
 texture = ExtResource("16_8xd0n")
 centered = false
 
-[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=1532640512]
-position = Vector2(-1920, -600)
+[node name="segmen13" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=546903914]
+position = Vector2(24000, -300)
+texture = ExtResource("11_skjib")
+
+[node name="segmen14" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=732934406]
+position = Vector2(25919, -231)
+texture = ExtResource("9_wo2hg")
+
+[node name="segmen15" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=2114239493]
+position = Vector2(27839, -298)
 texture = ExtResource("7_brmf5")
-centered = false
+
+[node name="segmen16" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=461658961]
+position = Vector2(29759, -299)
+texture = ExtResource("7_brmf5")
 
 [node name="Layer4_Jalan" type="ParallaxLayer" parent="ParallaxBackground" unique_id=513096784]
 
@@ -434,6 +509,11 @@ position = Vector2(15360, -11.5)
 texture = ExtResource("18_57bab")
 centered = false
 
+[node name="segmen18" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1216840691]
+position = Vector2(24960, -11.5)
+texture = ExtResource("18_57bab")
+centered = false
+
 [node name="segmen10" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=169855166]
 position = Vector2(17280, -11.5)
 texture = ExtResource("17_dv6x6")
@@ -444,23 +524,48 @@ position = Vector2(19200, -11.5)
 texture = ExtResource("17_dv6x6")
 centered = false
 
+[node name="segmen16" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=369462063]
+position = Vector2(21120, -11.5)
+texture = ExtResource("17_dv6x6")
+centered = false
+
+[node name="segmen17" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1649234089]
+position = Vector2(23040, -11.5)
+texture = ExtResource("17_dv6x6")
+centered = false
+
+[node name="segmen19" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1178720985]
+position = Vector2(26880, -11.5)
+texture = ExtResource("17_dv6x6")
+centered = false
+
+[node name="segmen20" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1850820023]
+position = Vector2(28800, -11.5)
+texture = ExtResource("17_dv6x6")
+centered = false
+
 [node name="segmen12" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=423883416]
-position = Vector2(21120, -174.5)
+position = Vector2(30720, -174.5)
 texture = ExtResource("19_uikh3")
 centered = false
 
 [node name="segmen13" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1515204320]
-position = Vector2(23040, -167)
+position = Vector2(32640, -167)
 texture = ExtResource("20_1y7dh")
 centered = false
 
 [node name="segmen14" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=359323560]
-position = Vector2(24960, -174.5)
+position = Vector2(34560, -174.5)
 texture = ExtResource("21_8uy4y")
 centered = false
 
 [node name="segmen15" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=596417470]
-position = Vector2(26880, -11.5)
+position = Vector2(36480, -11.5)
+texture = ExtResource("17_dv6x6")
+centered = false
+
+[node name="segmen21" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=928392163]
+position = Vector2(38395, -11.5)
 texture = ExtResource("17_dv6x6")
 centered = false
 
@@ -476,66 +581,13 @@ centered = false
 
 [node name="Player" parent="." unique_id=366290242 instance=ExtResource("22_3ae1f")]
 position = Vector2(-83, -53)
+wheelie_sensitivity = 40.0
+stoppie_sensitivity = 60.0
+air_rotation_speed = 20.0
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1430702250]
 offset = Vector2(300, -100)
 position_smoothing_enabled = true
 
-[node name="HUD" type="CanvasLayer" parent="." unique_id=1031808748]
-
-[node name="DistanceLabel" type="Label" parent="HUD" unique_id=1811095667]
-offset_left = 30.0
-offset_top = 30.0
-offset_right = 138.0
-offset_bottom = 53.0
-text = "Distance: 0.00	"
-metadata/_edit_use_anchors_ = true
-
-[node name="MobileUI" type="CanvasLayer" parent="." unique_id=219618247]
-
-[node name="Btn_Gas" type="TouchScreenButton" parent="MobileUI" unique_id=29448081]
-position = Vector2(1387.0001, 800)
-scale = Vector2(0.909, 0.784)
-texture_normal = ExtResource("23_47sh7")
-texture_pressed = ExtResource("24_y4nd6")
-shape_centered = false
-action = "gas"
-
-[node name="Btn_Rem" type="TouchScreenButton" parent="MobileUI" unique_id=1314027493]
-position = Vector2(368, 800)
-scale = Vector2(0.909, 0.784)
-texture_normal = ExtResource("25_tstgp")
-texture_pressed = ExtResource("26_f4ojf")
-shape_centered = false
-action = "rem"
-
-[node name="BarBensin" type="TextureProgressBar" parent="MobileUI" unique_id=1350165083]
-offset_left = 613.0
-offset_top = 53.0
-offset_right = 1307.0
-offset_bottom = 161.0
-texture_under = ExtResource("27_nk4x4")
-texture_progress = ExtResource("28_3m71o")
-
-[node name="Speedometer" type="TextureRect" parent="MobileUI" unique_id=101079604]
-offset_left = 812.0
-offset_top = 801.0
-offset_right = 1324.0
-offset_bottom = 1313.0
-scale = Vector2(0.6, 0.6)
-texture = ExtResource("29_julxu")
-
-[node name="Jarum" type="TextureRect" parent="MobileUI/Speedometer" unique_id=1175134845]
-layout_mode = 0
-offset_top = 75.0
-offset_right = 512.0
-offset_bottom = 587.0
-pivot_offset = Vector2(257, 232.56)
-texture = ExtResource("30_i5imn")
-
-[node name="Btn_Pause" type="TouchScreenButton" parent="MobileUI" unique_id=323172025]
-position = Vector2(1744, 50)
-texture_normal = ExtResource("31_31b3g")
-texture_pressed = ExtResource("31_31b3g")
-
-[connection signal="pressed" from="MobileUI/Btn_Pause" to="Player" method="_on_btn_pause_pressed"]
+[node name="MobileUI" parent="." unique_id=102324405 instance=ExtResource("26_kg7hy")]
+process_mode = 3
