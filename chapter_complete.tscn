@@ -2,6 +2,19 @@
 
 [ext_resource type="Texture2D" uid="uid://brra50juekl6c" path="res://assets/sprites/Asset/ui/BGMENU.png" id="1_431fx"]
 [ext_resource type="Texture2D" uid="uid://ij8almtxooiu" path="res://assets/sprites/Asset/ui/pop_up.png" id="2_3gmym"]
+[ext_resource type="Texture2D" uid="uid://crfbl55i83p8w" path="res://assets/sprites/Asset/ui/Title_Chapter1.png" id="3_ca5mq"]
+[ext_resource type="Texture2D" uid="uid://c34a10u6y76mb" path="res://assets/sprites/Asset/ui/Title_Chapter2.png" id="4_2misd"]
+[ext_resource type="Texture2D" uid="uid://dbb06n4l7xphd" path="res://assets/sprites/Asset/ui/Title_Chapter3.png" id="5_u3ss3"]
+[ext_resource type="Texture2D" uid="uid://cjk488fu6cc1q" path="res://assets/sprites/Asset/ui/raka.png" id="6_xfovf"]
+[ext_resource type="Texture2D" uid="uid://b4etwgkvnu64i" path="res://assets/sprites/Asset/ui/time.png" id="7_23752"]
+[ext_resource type="Texture2D" uid="uid://cu0f1bnxy52py" path="res://assets/sprites/Asset/ui/BegalDistance.png" id="8_nuvx1"]
+[ext_resource type="Texture2D" uid="uid://cb3pbeb40ori8" path="res://assets/sprites/Asset/ui/mainmenu_normal.png" id="9_kwcc7"]
+[ext_resource type="Texture2D" uid="uid://cwt33i41ka7fj" path="res://assets/sprites/Asset/ui/mainmenu_pressed.png" id="10_q17p6"]
+[ext_resource type="Texture2D" uid="uid://mh1m2ni8v0tu" path="res://assets/sprites/Asset/ui/restart3_normal.png" id="11_lsb00"]
+[ext_resource type="Texture2D" uid="uid://cfao2dcuqplxe" path="res://assets/sprites/Asset/ui/restart3_pressed.png" id="12_xbyel"]
+[ext_resource type="Texture2D" uid="uid://drpkoq2wbme1k" path="res://assets/sprites/Asset/ui/next_normal.png" id="13_vb4hv"]
+[ext_resource type="Texture2D" uid="uid://etfhxx8qmqri" path="res://assets/sprites/Asset/ui/next_pressed.png" id="14_mgujt"]
+[ext_resource type="FontFile" uid="uid://jq0tayx5joal" path="res://assets/sprites/Asset/ui/determination.ttf" id="15_23752"]
 
 [node name="ChapterComplete" type="Control" unique_id=506696837]
 layout_mode = 3
@@ -34,3 +47,102 @@ offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("2_3gmym")
+
+[node name="Title_Chapter1" type="TextureRect" parent="." unique_id=1368871618]
+layout_mode = 0
+offset_left = 777.0
+offset_top = 200.0
+offset_right = 1138.0
+offset_bottom = 296.0
+texture = ExtResource("3_ca5mq")
+
+[node name="Title_Chapter2" type="TextureRect" parent="." unique_id=368229104]
+visible = false
+layout_mode = 0
+offset_left = 777.0
+offset_top = 200.0
+offset_right = 1138.0
+offset_bottom = 296.0
+texture = ExtResource("4_2misd")
+
+[node name="Title_Chapter3" type="TextureRect" parent="." unique_id=551517616]
+visible = false
+layout_mode = 0
+offset_left = 777.0
+offset_top = 200.0
+offset_right = 1138.0
+offset_bottom = 296.0
+texture = ExtResource("5_u3ss3")
+
+[node name="Raka" type="TextureRect" parent="." unique_id=2004329031]
+layout_mode = 0
+offset_left = 421.0
+offset_top = 463.5
+offset_right = 901.0
+offset_bottom = 818.5
+texture = ExtResource("6_xfovf")
+
+[node name="Time" type="TextureRect" parent="." unique_id=883807917]
+layout_mode = 0
+offset_left = 1141.0
+offset_top = 427.0
+offset_right = 1296.0
+offset_bottom = 477.0
+texture = ExtResource("7_23752")
+
+[node name="BegalDistance" type="TextureRect" parent="." unique_id=1441305841]
+layout_mode = 0
+offset_left = 936.0
+offset_top = 602.0
+offset_right = 1499.0
+offset_bottom = 652.0
+texture = ExtResource("8_nuvx1")
+
+[node name="Btn_MainMenu" type="TextureButton" parent="." unique_id=1021548995]
+layout_mode = 0
+offset_left = 936.0
+offset_top = 772.0
+offset_right = 1142.0
+offset_bottom = 858.0
+texture_normal = ExtResource("9_kwcc7")
+texture_pressed = ExtResource("10_q17p6")
+
+[node name="Btn_Restart3" type="TextureButton" parent="." unique_id=1016264771]
+layout_mode = 0
+offset_left = 1176.0
+offset_top = 772.0
+offset_right = 1350.0
+offset_bottom = 858.0
+texture_normal = ExtResource("11_lsb00")
+texture_pressed = ExtResource("12_xbyel")
+
+[node name="Btn_Next" type="TextureButton" parent="." unique_id=849783155]
+layout_mode = 0
+offset_left = 1384.0
+offset_top = 772.0
+offset_right = 1502.0
+offset_bottom = 858.0
+texture_normal = ExtResource("13_vb4hv")
+texture_pressed = ExtResource("14_mgujt")
+
+[node name="Label_Time" type="Label" parent="." unique_id=627200528]
+layout_mode = 0
+offset_left = 1163.0
+offset_top = 493.0
+offset_right = 1287.0
+offset_bottom = 557.0
+theme_override_colors/font_color = Color(0.9882353, 0.45490196, 0.27058825, 1)
+theme_override_fonts/font = ExtResource("15_23752")
+theme_override_font_sizes/font_size = 48
+text = "00:25"
+
+[node name="Label_BegalDistance" type="Label" parent="." unique_id=2004860173]
+layout_mode = 0
+offset_left = 1145.0
+offset_top = 660.0
+offset_right = 1301.0
+offset_bottom = 724.0
+theme_override_colors/font_color = Color(0.9882353, 0.45490196, 0.27058825, 1)
+theme_override_fonts/font = ExtResource("15_23752")
+theme_override_font_sizes/font_size = 48
+text = "2000 M"

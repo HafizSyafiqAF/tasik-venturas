@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://bhmx5p5i2x4lf"]
+
+[ext_resource type="Texture2D" uid="uid://brra50juekl6c" path="res://assets/sprites/Asset/ui/BGMENU.png" id="1_woa3c"]
+[ext_resource type="Texture2D" uid="uid://ij8almtxooiu" path="res://assets/sprites/Asset/ui/pop_up.png" id="2_dd2jf"]
+[ext_resource type="Texture2D" uid="uid://bag08q3n7wpb6" path="res://assets/sprites/Asset/ui/Title_GameOver.png" id="3_ku74v"]
+[ext_resource type="Texture2D" uid="uid://cjk488fu6cc1q" path="res://assets/sprites/Asset/ui/raka.png" id="4_nm4t2"]
+[ext_resource type="Texture2D" uid="uid://b4etwgkvnu64i" path="res://assets/sprites/Asset/ui/time.png" id="5_745m4"]
+[ext_resource type="Texture2D" uid="uid://cb3pbeb40ori8" path="res://assets/sprites/Asset/ui/mainmenu_normal.png" id="6_kjrwi"]
+[ext_resource type="Texture2D" uid="uid://cwt33i41ka7fj" path="res://assets/sprites/Asset/ui/mainmenu_pressed.png" id="7_olga5"]
+[ext_resource type="Texture2D" uid="uid://mh1m2ni8v0tu" path="res://assets/sprites/Asset/ui/restart3_normal.png" id="8_13ri0"]
+[ext_resource type="Texture2D" uid="uid://cfao2dcuqplxe" path="res://assets/sprites/Asset/ui/restart3_pressed.png" id="9_lmfuw"]
+[ext_resource type="FontFile" uid="uid://jq0tayx5joal" path="res://assets/sprites/Asset/ui/determination.ttf" id="10_k7c8f"]
+
+[node name="game_over" type="Control" unique_id=2111969411]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BG" type="TextureRect" parent="." unique_id=1013749367]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_woa3c")
+
+[node name="Pop_up" type="TextureRect" parent="." unique_id=1781725184]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_dd2jf")
+
+[node name="Title_GameOver" type="TextureRect" parent="." unique_id=1800687795]
+layout_mode = 0
+offset_left = 773.0
+offset_top = 220.0
+offset_right = 1146.0
+offset_bottom = 273.0
+texture = ExtResource("3_ku74v")
+
+[node name="Raka" type="TextureRect" parent="." unique_id=16343105]
+layout_mode = 0
+offset_left = 421.0
+offset_top = 463.5
+offset_right = 901.0
+offset_bottom = 818.5
+texture = ExtResource("4_nm4t2")
+
+[node name="Time" type="TextureRect" parent="." unique_id=1993179920]
+layout_mode = 0
+offset_left = 1114.0
+offset_top = 564.0
+offset_right = 1269.0
+offset_bottom = 614.0
+texture = ExtResource("5_745m4")
+
+[node name="Btn_MainMenu" type="TextureButton" parent="." unique_id=432905815]
+layout_mode = 0
+offset_left = 982.0
+offset_top = 772.0
+offset_right = 1188.0
+offset_bottom = 858.0
+texture_normal = ExtResource("6_kjrwi")
+texture_pressed = ExtResource("7_olga5")
+
+[node name="Btn_Restart3" type="TextureButton" parent="." unique_id=1030778142]
+layout_mode = 0
+offset_left = 1222.0
+offset_top = 772.0
+offset_right = 1396.0
+offset_bottom = 858.0
+texture_normal = ExtResource("8_13ri0")
+texture_pressed = ExtResource("9_lmfuw")
+
+[node name="Label_Time" type="Label" parent="." unique_id=869115059]
+layout_mode = 0
+offset_left = 1138.0
+offset_top = 636.0
+offset_right = 1262.0
+offset_bottom = 700.0
+theme_override_colors/font_color = Color(0.9882353, 0.45490196, 0.27058825, 1)
+theme_override_fonts/font = ExtResource("10_k7c8f")
+theme_override_font_sizes/font_size = 48
+text = "00:25"
+
+[node name="Label_KALAH" type="Label" parent="." unique_id=102222209]
+layout_mode = 0
+offset_left = 1047.0
+offset_top = 440.0
+offset_right = 1367.0
+offset_bottom = 504.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = 3
+theme_override_constants/paragraph_spacing = 0
+theme_override_fonts/font = ExtResource("10_k7c8f")
+theme_override_font_sizes/font_size = 48
+text = "BENSIN HABIS"

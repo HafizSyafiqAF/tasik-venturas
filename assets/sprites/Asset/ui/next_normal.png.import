@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://fvrcmgrk3atj"
-path="res://.godot/imported/QuitGame_normal.png-de91979844bdee4a41fd920a50f05854.ctex"
+uid="uid://drpkoq2wbme1k"
+path="res://.godot/imported/next_normal.png-85f79cc62f08c351764b6a1b29e13f8e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/Asset/ui/QuitGame_normal.png"
-dest_files=["res://.godot/imported/QuitGame_normal.png-de91979844bdee4a41fd920a50f05854.ctex"]
+source_file="res://assets/sprites/Asset/ui/next_normal.png"
+dest_files=["res://.godot/imported/next_normal.png-85f79cc62f08c351764b6a1b29e13f8e.ctex"]
 
 [params]
 

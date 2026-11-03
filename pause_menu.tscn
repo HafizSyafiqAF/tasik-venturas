@@ -9,8 +9,8 @@
 [ext_resource type="Texture2D" uid="uid://dn7aq3xsf64fs" path="res://assets/sprites/Asset/ui/RESTART_pressed.png" id="6_1meuf"]
 [ext_resource type="Texture2D" uid="uid://dnlsjv7bin30v" path="res://assets/sprites/Asset/ui/SETTINGS2_normal.png" id="7_0q2ao"]
 [ext_resource type="Texture2D" uid="uid://fni62rdm57q6" path="res://assets/sprites/Asset/ui/SETTINGS2_pressed.png" id="8_oasv2"]
-[ext_resource type="Texture2D" uid="uid://fvrcmgrk3atj" path="res://assets/sprites/Asset/ui/QuitGame_normal.png" id="9_udgxo"]
-[ext_resource type="Texture2D" uid="uid://dkarclgb4v2ev" path="res://assets/sprites/Asset/ui/QuitGame_pressed.png" id="10_fijrc"]
+[ext_resource type="Texture2D" uid="uid://cb3pbeb40ori8" path="res://assets/sprites/Asset/ui/mainmenu_normal.png" id="10_jpy7o"]
+[ext_resource type="Texture2D" uid="uid://cwt33i41ka7fj" path="res://assets/sprites/Asset/ui/mainmenu_pressed.png" id="11_dhsdr"]
 [ext_resource type="Texture2D" uid="uid://c7sqpnk5kdllj" path="res://assets/sprites/Asset/ui/close_normal.png" id="11_jpy7o"]
 [ext_resource type="Texture2D" uid="uid://bofwmfnvxusbx" path="res://assets/sprites/Asset/ui/Close_pressed.png" id="12_dhsdr"]
 [ext_resource type="Texture2D" uid="uid://dmx4tipfwooaf" path="res://assets/sprites/Asset/ui/Title_Settings.png" id="13_do3q5"]
@@ -18,8 +18,8 @@
 [ext_resource type="Texture2D" uid="uid://big45yf6j41el" path="res://assets/sprites/Asset/ui/tombol_slider.png" id="15_0cee4"]
 [ext_resource type="Texture2D" uid="uid://crn5wnwt8g4hw" path="res://assets/sprites/Asset/ui/Title_SFX.png" id="16_q77ma"]
 [ext_resource type="Texture2D" uid="uid://5l2x2shpojmu" path="res://assets/sprites/Asset/ui/Title_Credits.png" id="17_jpy7o"]
-[ext_resource type="Texture2D" uid="uid://bog6y3yqqa376" path="res://assets/sprites/Asset/ui/Title_QuitGame.png" id="18_dhsdr"]
-[ext_resource type="Texture2D" uid="uid://dag101dfvimpd" path="res://assets/sprites/Asset/ui/QuitConfirm.png" id="19_wpuol"]
+[ext_resource type="Texture2D" uid="uid://dhjwfq3prymjq" path="res://assets/sprites/Asset/ui/Title_MainMenu.png" id="19_dhsdr"]
+[ext_resource type="Texture2D" uid="uid://cthgl211uiv2q" path="res://assets/sprites/Asset/ui/mainmenu_confirm.png" id="19_jpy7o"]
 [ext_resource type="Texture2D" uid="uid://8jf8wmt1qkvi" path="res://assets/sprites/Asset/ui/YesQuit_normal.png" id="20_g8p0d"]
 [ext_resource type="Texture2D" uid="uid://c6gscoev28xya" path="res://assets/sprites/Asset/ui/YesQuit_pressed.png" id="21_fgo16"]
 [ext_resource type="Texture2D" uid="uid://d0gvcaeogkqw7" path="res://assets/sprites/Asset/ui/NoQuit_normal.png" id="22_gb0yf"]
@@ -113,14 +113,14 @@ offset_bottom = 534.0
 texture_normal = ExtResource("7_0q2ao")
 texture_pressed = ExtResource("8_oasv2")
 
-[node name="Btn_QuitGame" type="TextureButton" parent="Popup_Paused" unique_id=1205579387]
+[node name="Btn_MainMenu" type="TextureButton" parent="Popup_Paused" unique_id=1205579387]
 layout_mode = 0
-offset_left = 483.0
-offset_top = 613.0
-offset_right = 729.0
+offset_left = 504.0
+offset_top = 616.0
+offset_right = 710.0
 offset_bottom = 702.0
-texture_normal = ExtResource("9_udgxo")
-texture_pressed = ExtResource("10_fijrc")
+texture_normal = ExtResource("10_jpy7o")
+texture_pressed = ExtResource("11_dhsdr")
 
 [node name="Popup_Settings" type="TextureRect" parent="." unique_id=205510419]
 visible = false
@@ -209,7 +209,7 @@ offset_right = 1111.0
 offset_bottom = 753.0
 texture = ExtResource("17_jpy7o")
 
-[node name="Popup_QuitGame" type="TextureRect" parent="." unique_id=908045011]
+[node name="Popup_MainMenu" type="TextureRect" parent="." unique_id=908045011]
 visible = false
 layout_mode = 1
 anchors_preset = 8
@@ -225,23 +225,23 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_a32ks")
 
-[node name="Title_QuitGame" type="TextureRect" parent="Popup_QuitGame" unique_id=1961248292]
+[node name="Title_MainMenu" type="TextureRect" parent="Popup_MainMenu" unique_id=1961248292]
 layout_mode = 0
 offset_left = 445.0
-offset_top = 85.0
+offset_top = 80.0
 offset_right = 766.0
-offset_bottom = 144.0
-texture = ExtResource("18_dhsdr")
+offset_bottom = 139.0
+texture = ExtResource("19_dhsdr")
 
-[node name="QuitConfirm" type="TextureRect" parent="Popup_QuitGame" unique_id=1097196453]
+[node name="MainMenuConfirm" type="TextureRect" parent="Popup_MainMenu" unique_id=1097196453]
 layout_mode = 0
 offset_left = 283.5
-offset_top = 387.5
+offset_top = 374.0
 offset_right = 925.5
-offset_bottom = 427.5
-texture = ExtResource("19_wpuol")
+offset_bottom = 449.0
+texture = ExtResource("19_jpy7o")
 
-[node name="Btn_QuitYes" type="TextureButton" parent="Popup_QuitGame" unique_id=1181361350]
+[node name="Btn_MainMenuYes" type="TextureButton" parent="Popup_MainMenu" unique_id=1181361350]
 layout_mode = 0
 offset_left = 391.0
 offset_top = 535.5
@@ -250,7 +250,7 @@ offset_bottom = 610.5
 texture_normal = ExtResource("20_g8p0d")
 texture_pressed = ExtResource("21_fgo16")
 
-[node name="Btn_QuitNo" type="TextureButton" parent="Popup_QuitGame" unique_id=1650945250]
+[node name="Btn_MainMenuNo" type="TextureButton" parent="Popup_MainMenu" unique_id=1650945250]
 layout_mode = 0
 offset_left = 731.0
 offset_top = 535.5
@@ -312,4 +312,4 @@ texture_pressed = ExtResource("29_gb0yf")
 [connection signal="pressed" from="Popup_Paused/Btn_Resume" to="." method="_on_btn_resume_pressed"]
 [connection signal="pressed" from="Popup_Paused/Btn_Restart" to="." method="_on_btn_restart_pressed"]
 [connection signal="pressed" from="Popup_Paused/Btn_Settings2" to="." method="_on_btn_settings_2_pressed"]
-[connection signal="pressed" from="Popup_Paused/Btn_QuitGame" to="." method="_on_btn_quit_game_pressed"]
+[connection signal="pressed" from="Popup_Paused/Btn_MainMenu" to="." method="_on_btn_quit_game_pressed"]
