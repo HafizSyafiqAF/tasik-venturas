@@ -1,88 +1,205 @@
+
 extends Control
 
-# Referensi ke semua panel popup berdasarkan struktur node-mu
-@onready var popup_paused = $Popup_Paused
-@onready var popup_restart = $Popup_Restart
-@onready var popup_main_menu = $Popup_MainMenu
-@onready var popup_settings = $Popup_Settings
+# ==========================================
+# REFERENSI NODE POPUP
+# ==========================================
+
+@onready var popup_paused: Control = $Popup_Paused
+@onready var popup_restart: Control = $Popup_Restart
+@onready var popup_main_menu: Control = $Popup_MainMenu
+@onready var popup_settings: Control = $Popup_Settings
+
+@onready var slider_music: HSlider = $Popup_Settings/Slider_Music
+@onready var slider_sfx: HSlider = $Popup_Settings/Slider_SFX
+
+
+# ==========================================
+# AUDIO BUS
+# ==========================================
+
+var music_bus: int = -1
+var sfx_bus: int = -1
+
+
+# ==========================================
+# READY
+# ==========================================
 
 func _ready() -> void:
-	# Pastikan saat game mulai, menu pause tidak terlihat
-	hide() 
-	
-	# (Opsional) Mengatur nilai awal slider sesuai volume saat ini
-	# Asumsi slider menggunakan range 0.0 sampai 1.0
-	var music_bus = AudioServer.get_bus_index("Music")
-	var sfx_bus = AudioServer.get_bus_index("SFX")
-	
-	if $Popup_Settings/Slider_Music != null and music_bus != -1:
-		$Popup_Settings/Slider_Music.value = db_to_linear(AudioServer.get_bus_volume_db(music_bus))
-	if $Popup_Settings/Slider_SFX != null and sfx_bus != -1:
-		$Popup_Settings/Slider_SFX.value = db_to_linear(AudioServer.get_bus_volume_db(sfx_bus))
+
+	# Tetap aktif ketika game pause
+	process_mode = Node.PROCESS_MODE_ALWAYS
+
+	# Sembunyikan semua popup saat awal
+	hide_all_popups()
+	hide()
+
+	# Cari Audio Bus
+	music_bus = AudioServer.get_bus_index("Music")
+	sfx_bus = AudioServer.get_bus_index("SFX")
+
+	# Atur slider Music
+	if music_bus != -1:
+		slider_music.value = db_to_linear(
+			AudioServer.get_bus_volume_db(music_bus)
+		)
+	else:
+		push_warning("Audio Bus Music tidak ditemukan!")
+
+	# Atur slider SFX
+	if sfx_bus != -1:
+		slider_sfx.value = db_to_linear(
+			AudioServer.get_bus_volume_db(sfx_bus)
+		)
+	else:
+		push_warning("Audio Bus SFX tidak ditemukan!")
+
 
 # ==========================================
-# 1. MENU PAUSE UTAMA (Popup_Paused)
+# SEMBUNYIKAN SEMUA POPUP
 # ==========================================
+
+func hide_all_popups() -> void:
+
+	popup_paused.hide()
+	popup_restart.hide()
+	popup_main_menu.hide()
+	popup_settings.hide()
+
+
+# ==========================================
+# MEMBUKA PAUSE MENU
+# ==========================================
+
+func open_pause_menu() -> void:
+
+	if get_tree().paused:
+		return
+
+	show()
+	hide_all_popups()
+
+	popup_paused.show()
+	get_tree().paused = true
+
+
+# ==========================================
+# 1. RESUME
+# ==========================================
+
 func _on_btn_resume_pressed() -> void:
-	# Lanjutkan game
+
 	get_tree().paused = false
-	hide() 
+
+	hide_all_popups()
+	hide()
+
+
+# ==========================================
+# 2. RESTART
+# ==========================================
 
 func _on_btn_restart_pressed() -> void:
-	# Buka konfirmasi restart
+
 	popup_paused.hide()
 	popup_restart.show()
 
-func _on_btn_settings_2_pressed() -> void:
-	# Buka panel settings
-	popup_paused.hide()
-	popup_settings.show()
 
-func _on_btn_main_menu_pressed() -> void:
-	# Buka konfirmasi main menu
-	popup_paused.hide()
-	popup_main_menu.show()
-
-# ==========================================
-# 2. KONFIRMASI RESTART (Popup_Restart)
-# ==========================================
 func _on_btn_restart_2_pressed() -> void:
+
 	get_tree().paused = false
 	get_tree().reload_current_scene()
 
+
 func _on_btn_cancel_pressed() -> void:
+
 	popup_restart.hide()
 	popup_paused.show()
 
-# ==========================================
-# 3. KONFIRMASI MAIN MENU (Popup_MainMenu)
-# ==========================================
-func _on_btn_main_menu_yes_pressed() -> void:
-	get_tree().paused = false
-	get_tree().change_scene_to_file("res://main_menu.tscn") # Sesuaikan path-nya
-
-func _on_btn_main_menu_no_pressed() -> void:
-	popup_main_menu.hide()
-	popup_paused.show()
 
 # ==========================================
-# 4. PENGATURAN / SETTINGS (Popup_Settings)
+# 3. SETTINGS
 # ==========================================
+
+func _on_btn_settings_2_pressed() -> void:
+
+	popup_paused.hide()
+	popup_settings.show()
+
+
 func _on_btn_close_pressed() -> void:
-	# Tombol X untuk menutup settings
+
 	popup_settings.hide()
 	popup_paused.show()
 
-# Fungsi untuk Slider Music
-func _on_slider_music_value_changed(value: float) -> void:
-	# Pastikan kamu sudah membuat Audio Bus bernama "Music" di tab Audio bawah
-	var bus_index = AudioServer.get_bus_index("Music")
-	if bus_index != -1:
-		AudioServer.set_bus_volume_db(bus_index, linear_to_db(value))
 
-# Fungsi untuk Slider SFX
+# ==========================================
+# 4. MAIN MENU
+# ==========================================
+
+func _on_btn_main_menu_pressed() -> void:
+
+	popup_paused.hide()
+	popup_main_menu.show()
+
+
+func _on_btn_main_menu_yes_pressed() -> void:
+
+	# Lepaskan kondisi pause
+	get_tree().paused = false
+
+	# Periksa lokasi file Main Menu
+	var main_menu_path = "res://main_menu.tscn"
+
+	if not ResourceLoader.exists(main_menu_path):
+		push_error("Main Menu tidak ditemukan: " + main_menu_path)
+		return
+
+	# Pindah scene
+	var error = get_tree().change_scene_to_file(main_menu_path)
+
+	if error != OK:
+		push_error("Gagal berpindah ke Main Menu. Error: " + str(error))
+
+
+func _on_btn_main_menu_no_pressed() -> void:
+
+	popup_main_menu.hide()
+	popup_paused.show()
+
+
+# ==========================================
+# 5. SLIDER MUSIC
+# ==========================================
+
+func _on_slider_music_value_changed(value: float) -> void:
+
+	if music_bus == -1:
+		return
+
+	if value <= 0.001:
+		AudioServer.set_bus_volume_db(music_bus, -80.0)
+	else:
+		AudioServer.set_bus_volume_db(
+			music_bus,
+			linear_to_db(value)
+		)
+
+
+# ==========================================
+# 6. SLIDER SFX
+# ==========================================
+
 func _on_slider_sfx_value_changed(value: float) -> void:
-	# Pastikan kamu sudah membuat Audio Bus bernama "SFX" di tab Audio bawah
-	var bus_index = AudioServer.get_bus_index("SFX")
-	if bus_index != -1:
-		AudioServer.set_bus_volume_db(bus_index, linear_to_db(value))
+
+	if sfx_bus == -1:
+		return
+
+	if value <= 0.001:
+		AudioServer.set_bus_volume_db(sfx_bus, -80.0)
+	else:
+		AudioServer.set_bus_volume_db(
+			sfx_bus,
+			linear_to_db(value)
+		)
