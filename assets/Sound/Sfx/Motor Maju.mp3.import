@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://du18344jhggoh"
+path="res://.godot/imported/Motor Maju.mp3-d26c0ab8de73e464563e4ef30cd6c071.mp3str"
+
+[deps]
+
+source_file="res://assets/Sound/Sfx/Motor Maju.mp3"
+dest_files=["res://.godot/imported/Motor Maju.mp3-d26c0ab8de73e464563e4ef30cd6c071.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

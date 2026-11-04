@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://eaxxftlb3sgl"
+path="res://.godot/imported/Audiens Clapping.mp3-4973ce79b810fad4528d44f9945b4b5f.mp3str"
+
+[deps]
+
+source_file="res://assets/Sound/Sfx/Audiens Clapping.mp3"
+dest_files=["res://.godot/imported/Audiens Clapping.mp3-4973ce79b810fad4528d44f9945b4b5f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
