@@ -12,6 +12,8 @@
 [ext_resource type="Texture2D" uid="uid://cv4e8oqms488x" path="res://assets/sprites/Asset/ui/ui-game/jarum-speedo.png" id="8_qkknv"]
 [ext_resource type="Texture2D" uid="uid://cepa6gqwmc24o" path="res://assets/sprites/Asset/ui/ui-game/Pause.png" id="9_uxdf7"]
 [ext_resource type="PackedScene" uid="uid://bhipplgf7d8ud" path="res://pause_menu.tscn" id="11_0m4u7"]
+[ext_resource type="PackedScene" uid="uid://bhmx5p5i2x4lf" path="res://game_over.tscn" id="13_5n1hp"]
+[ext_resource type="PackedScene" uid="uid://b8376gfvc7ac6" path="res://chapter_complete.tscn" id="14_eld54"]
 
 [node name="MobileUI" type="CanvasLayer" unique_id=102324405]
 script = ExtResource("1_apjy4")
@@ -26,6 +28,7 @@ script = ExtResource("1_mphia")
 metadata/_edit_use_anchors_ = true
 
 [node name="Btn_Gas" type="TouchScreenButton" parent="." unique_id=1828172449]
+process_mode = 1
 position = Vector2(1387.0001, 800)
 scale = Vector2(0.909, 0.784)
 texture_normal = ExtResource("1_0i1j5")
@@ -34,6 +37,7 @@ shape_centered = false
 action = "gas"
 
 [node name="Btn_Rem" type="TouchScreenButton" parent="." unique_id=1272095381]
+process_mode = 1
 position = Vector2(368, 800)
 scale = Vector2(0.909, 0.784)
 texture_normal = ExtResource("3_0m4u7")
@@ -66,6 +70,7 @@ pivot_offset = Vector2(257, 232.56)
 texture = ExtResource("8_qkknv")
 
 [node name="Btn_Pause" type="TouchScreenButton" parent="." unique_id=1762584504]
+process_mode = 1
 position = Vector2(1744, 50)
 texture_normal = ExtResource("9_uxdf7")
 texture_pressed = ExtResource("9_uxdf7")
@@ -76,5 +81,17 @@ offset_left = 1.0
 offset_top = 4.0
 offset_right = 1.0
 offset_bottom = 4.0
+
+[node name="game_over" parent="." unique_id=2111969411 instance=ExtResource("13_5n1hp")]
+visible = false
+offset_left = 1.0
+offset_top = 4.0
+offset_right = 1.0
+offset_bottom = 4.0
+
+[node name="ChapterComplete" parent="." unique_id=506696837 instance=ExtResource("14_eld54")]
+visible = false
+offset_top = 2.0
+offset_bottom = 2.0
 
 [connection signal="pressed" from="Btn_Pause" to="." method="_on_btn_pause_pressed"]

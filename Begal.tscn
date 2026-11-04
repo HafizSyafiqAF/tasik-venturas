@@ -25,3 +25,6 @@ texture = ExtResource("3_4feh5")
 [node name="Sprite2D4" type="Sprite2D" parent="." unique_id=218104811]
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("1_sd64f")
+
+[node name="SensorTanah" type="RayCast2D" parent="." unique_id=1668476476]
+target_position = Vector2(0, 1000)

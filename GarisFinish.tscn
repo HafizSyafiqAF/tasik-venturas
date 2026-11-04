@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://c2718hepwvk6f"]
+
+[ext_resource type="Script" uid="uid://c3tqw6ib1p7d8" path="res://garis_finish.gd" id="1_4y3tx"]
+[ext_resource type="Texture2D" uid="uid://bgi15wg3tdbsl" path="res://assets/sprites/Asset/characters/NPC/TNI — Pixel 2D.png" id="2_a0ir8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ty2qq"]
+size = Vector2(54, 337)
+
+[node name="GarisFinish" type="Area2D" unique_id=1373476443]
+script = ExtResource("1_4y3tx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2136536470]
+position = Vector2(17, -39.5)
+shape = SubResource("RectangleShape2D_ty2qq")
+
+[node name="Tni—Pixel2d" type="Sprite2D" parent="." unique_id=1399031178]
+position = Vector2(85.00001, -21.999996)
+scale = Vector2(-0.52697676, 0.57676804)
+texture = ExtResource("2_a0ir8")
+
+[node name="Tni—Pixel2d2" type="Sprite2D" parent="." unique_id=1374457502]
+position = Vector2(85, 77.999985)
+scale = Vector2(-0.52697676, 0.57676804)
+texture = ExtResource("2_a0ir8")
+
+[node name="Tni—Pixel2d3" type="Sprite2D" parent="." unique_id=1835890159]
+position = Vector2(151, 1.5258789e-05)
+scale = Vector2(-0.52697676, 0.57676804)
+texture = ExtResource("2_a0ir8")
+
+[node name="Tni—Pixel2d4" type="Sprite2D" parent="." unique_id=2065538474]
+position = Vector2(155, 74.999985)
+scale = Vector2(-0.52697676, 0.57676804)
+texture = ExtResource("2_a0ir8")
+
+[node name="Tni—Pixel2d5" type="Sprite2D" parent="." unique_id=1643215785]
+position = Vector2(214, -20.999985)
+scale = Vector2(-0.52697676, 0.57676804)
+texture = ExtResource("2_a0ir8")
+
+[node name="Tni—Pixel2d6" type="Sprite2D" parent="." unique_id=584427426]
+position = Vector2(223, 64.999985)
+scale = Vector2(-0.52697676, 0.57676804)
+texture = ExtResource("2_a0ir8")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

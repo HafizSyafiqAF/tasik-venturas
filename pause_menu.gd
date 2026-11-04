@@ -1,23 +1,88 @@
-extends Control # Atau CanvasLayer/TextureRect, sesuaikan dengan node root kamu
+extends Control
 
-@onready var popup_settings = $Popup_Settings # Jika node ini sudah ada di scene
+# Referensi ke semua panel popup berdasarkan struktur node-mu
+@onready var popup_paused = $Popup_Paused
+@onready var popup_restart = $Popup_Restart
+@onready var popup_main_menu = $Popup_MainMenu
+@onready var popup_settings = $Popup_Settings
 
-# --- TOMBOL RESUME ---
-func _on_btn_resume_pressed():
-	hide() # Sembunyikan menu pause
-	get_tree().paused = false # Lanjutkan game
+func _ready() -> void:
+	# Pastikan saat game mulai, menu pause tidak terlihat
+	hide() 
+	
+	# (Opsional) Mengatur nilai awal slider sesuai volume saat ini
+	# Asumsi slider menggunakan range 0.0 sampai 1.0
+	var music_bus = AudioServer.get_bus_index("Music")
+	var sfx_bus = AudioServer.get_bus_index("SFX")
+	
+	if $Popup_Settings/Slider_Music != null and music_bus != -1:
+		$Popup_Settings/Slider_Music.value = db_to_linear(AudioServer.get_bus_volume_db(music_bus))
+	if $Popup_Settings/Slider_SFX != null and sfx_bus != -1:
+		$Popup_Settings/Slider_SFX.value = db_to_linear(AudioServer.get_bus_volume_db(sfx_bus))
 
-# --- TOMBOL RESTART (LANGSUNG RESTART) ---
-func _on_btn_restart_pressed():
-	get_tree().paused = false # Wajib di-unpause dulu sebelum reload scene!
+# ==========================================
+# 1. MENU PAUSE UTAMA (Popup_Paused)
+# ==========================================
+func _on_btn_resume_pressed() -> void:
+	# Lanjutkan game
+	get_tree().paused = false
+	hide() 
+
+func _on_btn_restart_pressed() -> void:
+	# Buka konfirmasi restart
+	popup_paused.hide()
+	popup_restart.show()
+
+func _on_btn_settings_2_pressed() -> void:
+	# Buka panel settings
+	popup_paused.hide()
+	popup_settings.show()
+
+func _on_btn_main_menu_pressed() -> void:
+	# Buka konfirmasi main menu
+	popup_paused.hide()
+	popup_main_menu.show()
+
+# ==========================================
+# 2. KONFIRMASI RESTART (Popup_Restart)
+# ==========================================
+func _on_btn_restart_2_pressed() -> void:
+	get_tree().paused = false
 	get_tree().reload_current_scene()
 
-# --- TOMBOL SETTINGS ---
-func _on_btn_settings_pressed():
-	if has_node("Popup_Settings"):
-		popup_settings.show()
+func _on_btn_cancel_pressed() -> void:
+	popup_restart.hide()
+	popup_paused.show()
 
-# --- TOMBOL QUIT GAME (KEMBALI KE LOBBY) ---
-func _on_btn_quit_game_pressed():
-	get_tree().paused = false # Wajib di-unpause dulu sebelum pindah scene!
-	get_tree().change_scene_to_file("res://main_menu.tscn") # Langsung mengarah ke main_menu.tscn
+# ==========================================
+# 3. KONFIRMASI MAIN MENU (Popup_MainMenu)
+# ==========================================
+func _on_btn_main_menu_yes_pressed() -> void:
+	get_tree().paused = false
+	get_tree().change_scene_to_file("res://main_menu.tscn") # Sesuaikan path-nya
+
+func _on_btn_main_menu_no_pressed() -> void:
+	popup_main_menu.hide()
+	popup_paused.show()
+
+# ==========================================
+# 4. PENGATURAN / SETTINGS (Popup_Settings)
+# ==========================================
+func _on_btn_close_pressed() -> void:
+	# Tombol X untuk menutup settings
+	popup_settings.hide()
+	popup_paused.show()
+
+# Fungsi untuk Slider Music
+func _on_slider_music_value_changed(value: float) -> void:
+	# Pastikan kamu sudah membuat Audio Bus bernama "Music" di tab Audio bawah
+	var bus_index = AudioServer.get_bus_index("Music")
+	if bus_index != -1:
+		AudioServer.set_bus_volume_db(bus_index, linear_to_db(value))
+
+# Fungsi untuk Slider SFX
+func _on_slider_sfx_value_changed(value: float) -> void:
+	# Pastikan kamu sudah membuat Audio Bus bernama "SFX" di tab Audio bawah
+	var bus_index = AudioServer.get_bus_index("SFX")
+	if bus_index != -1:
+		AudioServer.set_bus_volume_db(bus_index, linear_to_db(value))

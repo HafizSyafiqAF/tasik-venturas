@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bfbt8lq1kb6tg"]
+
+[ext_resource type="Texture2D" uid="uid://ewbpxyrvaela" path="res://assets/sprites/Asset/obstacles/Frame 100.png" id="1_l66vs"]
+
+[node name="Obstacle" type="StaticBody2D" unique_id=1954948114 groups=["bahaya"]]
+
+[node name="Kayu" type="Sprite2D" parent="." unique_id=678746242]
+rotation = -0.12217305
+scale = Vector2(0.8716451, 0.907372)
+texture = ExtResource("1_l66vs")
+centered = false
+
+[node name="CollKayu" type="CollisionPolygon2D" parent="." unique_id=477423046]
+position = Vector2(156.00002, 68.99999)
+rotation = -0.34906584
+scale = Vector2(0.9999998, 0.9999999)
+polygon = PackedVector2Array(-127.51929, -59.444336, -135.38916, -26.126709, -131.21234, 6.2546997, -42.535767, 25.760223, 153.4524, 31.11499, 164.74255, -11.599548, 155.26953, -46.97278, 8.746582, -44.965515, -77.200806, -48.579163)

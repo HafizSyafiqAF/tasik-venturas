@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b253dmv6vb8mm"]
+
+[ext_resource type="Texture2D" uid="uid://cxr7dvhycmns4" path="res://assets/sprites/Asset/obstacles/Frame 169.png" id="3_wxurh"]
+
+[node name="Obstacle" type="StaticBody2D" unique_id=1065290795 groups=["bahaya"]]
+
+[node name="Lampu" type="Sprite2D" parent="." unique_id=680934115]
+texture = ExtResource("3_wxurh")
+
+[node name="CollLampu" type="CollisionPolygon2D" parent="." unique_id=1025531317]
+polygon = PackedVector2Array(-231, 1, 120, -140, 175, -129, 232, 10)

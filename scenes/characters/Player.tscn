@@ -16,7 +16,7 @@ radius = 21.834934
 [sub_resource type="CircleShape2D" id="CircleShape2D_ty2qq"]
 radius = 12.0
 
-[node name="Player" type="RigidBody2D" unique_id=366290242]
+[node name="Player" type="RigidBody2D" unique_id=366290242 groups=["player"]]
 gravity_scale = 1.8
 script = ExtResource("1_pq8s5")
 wheelie_sensitivity = 8.0

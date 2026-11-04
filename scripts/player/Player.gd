@@ -1,51 +1,56 @@
 extends RigidBody2D
 
+# --- REFERENSI MUSUH & UI ---
 @onready var begal_visual = get_tree().get_first_node_in_group("musuh")
-
-# Parameter Begal
-var jarak_begal: float = 1000.0 # Jarak awal begal di belakang motor (makin besar makin jauh)
-var kecepatan_begal: float = 550.0 # Kecepatan lari begal (sesuaikan agar pas dengan kecepatan motormu)
-
 @onready var bar_bensin = $"../MobileUI/BarBensin"
 @onready var jarum_speedo = $"../MobileUI/Speedometer/Jarum"
+# Pastikan path ini sesuai dengan tempat kamu menaruh node game_over di dalam scene levelmu
+@onready var ui_game_over = $"../MobileUI/game_over" 
 
+# --- PARAMETER BEGAL ---
+var jarak_begal: float = 1000.0 # Jarak awal begal di belakang motor
+var kecepatan_begal: float = 550.0 # Kecepatan lari begal
+
+# --- PARAMETER BENSIN ---
 var bensin_maksimal : float = 100.0
 var bensin_saat_ini : float = 100.0
 
-# --- Parameter Fisika ---
+# --- PARAMETER FISIKA MOTOR ---
 @export var engine_power: float = 35000.0
 @export var brake_power: float = 20000.0
 @export var max_speed: float = 10000.0
-
-# Sensitivitas Kemiringan di Darat
 @export var wheelie_sensitivity: float = 5.0
 @export var stoppie_sensitivity: float = 10.0
-
-# Kecepatan Rotasi di Udara
 @export var air_rotation_speed: float = 10.0
 
-# --- Referensi Node ---
+# --- REFERENSI NODE MOTOR ---
 @onready var roda_belakang = $RodaBelakang
 @onready var roda_depan = $RodaDepan
 @onready var detektor_tanah = $DetektorTanah
 
-# --- Distance Tracking ---
+# --- JARAK & WAKTU ---
 var start_position_x: float = 0.0
 var distance_traveled: float = 0.0
+var waktu_aktif: float = 0.0 # Menyimpan lama waktu bermain dalam detik
 
 func _ready() -> void:
 	start_position_x = global_position.x
 	distance_traveled = 0.0
+	waktu_aktif = 0.0
 	
-	# Inisialisasi tampilan bar bensin agar langsung penuh saat mulai
+	# Inisialisasi bar bensin
 	if bar_bensin != null:
 		bar_bensin.max_value = bensin_maksimal
 		bar_bensin.value = bensin_saat_ini
 
-func _physics_process(_delta):
+# Menghitung waktu bermain setiap *frame*
+func _process(delta: float) -> void:
+	waktu_aktif += delta
+
+func _physics_process(_delta: float) -> void:
 	var on_ground = detektor_tanah.is_colliding()
 
-	# --- 1. LOGIKA PENGURANGAN BENSIN (Ditaruh paling atas) ---
+	# --- 1. LOGIKA BENSIN ---
 	if bensin_saat_ini > 0.0:
 		if Input.is_action_pressed("gas"):
 			bensin_saat_ini -= 5.0 * _delta
@@ -55,59 +60,43 @@ func _physics_process(_delta):
 		if bar_bensin != null:
 			bar_bensin.value = bensin_saat_ini
 
-# --- 2. CEK GAME OVER ---
-	if bensin_saat_ini <= 0.5: 
+	# --- 2. CEK GAME OVER: BENSIN HABIS ---
+	if bensin_saat_ini <= 0.5:
 		bensin_saat_ini = 0.0
 		if bar_bensin != null:
 			bar_bensin.value = 0.0
 		
-		print("Bensin Habis! Game Over.")
-		
-		# 1. Matikan seluruh fungsi fisika secara instan (motor langsung mogok/beku)
-		set_physics_process(false)
-		
-		# 2. Gunakan call_deferred agar restart scene dijamin aman dan tidak diblokir Godot
-		get_tree().call_deferred("reload_current_scene")
-		
-		return
-# --- LOGIKA KEJARAN BEGAL ---
-	# Pastikan node Begal berhasil ditemukan di level
+		jalankan_game_over("bensin")
+		return # Hentikan eksekusi kode di bawahnya
+
+	# --- 3. LOGIKA KEJARAN BEGAL ---
 	if begal_visual != null:
 		var kecepatan_motor = linear_velocity.x
 		
-		# Jarak bertambah (menjauh) jika motor ngebut, dan berkurang (mendekat) jika lambat/berhenti
+		# Update jarak virtual
 		jarak_begal += (kecepatan_motor - kecepatan_begal) * _delta
-		
-		# Batasi agar Begal tidak tertinggal terlalu jauh (maksimal 1500 pixel di belakang)
 		if jarak_begal > 1500.0:
 			jarak_begal = 1500.0
 
-		# Update posisi Begal secara *real-time* di belakang pemain (hanya posisi X)
+		# Update posisi Begal di belakang pemain (hanya X)
 		begal_visual.global_position.x = global_position.x - jarak_begal
-		
-		# BARIS INI DIHAPUS/DIKOMENTARI agar Begal tidak ikut terbang saat Player melompat:
-		# begal_visual.global_position.y = global_position.y
 
-		# Cek Game Over: Jarak habis (Ketangkap)
-		if jarak_begal <= 0:
+		# CEK GAME OVER: KETANGKAP BEGAL
+		if jarak_begal <= 100:
 			jarak_begal = 0
-			print("Ketangkap Begal! Game Over.")
-			
-			# Matikan mesin fisika dan restart dengan aman
-			set_physics_process(false)
-			get_tree().call_deferred("reload_current_scene")
+			jalankan_game_over("begal")
 			return
 
-	# --- 3. INPUT TOMBOL (Hanya akan aktif jika kode belum kena "return" di atas) ---
+	# --- 4. INPUT TOMBOL ---
 	var gas = Input.is_action_pressed("gas")
 	var rem = Input.is_action_pressed("rem")
 
-	# --- 4. LOGIKA SPEEDOMETER ---
+	# --- 5. LOGIKA SPEEDOMETER ---
 	if jarum_speedo != null:
-		var kecepatan = abs(linear_velocity.x) 
+		var kecepatan = abs(linear_velocity.x)
 		jarum_speedo.rotation_degrees = -100 + (kecepatan / 10.0)
 
-	# --- 5. KONTROL FISIKA MOTOR ---
+	# --- 6. KONTROL FISIKA MOTOR ---
 	if on_ground:
 		if gas:
 			if linear_velocity.x < max_speed:
@@ -122,16 +111,16 @@ func _physics_process(_delta):
 			else:
 				roda_belakang.angular_velocity = 0.0
 				roda_depan.angular_velocity = 0.0
-
 	else:
 		if gas:
 			angular_velocity = -air_rotation_speed
 		elif rem:
 			angular_velocity = air_rotation_speed
 
-	# --- 6. UPDATE JARAK ---
+	# --- 7. UPDATE JARAK TEMPUH ---
 	distance_traveled = global_position.x - start_position_x
 
+# --- FUNGSI MENGAMBIL JARAK UNTUK UI ---
 func get_distance_traveled() -> float:
 	return distance_traveled
 
@@ -139,24 +128,36 @@ func _input(event):
 	if event.is_action_pressed("ui_accept") and not event.is_echo():
 		print("Distance Tracking: ", get_distance_traveled())
 
+# --- FUNGSI MENGISI BENSIN (Dipanggil dari jeriken) ---
 func isi_bensin(jumlah: float):
 	bensin_saat_ini += jumlah
-	
-	# Cegah bensin melebihi batas maksimal (100)
 	if bensin_saat_ini > bensin_maksimal:
 		bensin_saat_ini = bensin_maksimal
 		
-	# Langsung perbarui tampilan bar kuning di UI
 	if bar_bensin != null:
 		bar_bensin.value = bensin_saat_ini
 
-
+# --- CEK GAME OVER: KECELAKAAN / KEPALA TERBENTUR ---
 func _on_area_kepala_body_entered(body: Node2D) -> void:
-	if body.is_in_group("bahaya"): # Pastikan huruf besar/kecil "bahaya" sesuai dengan yang kamu pakai
-		print("Kepala terbentur! Game Over.")
-		
-		# 1. Matikan fisika motor agar langsung beku/berhenti
-		set_physics_process(false)
-		
-		# 2. Gunakan call_deferred agar restart level aman dan tidak error
-		get_tree().call_deferred("reload_current_scene")
+	if body.is_in_group("bahaya"): 
+		jalankan_game_over("kecelakaan")
+
+# ==========================================
+# FUNGSI SENTRAL UNTUK MENANGANI GAME OVER
+# ==========================================
+func jalankan_game_over(alasan: String) -> void:
+	# 1. Matikan fisika dan waktu agar game berhenti total (pause)
+	set_physics_process(false)
+	set_process(false)
+	get_tree().paused = true
+	
+	# 2. Format hitungan detik menjadi format jam MM:SS
+	var menit = int(waktu_aktif) / 60.0
+	var detik = int(waktu_aktif) % 60
+	var teks_waktu = "%02d:%02d" % [menit, detik]
+	
+	# 3. Panggil fungsi di scene game_over.tscn
+	if ui_game_over != null:
+		ui_game_over.tampilkan_pesan(alasan, teks_waktu)
+	else:
+		print("Peringatan: Node game_over tidak ditemukan di jalur yang ditentukan!")
