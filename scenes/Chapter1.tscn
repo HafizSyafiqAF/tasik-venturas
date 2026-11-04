@@ -594,8 +594,29 @@ position_smoothing_enabled = true
 [node name="MobileUI" parent="." unique_id=102324405 instance=ExtResource("26_kg7hy")]
 process_mode = 3
 
+[node name="Slider_Music" parent="MobileUI/PauseMenu/Popup_Settings" parent_id_path=PackedInt32Array(102324405, 639357882, 205510419) index="3" unique_id=2097880156]
+max_value = 1.0
+step = 0.01
+value = 0.5
+
+[node name="Slider_SFX" parent="MobileUI/PauseMenu/Popup_Settings" parent_id_path=PackedInt32Array(102324405, 639357882, 205510419) index="5" unique_id=226856665]
+max_value = 1.0
+step = 0.01
+value = 0.5
+
+[node name="game_over" parent="MobileUI" index="7" unique_id=2111969411]
+process_mode = 3
+
+[node name="ChapterComplete" parent="MobileUI" index="8" unique_id=506696837]
+process_mode = 3
+
 [node name="Begal" parent="." unique_id=1345782394 instance=ExtResource("27_rdd6j")]
 position = Vector2(-2476, -73)
 
 [node name="GarisFinish" parent="." unique_id=1373476443 instance=ExtResource("28_ru3fw")]
 position = Vector2(38078, -31)
+
+[connection signal="pressed" from="MobileUI/Btn_Pause" to="MobileUI" method="open_pause_menu"]
+
+[editable path="MobileUI"]
+[editable path="MobileUI/PauseMenu"]
