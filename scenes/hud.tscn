@@ -4,9 +4,12 @@
 [ext_resource type="Script" uid="uid://b58cwu8jv1owk" path="res://scenes/hud.gd" id="1_apjy4"]
 [ext_resource type="Script" uid="uid://bncjh2vhg3a1p" path="res://scenes/distance_label.gd" id="1_mphia"]
 [ext_resource type="Texture2D" uid="uid://b8ft6eayv4cpc" path="res://assets/sprites/Asset/ui/ui-game/gas-press.png" id="2_mphia"]
+[ext_resource type="Texture2D" uid="uid://bvwpw1egv2jsb" path="res://assets/sprites/Asset/ui/ui-game/Timer.png" id="2_uxdf7"]
 [ext_resource type="Texture2D" uid="uid://lom0urelotio" path="res://assets/sprites/Asset/ui/ui-game/rem-normal.png" id="3_0m4u7"]
+[ext_resource type="FontFile" uid="uid://jq0tayx5joal" path="res://assets/sprites/Asset/ui/determination.ttf" id="3_5357l"]
 [ext_resource type="Texture2D" uid="uid://cqu63w2h64i2i" path="res://assets/sprites/Asset/ui/ui-game/rem-press.png" id="4_apjy4"]
 [ext_resource type="Texture2D" uid="uid://cel3358x50ec8" path="res://assets/sprites/Asset/ui/ui-game/bar-kosong.png" id="5_5n1hp"]
+[ext_resource type="Texture2D" uid="uid://i41yye8ibekc" path="res://assets/sprites/Asset/ui/ui-game/Distance.png" id="5_iypfu"]
 [ext_resource type="Texture2D" uid="uid://bmb7s521ts1np" path="res://assets/sprites/Asset/ui/ui-game/bar-penuh.png" id="6_eld54"]
 [ext_resource type="Texture2D" uid="uid://dgvhswywqhvwm" path="res://assets/sprites/Asset/ui/ui-game/bg-speedo.png" id="7_3swnk"]
 [ext_resource type="Texture2D" uid="uid://cv4e8oqms488x" path="res://assets/sprites/Asset/ui/ui-game/jarum-speedo.png" id="8_qkknv"]
@@ -18,12 +21,41 @@
 [node name="MobileUI" type="CanvasLayer" unique_id=102324405]
 script = ExtResource("1_apjy4")
 
-[node name="DistanceLabel" type="Label" parent="." unique_id=138164119]
-offset_left = 30.0
-offset_top = 30.0
-offset_right = 138.0
-offset_bottom = 53.0
-text = "Distance: 0.00	"
+[node name="Timer" type="TextureRect" parent="." unique_id=1449461907]
+offset_left = 55.0
+offset_top = 51.5
+offset_right = 105.0
+offset_bottom = 101.5
+texture = ExtResource("2_uxdf7")
+
+[node name="Time_Label" type="Label" parent="." unique_id=138164119]
+offset_left = 135.0
+offset_top = 50.0
+offset_right = 243.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(0.99215686, 0.8352941, 0.007843138, 1)
+theme_override_fonts/font = ExtResource("3_5357l")
+theme_override_font_sizes/font_size = 40
+text = "00.25"
+script = ExtResource("1_mphia")
+metadata/_edit_use_anchors_ = true
+
+[node name="Distance" type="TextureRect" parent="." unique_id=2091025328]
+offset_left = 55.0
+offset_top = 111.5
+offset_right = 105.0
+offset_bottom = 161.5
+texture = ExtResource("5_iypfu")
+
+[node name="Distance_Label" type="Label" parent="." unique_id=1497223190]
+offset_left = 135.0
+offset_top = 110.0
+offset_right = 265.0
+offset_bottom = 164.0
+theme_override_colors/font_color = Color(0.99215686, 0.8352941, 0.007843138, 1)
+theme_override_fonts/font = ExtResource("3_5357l")
+theme_override_font_sizes/font_size = 40
+text = "2000 M"
 script = ExtResource("1_mphia")
 metadata/_edit_use_anchors_ = true
 

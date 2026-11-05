@@ -16,6 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://drpkoq2wbme1k" path="res://assets/sprites/Asset/ui/next_normal.png" id="13_vb4hv"]
 [ext_resource type="Texture2D" uid="uid://etfhxx8qmqri" path="res://assets/sprites/Asset/ui/next_pressed.png" id="14_mgujt"]
 [ext_resource type="FontFile" uid="uid://jq0tayx5joal" path="res://assets/sprites/Asset/ui/determination.ttf" id="15_23752"]
+[ext_resource type="Texture2D" uid="uid://bdbmjgojoajgw" path="res://assets/sprites/Asset/ui/next_disabled.png" id="16_kwcc7"]
 
 [node name="ChapterComplete" type="Control" unique_id=506696837 groups=["ui_finish"]]
 layout_mode = 3
@@ -126,6 +127,7 @@ offset_right = 1502.0
 offset_bottom = 858.0
 texture_normal = ExtResource("13_vb4hv")
 texture_pressed = ExtResource("14_mgujt")
+texture_disabled = ExtResource("16_kwcc7")
 
 [node name="Label_Time" type="Label" parent="." unique_id=627200528]
 layout_mode = 0
