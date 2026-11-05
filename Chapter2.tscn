@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://cqjqx6dmhpxm0"]
+
+[ext_resource type="Texture2D" uid="uid://cq5arkh45cn1v" path="res://assets/sprites/Asset/environment/LAYER4-LURUS (3).png" id="1_2n7ac"]
+
+[node name="Chapter2" type="Node2D" unique_id=1679537863]
+
+[node name="Tanah" type="StaticBody2D" parent="." unique_id=982352831]
+
+[node name="Claimable" type="StaticBody2D" parent="." unique_id=1821049932]
+
+[node name="Obstacle" type="StaticBody2D" parent="." unique_id=1763753798]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1539119374]
+
+[node name="Layer1_Langit" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1654998099]
+
+[node name="Layer2_Gunung" type="ParallaxLayer" parent="ParallaxBackground" unique_id=506105760]
+
+[node name="Layer3_Pohon" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1395123375]
+
+[node name="Layer4_Jalan" type="ParallaxLayer" parent="ParallaxBackground" unique_id=371976041]
+
+[node name="segmen1" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1323251466]
+position = Vector2(0, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen2" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=869312838]
+position = Vector2(1920, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen3" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1622638873]
+position = Vector2(3840, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen4" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=832016011]
+position = Vector2(5760, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen5" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1904450061]
+position = Vector2(7680, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen6" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=396075267]
+position = Vector2(9600, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen7" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=311560862]
+position = Vector2(11520, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen8" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=157572320]
+position = Vector2(13440, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen9" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=356099300]
+position = Vector2(15360, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen10" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1668461838]
+position = Vector2(17280, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen11" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1684259172]
+position = Vector2(19200, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen12" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1596462715]
+position = Vector2(21120, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen13" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1798268606]
+position = Vector2(23040, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen14" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=443179782]
+position = Vector2(24960, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen15" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=725106016]
+position = Vector2(26880, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen16" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=344516267]
+position = Vector2(28800, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen17" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1381870634]
+position = Vector2(30720, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen18" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1791316303]
+position = Vector2(32640, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen19" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1863196261]
+position = Vector2(34560, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen20" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=271657676]
+position = Vector2(36480, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen21" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1766058977]
+position = Vector2(38400, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen22" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=284701495]
+position = Vector2(40320, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen23" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=234332041]
+position = Vector2(42240, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen24" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=420515261]
+position = Vector2(44160, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
+
+[node name="segmen25" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1372010736]
+position = Vector2(46080, -11.5)
+texture = ExtResource("1_2n7ac")
+offset = Vector2(960, 205)
