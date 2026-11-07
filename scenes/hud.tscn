@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://ddmii55xjokhv" path="res://assets/sprites/Asset/ui/ui-game/gas-normal.png" id="1_0i1j5"]
 [ext_resource type="Script" uid="uid://b58cwu8jv1owk" path="res://scenes/hud.gd" id="1_apjy4"]
-[ext_resource type="Script" uid="uid://bncjh2vhg3a1p" path="res://scenes/distance_label.gd" id="1_mphia"]
 [ext_resource type="Texture2D" uid="uid://b8ft6eayv4cpc" path="res://assets/sprites/Asset/ui/ui-game/gas-press.png" id="2_mphia"]
 [ext_resource type="Texture2D" uid="uid://bvwpw1egv2jsb" path="res://assets/sprites/Asset/ui/ui-game/Timer.png" id="2_uxdf7"]
 [ext_resource type="Texture2D" uid="uid://lom0urelotio" path="res://assets/sprites/Asset/ui/ui-game/rem-normal.png" id="3_0m4u7"]
@@ -37,7 +36,6 @@ theme_override_colors/font_color = Color(0.99215686, 0.8352941, 0.007843138, 1)
 theme_override_fonts/font = ExtResource("3_5357l")
 theme_override_font_sizes/font_size = 40
 text = "00.25"
-script = ExtResource("1_mphia")
 metadata/_edit_use_anchors_ = true
 
 [node name="Distance" type="TextureRect" parent="." unique_id=2091025328]
@@ -56,7 +54,6 @@ theme_override_colors/font_color = Color(0.99215686, 0.8352941, 0.007843138, 1)
 theme_override_fonts/font = ExtResource("3_5357l")
 theme_override_font_sizes/font_size = 40
 text = "2000 M"
-script = ExtResource("1_mphia")
 metadata/_edit_use_anchors_ = true
 
 [node name="Btn_Gas" type="TouchScreenButton" parent="." unique_id=1828172449]

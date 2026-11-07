@@ -30,12 +30,12 @@ var bensin_saat_ini : float = 100.0
 
 # --- JARAK & WAKTU ---
 var start_position_x: float = 0.0
-var distance_traveled: float = 0.0
+var jarak_tempuh: float = 0.0 # Diubah dari distance_traveled agar cocok dengan hud.gd
 var waktu_aktif: float = 0.0 # Menyimpan lama waktu bermain dalam detik
 
 func _ready() -> void:
 	start_position_x = global_position.x
-	distance_traveled = 0.0
+	jarak_tempuh = 0.0
 	waktu_aktif = 0.0
 	
 	# Inisialisasi bar bensin
@@ -118,11 +118,14 @@ func _physics_process(_delta: float) -> void:
 			angular_velocity = air_rotation_speed
 
 	# --- 7. UPDATE JARAK TEMPUH ---
-	distance_traveled = global_position.x - start_position_x
+	# Hitung dalam format meter (dibagi 50.0) agar angkanya pas di layar
+	jarak_tempuh = (global_position.x - start_position_x) / 50.0
+	if jarak_tempuh < 0:
+		jarak_tempuh = 0.0 # Cegah minus jika motor mundur
 
 # --- FUNGSI MENGAMBIL JARAK UNTUK UI ---
 func get_distance_traveled() -> float:
-	return distance_traveled
+	return jarak_tempuh
 
 func _input(event):
 	if event.is_action_pressed("ui_accept") and not event.is_echo():
@@ -152,7 +155,7 @@ func jalankan_game_over(alasan: String) -> void:
 	get_tree().paused = true
 	
 	# 2. Format hitungan detik menjadi format jam MM:SS
-	var menit = int(waktu_aktif) / 60.0
+	var menit = int(waktu_aktif / 60.0) # Diperbaiki penempatan kurungnya
 	var detik = int(waktu_aktif) % 60
 	var teks_waktu = "%02d:%02d" % [menit, detik]
 	
