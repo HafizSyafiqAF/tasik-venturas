@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cudvmqqcfca7o" path="res://assets/sprites/Asset/characters/Begal/Body_motor_1orang.png" id="1_sd64f"]
 [ext_resource type="Texture2D" uid="uid://ccky6gyw44acg" path="res://assets/sprites/Asset/characters/Begal/Ban_depan.png" id="2_0kmkf"]
 [ext_resource type="Texture2D" uid="uid://b3rr0j4keh12" path="res://assets/sprites/Asset/characters/Begal/Ban_Belakang.png" id="3_4feh5"]
+[ext_resource type="AudioStream" uid="uid://0yy4k8nfyme" path="res://assets/Sound/Sfx/sound motor begal.mp3" id="5_4feh5"]
 
 [node name="Begal" type="Node2D" unique_id=1345782394 groups=["musuh"]]
 script = ExtResource("1_0kmkf")
@@ -28,3 +29,11 @@ texture = ExtResource("1_sd64f")
 
 [node name="SensorTanah" type="RayCast2D" parent="." unique_id=1668476476]
 target_position = Vector2(0, 1000)
+
+[node name="SfxBegal" type="AudioStreamPlayer2D" parent="." unique_id=1059253456]
+stream = ExtResource("5_4feh5")
+volume_db = 2.0
+autoplay = true
+max_distance = 1500.0
+attenuation = 1.5
+parameters/looping = true

@@ -31,6 +31,7 @@
 [ext_resource type="PackedScene" uid="uid://dydo5w31fpq8q" path="res://scenes/characters/Player.tscn" id="31_l0lq1"]
 [ext_resource type="PackedScene" uid="uid://c2718hepwvk6f" path="res://GarisFinish.tscn" id="32_34twh"]
 [ext_resource type="PackedScene" uid="uid://dyej0yubr4mb" path="res://scenes/hud.tscn" id="32_sxlkw"]
+[ext_resource type="AudioStream" uid="uid://baknicoivlopk" path="res://assets/Sound/Game Theme/Game_Theme 1.mp3" id="33_7qe3n"]
 [ext_resource type="PackedScene" uid="uid://b4eeuamoc6eax" path="res://Begal.tscn" id="33_72ywa"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7juvr"]
@@ -850,3 +851,9 @@ position = Vector2(-2476, -73)
 [node name="GarisFinish" parent="." unique_id=1373476443 instance=ExtResource("32_34twh")]
 position = Vector2(55973, 33)
 chapter_level = 3
+
+[node name="BGM" type="AudioStreamPlayer" parent="." unique_id=898702907]
+stream = ExtResource("33_7qe3n")
+volume_db = -20.0
+autoplay = true
+parameters/looping = true

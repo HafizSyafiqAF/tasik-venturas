@@ -23,10 +23,15 @@ var bensin_saat_ini : float = 100.0
 @export var stoppie_sensitivity: float = 10.0
 @export var air_rotation_speed: float = 10.0
 
+
 # --- REFERENSI NODE MOTOR ---
 @onready var roda_belakang = $RodaBelakang
 @onready var roda_depan = $RodaDepan
 @onready var detektor_tanah = $DetektorTanah
+
+# --- REFERENSI AUDIO ---
+@onready var sfx_idle: AudioStreamPlayer = $SfxIdle
+@onready var sfx_maju: AudioStreamPlayer = $SfxMaju
 
 # --- JARAK & WAKTU ---
 var start_position_x: float = 0.0
@@ -42,6 +47,9 @@ func _ready() -> void:
 	if bar_bensin != null:
 		bar_bensin.max_value = bensin_maksimal
 		bar_bensin.value = bensin_saat_ini
+	
+	# Mulai dengan suara idle
+	sfx_idle.play()
 
 # Menghitung waktu bermain setiap *frame*
 func _process(delta: float) -> void:
@@ -90,6 +98,9 @@ func _physics_process(_delta: float) -> void:
 	# --- 4. INPUT TOMBOL ---
 	var gas = Input.is_action_pressed("gas")
 	var rem = Input.is_action_pressed("rem")
+	
+	# Update suara motor (idle / maju)
+	_update_sfx_motor(gas)
 
 	# --- 5. LOGIKA SPEEDOMETER ---
 	if jarum_speedo != null:
@@ -146,16 +157,37 @@ func _on_area_kepala_body_entered(body: Node2D) -> void:
 		jalankan_game_over("kecelakaan")
 
 # ==========================================
+# FUNGSI SUARA MOTOR (IDLE / GAS)
+# ==========================================
+func _update_sfx_motor(gas: bool) -> void:
+	if gas:
+		if sfx_idle.playing:
+			sfx_idle.stop()
+		if not sfx_maju.playing:
+			sfx_maju.play()
+		# Pitch naik sesuai kecepatan
+		sfx_maju.pitch_scale = clamp(1.0 + abs(linear_velocity.x) / 5000.0, 1.0, 1.6)
+	else:
+		if sfx_maju.playing:
+			sfx_maju.stop()
+		if not sfx_idle.playing:
+			sfx_idle.play()
+
+# ==========================================
 # FUNGSI SENTRAL UNTUK MENANGANI GAME OVER
 # ==========================================
 func jalankan_game_over(alasan: String) -> void:
+	# 0. Matikan suara motor
+	sfx_idle.stop()
+	sfx_maju.stop()
+	
 	# 1. Matikan fisika dan waktu agar game berhenti total (pause)
 	set_physics_process(false)
 	set_process(false)
 	get_tree().paused = true
 	
 	# 2. Format hitungan detik menjadi format jam MM:SS
-	var menit = int(waktu_aktif / 60.0) # Diperbaiki penempatan kurungnya
+	var menit = int(waktu_aktif / 60.0)
 	var detik = int(waktu_aktif) % 60
 	var teks_waktu = "%02d:%02d" % [menit, detik]
 	

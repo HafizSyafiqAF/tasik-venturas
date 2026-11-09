@@ -10,7 +10,7 @@ func _ready() -> void:
 	# Pastikan saat game mulai, menu pause tidak terlihat
 	hide() 
 	
-	# (Opsional) Mengatur nilai awal slider sesuai volume saat ini
+	# Mengatur nilai awal slider sesuai volume saat ini
 	# Asumsi slider menggunakan range 0.0 sampai 1.0
 	var music_bus = AudioServer.get_bus_index("Music")
 	var sfx_bus = AudioServer.get_bus_index("SFX")
@@ -24,21 +24,25 @@ func _ready() -> void:
 # 1. MENU PAUSE UTAMA (Popup_Paused)
 # ==========================================
 func _on_btn_resume_pressed() -> void:
+	$SfxKlik.play()
 	# Lanjutkan game
 	get_tree().paused = false
 	hide() 
 
 func _on_btn_restart_pressed() -> void:
+	$SfxKlik.play()
 	# Buka konfirmasi restart
 	popup_paused.hide()
 	popup_restart.show()
 
 func _on_btn_settings_2_pressed() -> void:
+	$SfxKlik.play()
 	# Buka panel settings
 	popup_paused.hide()
 	popup_settings.show()
 
 func _on_btn_main_menu_pressed() -> void:
+	$SfxKlik.play()
 	# Buka konfirmasi main menu
 	popup_paused.hide()
 	popup_main_menu.show()
@@ -47,10 +51,14 @@ func _on_btn_main_menu_pressed() -> void:
 # 2. KONFIRMASI RESTART (Popup_Restart)
 # ==========================================
 func _on_btn_restart_2_pressed() -> void:
+	$SfxKlik.play()
+	# true = timer tetap jalan walau game sedang di-pause
+	await get_tree().create_timer(0.2, true).timeout
 	get_tree().paused = false
 	get_tree().reload_current_scene()
 
 func _on_btn_cancel_pressed() -> void:
+	$SfxKlik.play()
 	popup_restart.hide()
 	popup_paused.show()
 
@@ -58,10 +66,13 @@ func _on_btn_cancel_pressed() -> void:
 # 3. KONFIRMASI MAIN MENU (Popup_MainMenu)
 # ==========================================
 func _on_btn_main_menu_yes_pressed() -> void:
+	$SfxKlik.play()
+	await get_tree().create_timer(0.2, true).timeout
 	get_tree().paused = false
 	get_tree().change_scene_to_file("res://main_menu.tscn") # Sesuaikan path-nya
 
 func _on_btn_main_menu_no_pressed() -> void:
+	$SfxKlik.play()
 	popup_main_menu.hide()
 	popup_paused.show()
 
@@ -69,6 +80,7 @@ func _on_btn_main_menu_no_pressed() -> void:
 # 4. PENGATURAN / SETTINGS (Popup_Settings)
 # ==========================================
 func _on_btn_close_pressed() -> void:
+	$SfxKlik.play()
 	# Tombol X untuk menutup settings
 	popup_settings.hide()
 	popup_paused.show()
@@ -78,11 +90,13 @@ func _on_slider_music_value_changed(value: float) -> void:
 	# Pastikan kamu sudah membuat Audio Bus bernama "Music" di tab Audio bawah
 	var bus_index = AudioServer.get_bus_index("Music")
 	if bus_index != -1:
-		AudioServer.set_bus_volume_db(bus_index, linear_to_db(value))
+		AudioServer.set_bus_mute(bus_index, value <= 0.001)
+		AudioServer.set_bus_volume_db(bus_index, linear_to_db(max(value, 0.001)))
 
 # Fungsi untuk Slider SFX
 func _on_slider_sfx_value_changed(value: float) -> void:
 	# Pastikan kamu sudah membuat Audio Bus bernama "SFX" di tab Audio bawah
 	var bus_index = AudioServer.get_bus_index("SFX")
 	if bus_index != -1:
-		AudioServer.set_bus_volume_db(bus_index, linear_to_db(value))
+		AudioServer.set_bus_mute(bus_index, value <= 0.001)
+		AudioServer.set_bus_volume_db(bus_index, linear_to_db(max(value, 0.001)))

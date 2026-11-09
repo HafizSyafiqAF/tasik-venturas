@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bmwv24vml2600"
+path="res://.godot/imported/Game Over.mp3-611d86c8893d671169317e31ffb2b9c7.mp3str"
+
+[deps]
+
+source_file="res://assets/Sound/Sfx/Game Over.mp3"
+dest_files=["res://.godot/imported/Game Over.mp3-611d86c8893d671169317e31ffb2b9c7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

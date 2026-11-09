@@ -10,6 +10,8 @@
 [ext_resource type="Texture2D" uid="uid://mh1m2ni8v0tu" path="res://assets/sprites/Asset/ui/restart3_normal.png" id="8_13ri0"]
 [ext_resource type="Texture2D" uid="uid://cfao2dcuqplxe" path="res://assets/sprites/Asset/ui/restart3_pressed.png" id="9_lmfuw"]
 [ext_resource type="FontFile" uid="uid://jq0tayx5joal" path="res://assets/sprites/Asset/ui/determination.ttf" id="10_k7c8f"]
+[ext_resource type="AudioStream" uid="uid://b23re15r1syug" path="res://assets/Sound/Sfx/Klik UI.MP3" id="11_dd2jf"]
+[ext_resource type="AudioStream" uid="uid://bmwv24vml2600" path="res://assets/Sound/Sfx/Game Over.mp3" id="12_ku74v"]
 
 [node name="game_over" type="Control" unique_id=2111969411]
 layout_mode = 3
@@ -111,6 +113,14 @@ theme_override_fonts/font = ExtResource("10_k7c8f")
 theme_override_font_sizes/font_size = 48
 text = "BENSIN HABIS"
 horizontal_alignment = 1
+
+[node name="SfxKlik" type="AudioStreamPlayer" parent="." unique_id=1525953506]
+process_mode = 3
+stream = ExtResource("11_dd2jf")
+
+[node name="SfxGameOver" type="AudioStreamPlayer" parent="." unique_id=1776095790]
+process_mode = 3
+stream = ExtResource("12_ku74v")
 
 [connection signal="pressed" from="Btn_MainMenu" to="." method="_on_btn_main_menu_pressed"]
 [connection signal="pressed" from="Btn_Restart3" to="." method="_on_btn_restart_3_pressed"]

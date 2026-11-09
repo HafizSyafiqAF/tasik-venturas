@@ -28,6 +28,7 @@
 [ext_resource type="PackedScene" uid="uid://dyej0yubr4mb" path="res://scenes/hud.tscn" id="26_kg7hy"]
 [ext_resource type="PackedScene" uid="uid://b4eeuamoc6eax" path="res://Begal.tscn" id="27_rdd6j"]
 [ext_resource type="PackedScene" uid="uid://c2718hepwvk6f" path="res://GarisFinish.tscn" id="28_ru3fw"]
+[ext_resource type="AudioStream" uid="uid://baknicoivlopk" path="res://assets/Sound/Game Theme/Game_Theme 1.mp3" id="31_8bl2g"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
 
@@ -599,3 +600,9 @@ position = Vector2(-2476, -73)
 
 [node name="GarisFinish" parent="." unique_id=1373476443 instance=ExtResource("28_ru3fw")]
 position = Vector2(38078, -31)
+
+[node name="BGM" type="AudioStreamPlayer" parent="." unique_id=1542359754]
+stream = ExtResource("31_8bl2g")
+volume_db = -20.0
+autoplay = true
+parameters/looping = true

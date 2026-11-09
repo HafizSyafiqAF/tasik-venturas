@@ -30,6 +30,7 @@
 [ext_resource type="Texture2D" uid="uid://c2cqw3df6n5rc" path="res://assets/sprites/Asset/ui/Restart2_pressed.png" id="27_g8p0d"]
 [ext_resource type="Texture2D" uid="uid://bk33s4ie3nwmu" path="res://assets/sprites/Asset/ui/cancel_normal.png" id="28_fgo16"]
 [ext_resource type="Texture2D" uid="uid://t1l2gij3bbyf" path="res://assets/sprites/Asset/ui/cancel_pressed.png" id="29_gb0yf"]
+[ext_resource type="AudioStream" uid="uid://b23re15r1syug" path="res://assets/Sound/Sfx/Klik UI.MP3" id="31_wpuol"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2aoyq"]
 content_margin_top = 6.0
@@ -308,6 +309,11 @@ offset_right = 899.5
 offset_bottom = 618.0
 texture_normal = ExtResource("28_fgo16")
 texture_pressed = ExtResource("29_gb0yf")
+
+[node name="SfxKlik" type="AudioStreamPlayer" parent="." unique_id=51429977]
+process_mode = 3
+stream = ExtResource("31_wpuol")
+volume_db = -10.0
 
 [connection signal="pressed" from="Popup_Paused/Btn_Resume" to="." method="_on_btn_resume_pressed"]
 [connection signal="pressed" from="Popup_Paused/Btn_Restart" to="." method="_on_btn_restart_pressed"]

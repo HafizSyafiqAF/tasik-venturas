@@ -34,6 +34,7 @@
 [ext_resource type="Texture2D" uid="uid://cwkxd7h3dhtab" path="res://assets/sprites/Asset/environment/chapter-2/LAYER3-CHAPTER2(FINISH).png" id="24_fq5rp"]
 [ext_resource type="Texture2D" uid="uid://do5igmqat460c" path="res://assets/sprites/Asset/environment/LAYER4-TURUN.png" id="30_qyhmq"]
 [ext_resource type="PackedScene" uid="uid://c2718hepwvk6f" path="res://GarisFinish.tscn" id="34_0avjv"]
+[ext_resource type="AudioStream" uid="uid://baknicoivlopk" path="res://assets/Sound/Game Theme/Game_Theme 1.mp3" id="35_t76r5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ty2qq"]
 size = Vector2(6242, 73)
@@ -668,3 +669,9 @@ position = Vector2(-2476, -73)
 [node name="GarisFinish" parent="." unique_id=1373476443 instance=ExtResource("34_0avjv")]
 position = Vector2(47508, -11)
 chapter_level = 2
+
+[node name="BGM" type="AudioStreamPlayer" parent="." unique_id=2055164811]
+stream = ExtResource("35_t76r5")
+volume_db = -20.0
+autoplay = true
+parameters/looping = true

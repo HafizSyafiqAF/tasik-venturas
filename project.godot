@@ -14,6 +14,10 @@ config/name="TasikVenturas"
 run/main_scene="uid://behyy0x7dofg4"
 config/features=PackedStringArray("4.7", "Mobile")
 
+[audio]
+
+buses/default_bus_layout=""
+
 [autoload]
 
 GameManager="*uid://c7axg3slt3s7q"

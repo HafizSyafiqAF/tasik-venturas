@@ -35,11 +35,18 @@ func tampilkan_menang(chapter_ke: int, waktu: String, jarak_begal: String) -> vo
 	
 	# 4. Tampilkan popup
 	show()
+	
+	# 5. Suara tepuk tangan penonton
+	$SfxTepuk.play()
 
 # --- FUNGSI TOMBOL ---
 
 # Tombol NEXT: Pindah ke chapter selanjutnya
 func _on_btn_next_pressed() -> void:
+	$SfxKlik.play()
+	$SfxTepuk.stop()
+	# true = timer tetap jalan walau game sedang di-pause
+	await get_tree().create_timer(0.2, true).timeout
 	get_tree().paused = false # Lepas pause dulu
 	
 	if chapter_saat_ini == 1:
@@ -52,10 +59,16 @@ func _on_btn_next_pressed() -> void:
 
 # Tombol RESTART
 func _on_btn_restart_3_pressed() -> void:
+	$SfxKlik.play()
+	$SfxTepuk.stop()
+	await get_tree().create_timer(0.2, true).timeout
 	get_tree().paused = false
 	get_tree().reload_current_scene()
 
 # Tombol MAIN MENU
 func _on_btn_main_menu_pressed() -> void:
+	$SfxKlik.play()
+	$SfxTepuk.stop()
+	await get_tree().create_timer(0.2, true).timeout
 	get_tree().paused = false
 	get_tree().change_scene_to_file("res://main_menu.tscn")

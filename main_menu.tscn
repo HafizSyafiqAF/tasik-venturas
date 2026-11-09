@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://behyy0x7dofg4"]
 
 [ext_resource type="Texture2D" uid="uid://brra50juekl6c" path="res://assets/sprites/Asset/ui/BGMENU.png" id="1_7vrkn"]
+[ext_resource type="Script" uid="uid://bjlkw7vt3imau" path="res://main_menu.gd" id="1_imjy1"]
 [ext_resource type="Texture2D" uid="uid://lx3x75n7n5t3" path="res://assets/sprites/Asset/ui/LOGOO.png" id="2_fu7sn"]
 [ext_resource type="Texture2D" uid="uid://eyi3nfpsjq" path="res://assets/sprites/Asset/ui/start_normal.png" id="3_jix8l"]
 [ext_resource type="Texture2D" uid="uid://l3nav3rky64e" path="res://assets/sprites/Asset/ui/start_pressed.png" id="4_glbon"]
@@ -27,7 +28,9 @@
 [ext_resource type="Texture2D" uid="uid://5l2x2shpojmu" path="res://assets/sprites/Asset/ui/Title_Credits.png" id="26_ai24q"]
 [ext_resource type="Texture2D" uid="uid://big45yf6j41el" path="res://assets/sprites/Asset/ui/tombol_slider.png" id="27_qby1g"]
 [ext_resource type="Texture2D" uid="uid://cw7etjrku6b7w" path="res://assets/sprites/Asset/ui/Title_HowToPlay.png" id="29_u5051"]
+[ext_resource type="AudioStream" uid="uid://blofnjqmc2mlu" path="res://assets/Sound/Game Theme/Game_Theme 2.mp3" id="30_u5051"]
 [ext_resource type="Texture2D" uid="uid://goiu8w2v0xd5" path="res://assets/sprites/Asset/ui/HowToPlay.png" id="30_v2sba"]
+[ext_resource type="AudioStream" uid="uid://b23re15r1syug" path="res://assets/Sound/Sfx/Klik UI.MP3" id="31_v2sba"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q4lci"]
 content_margin_top = 6.0
@@ -49,6 +52,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_imjy1")
 
 [node name="BG" type="TextureRect" parent="." unique_id=898446078]
 layout_mode = 1
@@ -295,3 +299,21 @@ offset_top = 285.0
 offset_right = 1093.0
 offset_bottom = 710.0
 texture = ExtResource("30_v2sba")
+
+[node name="BGM" type="AudioStreamPlayer" parent="." unique_id=1292391338]
+stream = ExtResource("30_u5051")
+volume_db = -10.0
+autoplay = true
+parameters/looping = true
+
+[node name="SfxKlik" type="AudioStreamPlayer" parent="." unique_id=1424219029]
+stream = ExtResource("31_v2sba")
+volume_db = -10.0
+
+[connection signal="pressed" from="Panel_Lobby/Btn_Start" to="." method="_on_btn_start_pressed"]
+[connection signal="pressed" from="Panel_Lobby/Btn_Settings" to="." method="_on_btn_settings_pressed"]
+[connection signal="pressed" from="Panel_Lobby/Btn_HowToPlay" to="." method="_on_btn_how_to_play_pressed"]
+[connection signal="pressed" from="Panel_Chapter/Btn_Back" to="." method="_on_btn_back_pressed"]
+[connection signal="pressed" from="Panel_Chapter/Btn_Chapter1" to="." method="_on_btn_chapter_1_pressed"]
+[connection signal="pressed" from="Panel_Settings/Btn_Back" to="." method="_on_btn_back_pressed"]
+[connection signal="pressed" from="Panel_HowToPlay/Btn_Back" to="." method="_on_btn_back_pressed"]
