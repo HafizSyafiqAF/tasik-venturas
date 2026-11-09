@@ -33,6 +33,7 @@
 [ext_resource type="PackedScene" uid="uid://dyej0yubr4mb" path="res://scenes/hud.tscn" id="32_sxlkw"]
 [ext_resource type="AudioStream" uid="uid://baknicoivlopk" path="res://assets/Sound/Game Theme/Game_Theme 1.mp3" id="33_7qe3n"]
 [ext_resource type="PackedScene" uid="uid://b4eeuamoc6eax" path="res://Begal.tscn" id="33_72ywa"]
+[ext_resource type="PackedScene" uid="uid://dpwhdn6pyvyin" path="res://BegalBerdua.tscn" id="34_kbws1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7juvr"]
 size = Vector2(8038, 74)
@@ -846,7 +847,7 @@ position_smoothing_enabled = true
 process_mode = 3
 
 [node name="Begal" parent="." unique_id=1345782394 instance=ExtResource("33_72ywa")]
-position = Vector2(-2476, -73)
+position = Vector2(-138, -68)
 
 [node name="GarisFinish" parent="." unique_id=1373476443 instance=ExtResource("32_34twh")]
 position = Vector2(55973, 33)
@@ -856,4 +857,8 @@ chapter_level = 3
 stream = ExtResource("33_7qe3n")
 volume_db = -20.0
 autoplay = true
+bus = &"Music"
 parameters/looping = true
+
+[node name="Begal2" parent="." unique_id=1079928709 instance=ExtResource("34_kbws1")]
+position = Vector2(-326, -67)

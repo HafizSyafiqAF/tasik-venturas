@@ -11,7 +11,6 @@
 [ext_resource type="PackedScene" uid="uid://dydo5w31fpq8q" path="res://scenes/characters/Player.tscn" id="4_fitsj"]
 [ext_resource type="PackedScene" uid="uid://dyej0yubr4mb" path="res://scenes/hud.tscn" id="5_1a03a"]
 [ext_resource type="PackedScene" uid="uid://c6h1osm5op6la" path="res://scenes/batu1.tscn" id="5_38glk"]
-[ext_resource type="PackedScene" uid="uid://b4eeuamoc6eax" path="res://Begal.tscn" id="6_63cdw"]
 [ext_resource type="Texture2D" uid="uid://buhghrpubkxvx" path="res://assets/sprites/Asset/environment/chapter-2/LAYER3-CHAPTER2(A)JALANBERLUBANG.png" id="8_r8rte"]
 [ext_resource type="Texture2D" uid="uid://dom0bhhi72nvv" path="res://assets/sprites/Asset/environment/chapter-2/LAYER3-CHAPTER2(B).png" id="9_y6te5"]
 [ext_resource type="Texture2D" uid="uid://b5d4an3akuuil" path="res://assets/sprites/Asset/environment/chapter-2/LAYER3-CHAPTER2(C).png" id="10_diicf"]
@@ -34,6 +33,7 @@
 [ext_resource type="Texture2D" uid="uid://cwkxd7h3dhtab" path="res://assets/sprites/Asset/environment/chapter-2/LAYER3-CHAPTER2(FINISH).png" id="24_fq5rp"]
 [ext_resource type="Texture2D" uid="uid://do5igmqat460c" path="res://assets/sprites/Asset/environment/LAYER4-TURUN.png" id="30_qyhmq"]
 [ext_resource type="PackedScene" uid="uid://c2718hepwvk6f" path="res://GarisFinish.tscn" id="34_0avjv"]
+[ext_resource type="PackedScene" uid="uid://dpwhdn6pyvyin" path="res://BegalBerdua.tscn" id="35_pc36r"]
 [ext_resource type="AudioStream" uid="uid://baknicoivlopk" path="res://assets/Sound/Game Theme/Game_Theme 1.mp3" id="35_t76r5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ty2qq"]
@@ -71,7 +71,7 @@ radius = 68.18358
 
 [node name="Chapter2" type="Node2D" unique_id=1679537863]
 
-[node name="Tanah" type="StaticBody2D" parent="." unique_id=982352831]
+[node name="Tanah" type="StaticBody2D" parent="." unique_id=982352831 groups=["bahaya"]]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Tanah" unique_id=205964166]
 position = Vector2(-719, 26.5)
@@ -215,7 +215,7 @@ scale = Vector2(0.5, 0.5)
 position = Vector2(44822, -50)
 scale = Vector2(0.5, 0.5)
 
-[node name="Obstacle" type="StaticBody2D" parent="." unique_id=1763753798]
+[node name="Obstacle" type="StaticBody2D" parent="." unique_id=1763753798 groups=["bahaya"]]
 
 [node name="Obstacle11" parent="Obstacle" unique_id=1954948114 instance=ExtResource("2_h0107")]
 position = Vector2(35083, -78)
@@ -663,9 +663,6 @@ position_smoothing_enabled = true
 [node name="MobileUI" parent="." unique_id=102324405 instance=ExtResource("5_1a03a")]
 process_mode = 3
 
-[node name="Begal" parent="." unique_id=1345782394 instance=ExtResource("6_63cdw")]
-position = Vector2(-2476, -73)
-
 [node name="GarisFinish" parent="." unique_id=1373476443 instance=ExtResource("34_0avjv")]
 position = Vector2(47508, -11)
 chapter_level = 2
@@ -674,4 +671,8 @@ chapter_level = 2
 stream = ExtResource("35_t76r5")
 volume_db = -20.0
 autoplay = true
+bus = &"Music"
 parameters/looping = true
+
+[node name="Begal2" parent="." unique_id=1345782394 instance=ExtResource("35_pc36r")]
+position = Vector2(-2164, -69)

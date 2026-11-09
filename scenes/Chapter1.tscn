@@ -605,4 +605,5 @@ position = Vector2(38078, -31)
 stream = ExtResource("31_8bl2g")
 volume_db = -20.0
 autoplay = true
+bus = &"Music"
 parameters/looping = true

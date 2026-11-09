@@ -5,6 +5,10 @@
 [ext_resource type="Texture2D" uid="uid://ccky6gyw44acg" path="res://assets/sprites/Asset/characters/Begal/Ban_depan.png" id="2_0kmkf"]
 [ext_resource type="Texture2D" uid="uid://b3rr0j4keh12" path="res://assets/sprites/Asset/characters/Begal/Ban_Belakang.png" id="3_4feh5"]
 [ext_resource type="AudioStream" uid="uid://0yy4k8nfyme" path="res://assets/Sound/Sfx/sound motor begal.mp3" id="5_4feh5"]
+[ext_resource type="Texture2D" uid="uid://dd5vb33ejq4o7" path="res://assets/sprites/Asset/characters/Begal/Cahaya Lampu Begal.png" id="6_od846"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ty2qq"]
+blend_mode = 1
 
 [node name="Begal" type="Node2D" unique_id=1345782394 groups=["musuh"]]
 script = ExtResource("1_0kmkf")
@@ -36,4 +40,12 @@ volume_db = 2.0
 autoplay = true
 max_distance = 1500.0
 attenuation = 1.5
+bus = &"SFX"
 parameters/looping = true
+
+[node name="lampusorot" type="Sprite2D" parent="." unique_id=1524824168]
+modulate = Color(0.77666044, 0, 0.07034119, 1)
+material = SubResource("CanvasItemMaterial_ty2qq")
+position = Vector2(181.00002, 8.000001)
+rotation = 0.08726646
+texture = ExtResource("6_od846")

@@ -1,7 +1,7 @@
 extends RigidBody2D
 
 # --- REFERENSI MUSUH & UI ---
-@onready var begal_visual = get_tree().get_first_node_in_group("musuh")
+var daftar_begal: Array = [] # Diubah untuk menampung lebih dari 1 begal
 @onready var bar_bensin = $"../MobileUI/BarBensin"
 @onready var jarum_speedo = $"../MobileUI/Speedometer/Jarum"
 # Pastikan path ini sesuai dengan tempat kamu menaruh node game_over di dalam scene levelmu
@@ -43,13 +43,17 @@ func _ready() -> void:
 	jarak_tempuh = 0.0
 	waktu_aktif = 0.0
 	
+	# Mengambil SEMUA musuh yang ada di level saat ini
+	daftar_begal = get_tree().get_nodes_in_group("musuh")
+	
 	# Inisialisasi bar bensin
 	if bar_bensin != null:
 		bar_bensin.max_value = bensin_maksimal
 		bar_bensin.value = bensin_saat_ini
 	
 	# Mulai dengan suara idle
-	sfx_idle.play()
+	if sfx_idle != null:
+		sfx_idle.play()
 
 # Menghitung waktu bermain setiap *frame*
 func _process(delta: float) -> void:
@@ -77,17 +81,22 @@ func _physics_process(_delta: float) -> void:
 		jalankan_game_over("bensin")
 		return # Hentikan eksekusi kode di bawahnya
 
-	# --- 3. LOGIKA KEJARAN BEGAL ---
-	if begal_visual != null:
+	# --- 3. LOGIKA KEJARAN SEMUA BEGAL ---
+	if daftar_begal.size() > 0:
 		var kecepatan_motor = linear_velocity.x
 		
-		# Update jarak virtual
+		# Update jarak virtual (berlaku untuk begal paling depan)
 		jarak_begal += (kecepatan_motor - kecepatan_begal) * _delta
 		if jarak_begal > 1500.0:
 			jarak_begal = 1500.0
 
-		# Update posisi Begal di belakang pemain (hanya X)
-		begal_visual.global_position.x = global_position.x - jarak_begal
+		# Loop untuk menggerakkan SEMUA begal yang ada di scene
+		for i in range(daftar_begal.size()):
+			var begal = daftar_begal[i]
+			if is_instance_valid(begal):
+				# Begal pertama tidak ada offset (i * 0). Begal kedua offset 200 pixel di belakangnya.
+				var offset_jarak = i * 200.0 
+				begal.global_position.x = global_position.x - (jarak_begal + offset_jarak)
 
 		# CEK GAME OVER: KETANGKAP BEGAL
 		if jarak_begal <= 100:
@@ -160,6 +169,9 @@ func _on_area_kepala_body_entered(body: Node2D) -> void:
 # FUNGSI SUARA MOTOR (IDLE / GAS)
 # ==========================================
 func _update_sfx_motor(gas: bool) -> void:
+	if sfx_idle == null or sfx_maju == null:
+		return
+		
 	if gas:
 		if sfx_idle.playing:
 			sfx_idle.stop()
@@ -178,8 +190,8 @@ func _update_sfx_motor(gas: bool) -> void:
 # ==========================================
 func jalankan_game_over(alasan: String) -> void:
 	# 0. Matikan suara motor
-	sfx_idle.stop()
-	sfx_maju.stop()
+	if sfx_idle != null: sfx_idle.stop()
+	if sfx_maju != null: sfx_maju.stop()
 	
 	# 1. Matikan fisika dan waktu agar game berhenti total (pause)
 	set_physics_process(false)

@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dpwhdn6pyvyin"]
+
+[ext_resource type="Script" uid="uid://bj6od2el61gnw" path="res://begal.gd" id="1_x7vkd"]
+[ext_resource type="Texture2D" uid="uid://cudvmqqcfca7o" path="res://assets/sprites/Asset/characters/Begal/Body_motor_1orang.png" id="2_bugjc"]
+[ext_resource type="Texture2D" uid="uid://bvl6bn2v7jb03" path="res://assets/sprites/Asset/characters/Begal/Body_motor_2orang.png" id="2_l2jqi"]
+[ext_resource type="Texture2D" uid="uid://ccky6gyw44acg" path="res://assets/sprites/Asset/characters/Begal/Ban_depan.png" id="3_l2jqi"]
+[ext_resource type="Texture2D" uid="uid://b3rr0j4keh12" path="res://assets/sprites/Asset/characters/Begal/Ban_Belakang.png" id="4_d5osa"]
+[ext_resource type="AudioStream" uid="uid://0yy4k8nfyme" path="res://assets/Sound/Sfx/sound motor begal.mp3" id="5_qivj2"]
+[ext_resource type="Texture2D" uid="uid://dd5vb33ejq4o7" path="res://assets/sprites/Asset/characters/Begal/Cahaya Lampu Begal.png" id="6_s7ma1"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ty2qq"]
+blend_mode = 1
+
+[node name="Begal" type="Node2D" unique_id=1345782394 groups=["musuh"]]
+script = ExtResource("1_x7vkd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1052858865]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_l2jqi")
+
+[node name="BanDepan" type="Sprite2D" parent="." unique_id=439988224]
+position = Vector2(73, 38.000004)
+scale = Vector2(0.3280591, 0.32805914)
+texture = ExtResource("3_l2jqi")
+
+[node name="BanBelakang" type="Sprite2D" parent="." unique_id=1074081922]
+position = Vector2(-69, 39)
+scale = Vector2(0.328, 0.328)
+texture = ExtResource("4_d5osa")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=218104811]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_bugjc")
+
+[node name="SensorTanah" type="RayCast2D" parent="." unique_id=1668476476]
+target_position = Vector2(0, 1000)
+
+[node name="SfxBegal" type="AudioStreamPlayer2D" parent="." unique_id=1059253456]
+stream = ExtResource("5_qivj2")
+volume_db = 2.0
+autoplay = true
+max_distance = 1500.0
+attenuation = 1.5
+parameters/looping = true
+
+[node name="lampusorot" type="Sprite2D" parent="." unique_id=1524824168]
+modulate = Color(0.77666044, 0, 0.07034119, 1)
+material = SubResource("CanvasItemMaterial_ty2qq")
+position = Vector2(181.00002, 8.000001)
+rotation = 0.08726646
+texture = ExtResource("6_s7ma1")

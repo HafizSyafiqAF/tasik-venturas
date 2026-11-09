@@ -304,6 +304,7 @@ texture = ExtResource("30_v2sba")
 stream = ExtResource("30_u5051")
 volume_db = -10.0
 autoplay = true
+bus = &"Music"
 parameters/looping = true
 
 [node name="SfxKlik" type="AudioStreamPlayer" parent="." unique_id=1424219029]
@@ -316,4 +317,6 @@ volume_db = -10.0
 [connection signal="pressed" from="Panel_Chapter/Btn_Back" to="." method="_on_btn_back_pressed"]
 [connection signal="pressed" from="Panel_Chapter/Btn_Chapter1" to="." method="_on_btn_chapter_1_pressed"]
 [connection signal="pressed" from="Panel_Settings/Btn_Back" to="." method="_on_btn_back_pressed"]
+[connection signal="value_changed" from="Panel_Settings/Slider_Music" to="." method="_on_slider_music_value_changed"]
+[connection signal="value_changed" from="Panel_Settings/Slider_SFX" to="." method="_on_slider_sfx_value_changed"]
 [connection signal="pressed" from="Panel_HowToPlay/Btn_Back" to="." method="_on_btn_back_pressed"]
