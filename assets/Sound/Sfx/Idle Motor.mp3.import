@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/Idle Motor.mp3-464f353e2417abb103b3cc2c78e74e
 
 [params]
 
-loop=false
+loop=true
 loop_offset=0
 bpm=0
 beat_count=0

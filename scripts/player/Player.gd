@@ -8,7 +8,7 @@ var daftar_begal: Array = [] # Diubah untuk menampung lebih dari 1 begal
 @onready var ui_game_over = $"../MobileUI/game_over" 
 
 # --- PARAMETER BEGAL ---
-var jarak_begal: float = 1000.0 # Jarak awal begal di belakang motor
+var jarak_begal: float = 1500.0 # Jarak awal begal di belakang motor
 var kecepatan_begal: float = 550.0 # Kecepatan lari begal
 
 # --- PARAMETER BENSIN ---
@@ -16,7 +16,7 @@ var bensin_maksimal : float = 100.0
 var bensin_saat_ini : float = 100.0
 
 # --- PARAMETER FISIKA MOTOR ---
-@export var engine_power: float = 35000.0
+@export var engine_power: float = 37500.0
 @export var brake_power: float = 20000.0
 @export var max_speed: float = 10000.0
 @export var wheelie_sensitivity: float = 5.0
