@@ -28,7 +28,9 @@
 [ext_resource type="PackedScene" uid="uid://dyej0yubr4mb" path="res://scenes/hud.tscn" id="26_kg7hy"]
 [ext_resource type="PackedScene" uid="uid://b4eeuamoc6eax" path="res://Begal.tscn" id="27_rdd6j"]
 [ext_resource type="PackedScene" uid="uid://c2718hepwvk6f" path="res://GarisFinish.tscn" id="28_ru3fw"]
+[ext_resource type="PackedScene" uid="uid://cnxagrxv7wcaj" path="res://assets/Video/cutscene_intro.tscn" id="30_5e7c2"]
 [ext_resource type="AudioStream" uid="uid://baknicoivlopk" path="res://assets/Sound/Game Theme/Game_Theme 1.mp3" id="31_8bl2g"]
+[ext_resource type="VideoStream" uid="uid://cm4m3te40twux" path="res://assets/Video/Cp 1.ogv" id="31_raiqs"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
 
@@ -607,3 +609,6 @@ volume_db = -20.0
 autoplay = true
 bus = &"Music"
 parameters/looping = true
+
+[node name="CutsceneIntro" parent="." unique_id=1482650492 instance=ExtResource("30_5e7c2")]
+video_stream = ExtResource("31_raiqs")

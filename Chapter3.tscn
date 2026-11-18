@@ -34,6 +34,8 @@
 [ext_resource type="AudioStream" uid="uid://baknicoivlopk" path="res://assets/Sound/Game Theme/Game_Theme 1.mp3" id="33_7qe3n"]
 [ext_resource type="PackedScene" uid="uid://b4eeuamoc6eax" path="res://Begal.tscn" id="33_72ywa"]
 [ext_resource type="PackedScene" uid="uid://dpwhdn6pyvyin" path="res://BegalBerdua.tscn" id="34_kbws1"]
+[ext_resource type="PackedScene" uid="uid://cnxagrxv7wcaj" path="res://assets/Video/cutscene_intro.tscn" id="35_prjvs"]
+[ext_resource type="VideoStream" uid="uid://bpj4wb7yquibv" path="res://assets/Video/Cp 3.ogv" id="36_3ktkd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7juvr"]
 size = Vector2(8038, 74)
@@ -862,3 +864,6 @@ parameters/looping = true
 
 [node name="Begal2" parent="." unique_id=1079928709 instance=ExtResource("34_kbws1")]
 position = Vector2(-326, -67)
+
+[node name="CutsceneIntro" parent="." unique_id=1482650492 instance=ExtResource("35_prjvs")]
+video_stream = ExtResource("36_3ktkd")

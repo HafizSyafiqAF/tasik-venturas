@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bln7ie2fqvbfp" path="res://assets/sprites/Asset/characters/Mahasiswa/Ban_depan.png" id="3_gj1sn"]
 [ext_resource type="Texture2D" uid="uid://ceul6ca26731c" path="res://assets/sprites/Asset/characters/Mahasiswa/Body_Motor.png" id="4_rpfb3"]
 [ext_resource type="AudioStream" uid="uid://d27s20vb2e2fo" path="res://assets/Sound/Sfx/Idle Motor.mp3" id="5_rpfb3"]
-[ext_resource type="AudioStream" uid="uid://du18344jhggoh" path="res://assets/Sound/Sfx/Motor Maju.mp3" id="6_miirx"]
+[ext_resource type="AudioStream" uid="uid://cyqccsr0rqpwv" path="res://assets/Sound/Sfx/Motor Maju Revisi.MP3" id="6_miirx"]
 [ext_resource type="Texture2D" uid="uid://d1ajsrm4tbgra" path="res://assets/sprites/Asset/characters/Mahasiswa/Cahaya Lampu MC.png" id="7_miirx"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]

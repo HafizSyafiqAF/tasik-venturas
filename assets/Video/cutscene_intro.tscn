@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cnxagrxv7wcaj"]
+
+[ext_resource type="Script" uid="uid://bfdklqyjsuas3" path="res://assets/Video/cutscene_intro.gd" id="1_g7qp1"]
+[ext_resource type="VideoStream" uid="uid://cm4m3te40twux" path="res://assets/Video/Cp 1.ogv" id="2_g7qp1"]
+
+[node name="CutsceneIntro" type="CanvasLayer" unique_id=1482650492]
+process_mode = 3
+layer = 50
+script = ExtResource("1_g7qp1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1085432845]
+offset_right = 1918.0
+offset_bottom = 1075.0
+color = Color(0, 0, 0, 1)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1855877656]
+anchors_preset = -1
+anchor_right = 0.99700004
+anchor_bottom = 0.99300003
+offset_right = 0.7598877
+offset_bottom = -0.44006348
+stream = ExtResource("2_g7qp1")
+expand = true
