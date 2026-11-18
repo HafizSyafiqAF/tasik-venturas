@@ -36,7 +36,7 @@
 [ext_resource type="PackedScene" uid="uid://dpwhdn6pyvyin" path="res://BegalBerdua.tscn" id="35_pc36r"]
 [ext_resource type="AudioStream" uid="uid://baknicoivlopk" path="res://assets/Sound/Game Theme/Game_Theme 1.mp3" id="35_t76r5"]
 [ext_resource type="PackedScene" uid="uid://cnxagrxv7wcaj" path="res://assets/Video/cutscene_intro.tscn" id="36_pc36r"]
-[ext_resource type="VideoStream" uid="uid://5cypgs3822oy" path="res://assets/Cp 2.ogv" id="37_a5pj6"]
+[ext_resource type="VideoStream" uid="uid://cr4da38c3ieyl" path="res://assets/Video/Cp 2.ogv" id="37_a5pj6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ty2qq"]
 size = Vector2(6242, 73)
