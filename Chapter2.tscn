@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://dyej0yubr4mb" path="res://scenes/hud.tscn" id="5_1a03a"]
 [ext_resource type="PackedScene" uid="uid://c6h1osm5op6la" path="res://scenes/batu1.tscn" id="5_38glk"]
 [ext_resource type="Texture2D" uid="uid://buhghrpubkxvx" path="res://assets/sprites/Asset/environment/chapter-2/LAYER3-CHAPTER2(A)JALANBERLUBANG.png" id="8_r8rte"]
+[ext_resource type="Texture2D" uid="uid://c87w2r1xu6eqm" path="res://assets/sprites/Asset/environment/chapter-1/LAYER3-CHAPTER1(E).png" id="9_sfqxc"]
 [ext_resource type="Texture2D" uid="uid://dom0bhhi72nvv" path="res://assets/sprites/Asset/environment/chapter-2/LAYER3-CHAPTER2(B).png" id="9_y6te5"]
 [ext_resource type="Texture2D" uid="uid://b5d4an3akuuil" path="res://assets/sprites/Asset/environment/chapter-2/LAYER3-CHAPTER2(C).png" id="10_diicf"]
 [ext_resource type="Texture2D" uid="uid://b2kqijsk6mfh4" path="res://assets/sprites/Asset/environment/chapter-1/LAYER3-CHAPTER1(SAWAHJALANBERLUBANG) (1).png" id="11_7uenu"]
@@ -37,6 +38,8 @@
 [ext_resource type="AudioStream" uid="uid://baknicoivlopk" path="res://assets/Sound/Game Theme/Game_Theme 1.mp3" id="35_t76r5"]
 [ext_resource type="PackedScene" uid="uid://cnxagrxv7wcaj" path="res://assets/Video/cutscene_intro.tscn" id="36_pc36r"]
 [ext_resource type="VideoStream" uid="uid://cr4da38c3ieyl" path="res://assets/Video/Cp 2.ogv" id="37_a5pj6"]
+[ext_resource type="Texture2D" uid="uid://byswivct2d8tm" path="res://assets/sprites/Asset/characters/NPC/Polri — Pixel 2D.png" id="39_enmlp"]
+[ext_resource type="Texture2D" uid="uid://dmnr2d35xbmyk" path="res://assets/sprites/Asset/characters/NPC/Warga — Pixel 2D.png" id="40_fq5rp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ty2qq"]
 size = Vector2(6242, 73)
@@ -336,32 +339,12 @@ centered = false
 
 [node name="Langit10" type="Sprite2D" parent="ParallaxBackground/Layer1_Langit" unique_id=1057581137]
 position = Vector2(34560, -1080)
+scale = Vector2(1, 1.0277778)
 texture = ExtResource("1_grq25")
 centered = false
 
 [node name="Langit11" type="Sprite2D" parent="ParallaxBackground/Layer1_Langit" unique_id=585854975]
 position = Vector2(38400, -1080)
-texture = ExtResource("1_grq25")
-centered = false
-
-[node name="Langit17" type="Sprite2D" parent="ParallaxBackground/Layer1_Langit" unique_id=1893220014]
-position = Vector2(38720, 383.99997)
-rotation = 3.1415927
-scale = Vector2(1, 0.36851862)
-texture = ExtResource("1_grq25")
-centered = false
-
-[node name="Langit18" type="Sprite2D" parent="ParallaxBackground/Layer1_Langit" unique_id=1903001141]
-position = Vector2(29157, 384.00003)
-rotation = 3.1415927
-scale = Vector2(1, 0.36851862)
-texture = ExtResource("1_grq25")
-centered = false
-
-[node name="Langit16" type="Sprite2D" parent="ParallaxBackground/Layer1_Langit" unique_id=2087700654]
-position = Vector2(38400, 384)
-rotation = 3.1415927
-scale = Vector2(1, 0.35925925)
 texture = ExtResource("1_grq25")
 centered = false
 
@@ -395,6 +378,16 @@ motion_scale = Vector2(1, 0.985)
 [node name="segmen1" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=1935708963]
 position = Vector2(0, -600)
 texture = ExtResource("3_fitsj")
+centered = false
+
+[node name="segmen26" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=168411376]
+position = Vector2(-1920, -600)
+texture = ExtResource("9_sfqxc")
+centered = false
+
+[node name="segmen27" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=1711508093]
+position = Vector2(-3840, -600)
+texture = ExtResource("9_sfqxc")
 centered = false
 
 [node name="segmen2" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=1522693625]
@@ -517,6 +510,11 @@ position = Vector2(46080, -600)
 texture = ExtResource("24_fq5rp")
 centered = false
 
+[node name="segmen28" type="Sprite2D" parent="ParallaxBackground/Layer3_Pohon" unique_id=1083439611]
+position = Vector2(48000, -600)
+texture = ExtResource("9_sfqxc")
+centered = false
+
 [node name="Layer4_Jalan" type="ParallaxLayer" parent="ParallaxBackground" unique_id=371976041]
 
 [node name="segmen1" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1323251466]
@@ -594,6 +592,14 @@ position = Vector2(26880, -11.5)
 texture = ExtResource("17_t76r5")
 centered = false
 
+[node name="ColorRect" type="ColorRect" parent="ParallaxBackground/Layer4_Jalan/segmen15" unique_id=209097497]
+show_behind_parent = true
+offset_left = 479.0
+offset_top = 0.5
+offset_right = 1865.0
+offset_bottom = 40.5
+color = Color(0.011764706, 0.08627451, 0.32941177, 1)
+
 [node name="segmen16" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=1610725545]
 position = Vector2(28800, -11.5)
 texture = ExtResource("1_2n7ac")
@@ -618,6 +624,14 @@ centered = false
 position = Vector2(36480, -11.5)
 texture = ExtResource("18_pc36r")
 centered = false
+
+[node name="ColorRect" type="ColorRect" parent="ParallaxBackground/Layer4_Jalan/segmen20" unique_id=1330023116]
+show_behind_parent = true
+offset_left = 340.0
+offset_top = -7.5
+offset_right = 1868.0
+offset_bottom = 73.5
+color = Color(0.007843138, 0.08627451, 0.32941177, 1)
 
 [node name="segmen21" type="Sprite2D" parent="ParallaxBackground/Layer4_Jalan" unique_id=881470080]
 position = Vector2(38400, -11.5)
@@ -689,3 +703,33 @@ position = Vector2(-2164, -69)
 
 [node name="CutsceneIntro" parent="." unique_id=1482650492 instance=ExtResource("36_pc36r")]
 video_stream = ExtResource("37_a5pj6")
+
+[node name="Polri—Pixel2d" type="Sprite2D" parent="." unique_id=1870656172]
+position = Vector2(47614, 43.999992)
+scale = Vector2(-0.41174954, 0.4358347)
+texture = ExtResource("39_enmlp")
+
+[node name="Polri—Pixel2d2" type="Sprite2D" parent="." unique_id=58771262]
+position = Vector2(47655, -51.999992)
+scale = Vector2(-0.41174954, 0.4358347)
+texture = ExtResource("39_enmlp")
+
+[node name="Polri—Pixel2d3" type="Sprite2D" parent="." unique_id=668552535]
+position = Vector2(47417, -54)
+scale = Vector2(-0.41174954, 0.4358347)
+texture = ExtResource("39_enmlp")
+
+[node name="Warga—Pixel2d" type="Sprite2D" parent="." unique_id=142059412]
+position = Vector2(47666, 44.000004)
+scale = Vector2(-0.39652088, 0.43100095)
+texture = ExtResource("40_fq5rp")
+
+[node name="Warga—Pixel2d2" type="Sprite2D" parent="." unique_id=1264633209]
+position = Vector2(47704, -49.99999)
+scale = Vector2(-0.39652088, 0.43100095)
+texture = ExtResource("40_fq5rp")
+
+[node name="Warga—Pixel2d3" type="Sprite2D" parent="." unique_id=191406651]
+position = Vector2(47721, 39.99999)
+scale = Vector2(-0.39652088, 0.43100095)
+texture = ExtResource("40_fq5rp")

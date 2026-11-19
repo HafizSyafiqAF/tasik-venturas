@@ -9,7 +9,9 @@ var daftar_begal: Array = [] # Diubah untuk menampung lebih dari 1 begal
 
 # --- PARAMETER BEGAL ---
 var jarak_begal: float = 1500.0 # Jarak awal begal di belakang motor
-var kecepatan_begal: float = 550.0 # Kecepatan lari begal
+var kecepatan_begal: float = 500.0 # Kecepatan lari begal normal
+var posisi_y_datar: float = 0.0 # Menyimpan posisi Y jalan normal
+var perlambatan_rintangan: float = 0.5 # Kecepatan jadi 50% (setengahnya) saat kena obstacle/lubang
 
 # --- PARAMETER BENSIN ---
 var bensin_maksimal : float = 100.0
@@ -22,7 +24,6 @@ var bensin_saat_ini : float = 100.0
 @export var wheelie_sensitivity: float = 5.0
 @export var stoppie_sensitivity: float = 10.0
 @export var air_rotation_speed: float = 10.0
-
 
 # --- REFERENSI NODE MOTOR ---
 @onready var roda_belakang = $RodaBelakang
@@ -45,6 +46,10 @@ func _ready() -> void:
 	
 	# Mengambil SEMUA musuh yang ada di level saat ini
 	daftar_begal = get_tree().get_nodes_in_group("musuh")
+	
+	# Catat posisi Y jalan datar dari begal pertama saat game mulai
+	if daftar_begal.size() > 0 and is_instance_valid(daftar_begal[0]):
+		posisi_y_datar = daftar_begal[0].global_position.y
 	
 	# Inisialisasi bar bensin
 	if bar_bensin != null:
@@ -84,9 +89,20 @@ func _physics_process(_delta: float) -> void:
 	# --- 3. LOGIKA KEJARAN SEMUA BEGAL ---
 	if daftar_begal.size() > 0:
 		var kecepatan_motor = linear_velocity.x
+		var kecepatan_begal_aktif = kecepatan_begal
 		
-		# Update jarak virtual (berlaku untuk begal paling depan)
-		jarak_begal += (kecepatan_motor - kecepatan_begal) * _delta
+		# Cek begal paling depan (index 0)
+		var begal_depan = daftar_begal[0]
+		if is_instance_valid(begal_depan):
+			# Hitung selisih ketinggian begal saat ini dengan jalan datar
+			var selisih_y = abs(begal_depan.global_position.y - posisi_y_datar)
+			
+			# Jika selisih ketinggian lebih dari 15 pixel (artinya sedang naik obstacle atau turun ke lubang)
+			if selisih_y > 15.0:
+				kecepatan_begal_aktif = kecepatan_begal * perlambatan_rintangan
+		
+		# Update jarak virtual (berlaku untuk begal paling depan) dengan kecepatan aktif
+		jarak_begal += (kecepatan_motor - kecepatan_begal_aktif) * _delta
 		if jarak_begal > 1500.0:
 			jarak_begal = 1500.0
 
