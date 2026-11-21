@@ -75,10 +75,15 @@ shape_centered = false
 action = "rem"
 
 [node name="BarBensin" type="TextureProgressBar" parent="." unique_id=927412291]
-offset_left = 613.0
-offset_top = 53.0
-offset_right = 1307.0
-offset_bottom = 161.0
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.049000002
+anchor_right = 0.5
+anchor_bottom = 0.049000002
+offset_left = -347.0
+offset_top = 0.07999802
+offset_right = 347.0
+offset_bottom = 108.08
 texture_under = ExtResource("5_5n1hp")
 texture_progress = ExtResource("6_eld54")
 

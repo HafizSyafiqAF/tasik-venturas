@@ -90,7 +90,7 @@ texture_normal = ExtResource("3_jix8l")
 texture_pressed = ExtResource("4_glbon")
 
 [node name="Btn_Settings" type="TextureButton" parent="Panel_Lobby" unique_id=339067832]
-layout_mode = 0
+layout_mode = 1
 offset_left = 77.0
 offset_top = 60.0
 offset_right = 377.0
@@ -99,7 +99,7 @@ texture_normal = ExtResource("5_ojb7r")
 texture_pressed = ExtResource("6_e5qqf")
 
 [node name="Btn_HowToPlay" type="TextureButton" parent="Panel_Lobby" unique_id=2014163044]
-layout_mode = 0
+layout_mode = 1
 offset_left = 1499.0
 offset_top = 60.0
 offset_right = 1846.0
