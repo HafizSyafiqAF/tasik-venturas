@@ -54,100 +54,155 @@ grow_vertical = 2
 texture = ExtResource("2_3gmym")
 
 [node name="Title_Chapter1" type="TextureRect" parent="." unique_id=1368871618]
-visible = false
-layout_mode = 0
-offset_left = 777.0
-offset_top = 200.0
-offset_right = 1138.0
-offset_bottom = 296.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.499
+anchor_top = 0.23
+anchor_right = 0.499
+anchor_bottom = 0.23
+offset_left = -181.08002
+offset_top = -48.40001
+offset_right = 179.91998
+offset_bottom = 47.59999
 texture = ExtResource("3_ca5mq")
 
 [node name="Title_Chapter2" type="TextureRect" parent="." unique_id=368229104]
 visible = false
-layout_mode = 0
-offset_left = 777.0
-offset_top = 200.0
-offset_right = 1138.0
-offset_bottom = 296.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.23
+anchor_right = 0.5
+anchor_bottom = 0.23
+offset_left = -183.0
+offset_top = -48.40001
+offset_right = 178.0
+offset_bottom = 47.59999
 texture = ExtResource("4_2misd")
 
 [node name="Title_Chapter3" type="TextureRect" parent="." unique_id=551517616]
-layout_mode = 0
-offset_left = 777.0
-offset_top = 200.0
-offset_right = 1138.0
-offset_bottom = 296.0
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.23
+anchor_right = 0.5
+anchor_bottom = 0.23
+offset_left = -183.0
+offset_top = -48.40001
+offset_right = 178.0
+offset_bottom = 47.59999
 texture = ExtResource("5_u3ss3")
 
 [node name="Raka" type="TextureRect" parent="." unique_id=2004329031]
-layout_mode = 0
-offset_left = 421.0
-offset_top = 463.5
-offset_right = 901.0
-offset_bottom = 818.5
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.344
+anchor_top = 0.59400004
+anchor_right = 0.344
+anchor_bottom = 0.59400004
+offset_left = -239.48004
+offset_top = -178.02002
+offset_right = 240.51996
+offset_bottom = 176.97998
 texture = ExtResource("6_xfovf")
 
 [node name="Time" type="TextureRect" parent="." unique_id=883807917]
-layout_mode = 0
-offset_left = 1141.0
-offset_top = 427.0
-offset_right = 1296.0
-offset_bottom = 477.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.63500005
+anchor_top = 0.41900003
+anchor_right = 0.63500005
+anchor_bottom = 0.41900003
+offset_left = -78.20007
+offset_top = -25.52002
+offset_right = 76.79993
+offset_bottom = 24.47998
 texture = ExtResource("7_23752")
 
 [node name="BegalDistance" type="TextureRect" parent="." unique_id=1441305841]
-layout_mode = 0
-offset_left = 936.0
-offset_top = 602.0
-offset_right = 1499.0
-offset_bottom = 652.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.634
+anchor_top = 0.58100003
+anchor_right = 0.634
+anchor_bottom = 0.58100003
+offset_left = -281.28003
+offset_top = -25.480042
+offset_right = 281.71997
+offset_bottom = 24.519958
 texture = ExtResource("8_nuvx1")
 
 [node name="Btn_MainMenu" type="TextureButton" parent="." unique_id=1021548995]
-layout_mode = 0
-offset_left = 936.0
-offset_top = 772.0
-offset_right = 1142.0
-offset_bottom = 858.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.45400003
+anchor_top = 0.75500005
+anchor_right = 0.45400003
+anchor_bottom = 0.75500005
+offset_left = 8.319946
+offset_top = -43.400085
+offset_right = 214.31995
+offset_bottom = 42.599915
 texture_normal = ExtResource("9_kwcc7")
 texture_pressed = ExtResource("10_q17p6")
 
 [node name="Btn_Restart3" type="TextureButton" parent="." unique_id=1016264771]
-layout_mode = 0
-offset_left = 1176.0
-offset_top = 772.0
-offset_right = 1350.0
-offset_bottom = 858.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.587
+anchor_top = 0.75500005
+anchor_right = 0.587
+anchor_bottom = 0.75500005
+offset_left = -22.04004
+offset_top = -43.400085
+offset_right = 151.95996
+offset_bottom = 42.599915
 texture_normal = ExtResource("11_lsb00")
 texture_pressed = ExtResource("12_xbyel")
 
 [node name="Btn_Next" type="TextureButton" parent="." unique_id=849783155]
-layout_mode = 0
-offset_left = 1384.0
-offset_top = 772.0
-offset_right = 1502.0
-offset_bottom = 858.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.75200003
+anchor_top = 0.75500005
+anchor_right = 0.75200003
+anchor_bottom = 0.75500005
+offset_left = -146.84009
+offset_top = -43.400085
+offset_right = -28.840088
+offset_bottom = 42.599915
 texture_normal = ExtResource("13_vb4hv")
 texture_pressed = ExtResource("14_mgujt")
 texture_disabled = ExtResource("16_kwcc7")
 
 [node name="Label_Time" type="Label" parent="." unique_id=627200528]
-layout_mode = 0
-offset_left = 1163.0
-offset_top = 493.0
-offset_right = 1287.0
-offset_bottom = 557.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.638
+anchor_top = 0.48600003
+anchor_right = 0.638
+anchor_bottom = 0.48600003
+offset_left = -61.95996
+offset_top = -31.880005
+offset_right = 62.04004
+offset_bottom = 32.119995
 theme_override_colors/font_color = Color(0.9882353, 0.45490196, 0.27058825, 1)
 theme_override_fonts/font = ExtResource("15_23752")
 theme_override_font_sizes/font_size = 48
 text = "00:25"
 
 [node name="Label_BegalDistance" type="Label" parent="." unique_id=2004860173]
-layout_mode = 0
-offset_left = 1145.0
-offset_top = 660.0
-offset_right = 1301.0
-offset_bottom = 724.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.637
+anchor_top = 0.64100003
+anchor_right = 0.637
+anchor_bottom = 0.64100003
+offset_left = -78.04004
+offset_top = -32.28003
+offset_right = 77.95996
+offset_bottom = 31.71997
 theme_override_colors/font_color = Color(0.9882353, 0.45490196, 0.27058825, 1)
 theme_override_fonts/font = ExtResource("15_23752")
 theme_override_font_sizes/font_size = 48

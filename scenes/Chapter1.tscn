@@ -30,7 +30,7 @@
 [ext_resource type="PackedScene" uid="uid://c2718hepwvk6f" path="res://GarisFinish.tscn" id="28_ru3fw"]
 [ext_resource type="PackedScene" uid="uid://cnxagrxv7wcaj" path="res://assets/Video/cutscene_intro.tscn" id="30_5e7c2"]
 [ext_resource type="AudioStream" uid="uid://baknicoivlopk" path="res://assets/Sound/Game Theme/Game_Theme 1.mp3" id="31_8bl2g"]
-[ext_resource type="VideoStream" uid="uid://cm4m3te40twux" path="res://assets/Video/Cp 1.ogv" id="31_raiqs"]
+[ext_resource type="VideoStream" uid="uid://b2yem6shqfesq" path="res://Cp-1.ogv" id="31_sirbm"]
 [ext_resource type="Texture2D" uid="uid://bgi15wg3tdbsl" path="res://assets/sprites/Asset/characters/NPC/TNI — Pixel 2D.png" id="32_sirbm"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pq8s5"]
@@ -617,40 +617,40 @@ bus = &"Music"
 parameters/looping = true
 
 [node name="CutsceneIntro" parent="." unique_id=1482650492 instance=ExtResource("30_5e7c2")]
-video_stream = ExtResource("31_raiqs")
+video_stream = ExtResource("31_sirbm")
 
-[node name="Tni—Pixel2d" type="Sprite2D" parent="." unique_id=1744323210]
+[node name="TNI-01" type="Sprite2D" parent="." unique_id=1744323210]
 position = Vector2(38265.43, 19.655182)
 scale = Vector2(-0.61465114, 0.8087516)
 texture = ExtResource("32_sirbm")
 
-[node name="Tni—Pixel2d2" type="Sprite2D" parent="." unique_id=490041351]
+[node name="TNI-02" type="Sprite2D" parent="." unique_id=490041351]
 position = Vector2(37736.715, -79.77234)
 scale = Vector2(-0.6001246, 0.78963774)
 texture = ExtResource("32_sirbm")
 
-[node name="Tni—Pixel2d7" type="Sprite2D" parent="." unique_id=1950637914]
+[node name="TNI-03" type="Sprite2D" parent="." unique_id=1950637914]
 position = Vector2(37698.004, 13.999992)
 scale = Vector2(-0.6001246, 0.78963774)
 texture = ExtResource("32_sirbm")
 
-[node name="Tni—Pixel2d3" type="Sprite2D" parent="." unique_id=1083241152]
+[node name="TNI-04" type="Sprite2D" parent="." unique_id=1083241152]
 position = Vector2(38173.004, -77)
 scale = Vector2(-0.6001246, 0.78963774)
 texture = ExtResource("32_sirbm")
 
-[node name="Tni—Pixel2d6" type="Sprite2D" parent="." unique_id=1146235644]
+[node name="TNI-05" type="Sprite2D" parent="." unique_id=1146235644]
 position = Vector2(38172.004, -2.0000076)
 rotation = 3.1415927
 scale = Vector2(0.6146511, -0.8087516)
 texture = ExtResource("32_sirbm")
 
-[node name="Tni—Pixel2d4" type="Sprite2D" parent="." unique_id=227443926]
+[node name="TNI-06" type="Sprite2D" parent="." unique_id=227443926]
 position = Vector2(38330.004, -83)
 scale = Vector2(-0.6001246, 0.78963774)
 texture = ExtResource("32_sirbm")
 
-[node name="Tni—Pixel2d5" type="Sprite2D" parent="." unique_id=491661876]
+[node name="TNI-07" type="Sprite2D" parent="." unique_id=491661876]
 position = Vector2(38358.004, 10.999985)
 scale = Vector2(-0.6001246, 0.78963774)
 texture = ExtResource("32_sirbm")

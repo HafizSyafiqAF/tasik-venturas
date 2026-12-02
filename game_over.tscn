@@ -47,53 +47,83 @@ grow_vertical = 2
 texture = ExtResource("2_dd2jf")
 
 [node name="Title_GameOver" type="TextureRect" parent="." unique_id=1800687795]
-layout_mode = 0
-offset_left = 773.0
-offset_top = 220.0
-offset_right = 1146.0
-offset_bottom = 273.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.22800002
+anchor_right = 0.5
+anchor_bottom = 0.22800002
+offset_left = -187.0
+offset_top = -26.24002
+offset_right = 186.0
+offset_bottom = 26.75998
 texture = ExtResource("3_ku74v")
 
 [node name="Raka" type="TextureRect" parent="." unique_id=16343105]
-layout_mode = 0
-offset_left = 421.0
-offset_top = 463.5
-offset_right = 901.0
-offset_bottom = 818.5
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.344
+anchor_top = 0.59400004
+anchor_right = 0.344
+anchor_bottom = 0.59400004
+offset_left = -239.48004
+offset_top = -178.02002
+offset_right = 240.51996
+offset_bottom = 176.97998
 texture = ExtResource("4_nm4t2")
 
 [node name="Time" type="TextureRect" parent="." unique_id=1993179920]
-layout_mode = 0
-offset_left = 1114.0
-offset_top = 564.0
-offset_right = 1269.0
-offset_bottom = 614.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.619
+anchor_top = 0.545
+anchor_right = 0.619
+anchor_bottom = 0.545
+offset_left = -74.47998
+offset_top = -24.600037
+offset_right = 80.52002
+offset_bottom = 25.399963
 texture = ExtResource("5_745m4")
 
 [node name="Btn_MainMenu" type="TextureButton" parent="." unique_id=432905815]
-layout_mode = 0
-offset_left = 982.0
-offset_top = 772.0
-offset_right = 1188.0
-offset_bottom = 858.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.565
+anchor_top = 0.758
+anchor_right = 0.565
+anchor_bottom = 0.758
+offset_left = -102.80005
+offset_top = -46.640015
+offset_right = 103.19995
+offset_bottom = 39.359985
 texture_normal = ExtResource("6_kjrwi")
 texture_pressed = ExtResource("7_olga5")
 
 [node name="Btn_Restart3" type="TextureButton" parent="." unique_id=1030778142]
-layout_mode = 0
-offset_left = 1222.0
-offset_top = 772.0
-offset_right = 1396.0
-offset_bottom = 858.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.68200004
+anchor_top = 0.75500005
+anchor_right = 0.68200004
+anchor_bottom = 0.75500005
+offset_left = -87.44006
+offset_top = -43.400085
+offset_right = 86.55994
+offset_bottom = 42.599915
 texture_normal = ExtResource("8_13ri0")
 texture_pressed = ExtResource("9_lmfuw")
 
 [node name="Label_Time" type="Label" parent="." unique_id=869115059]
-layout_mode = 0
-offset_left = 1138.0
-offset_top = 636.0
-offset_right = 1262.0
-offset_bottom = 700.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.625
+anchor_top = 0.619
+anchor_right = 0.625
+anchor_bottom = 0.619
+offset_left = -62.0
+offset_top = -32.52002
+offset_right = 62.0
+offset_bottom = 31.47998
 theme_override_colors/font_color = Color(0.9882353, 0.45490196, 0.27058825, 1)
 theme_override_fonts/font = ExtResource("10_k7c8f")
 theme_override_font_sizes/font_size = 48
@@ -101,11 +131,16 @@ text = "00:25"
 horizontal_alignment = 1
 
 [node name="Label_KALAH" type="Label" parent="." unique_id=102222209]
-layout_mode = 0
-offset_left = 982.0
-offset_top = 445.0
-offset_right = 1434.0
-offset_bottom = 509.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.629
+anchor_top = 0.44200003
+anchor_right = 0.629
+anchor_bottom = 0.44200003
+offset_left = -225.68005
+offset_top = -32.360046
+offset_right = 226.31995
+offset_bottom = 31.639954
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_constants/line_spacing = 3
 theme_override_constants/paragraph_spacing = 0

@@ -13,6 +13,7 @@ config_version=5
 config/name="TasikVenturas"
 run/main_scene="uid://behyy0x7dofg4"
 config/features=PackedStringArray("4.7", "Mobile")
+boot_splash/show_image=false
 
 [audio]
 

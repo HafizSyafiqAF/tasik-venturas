@@ -56,18 +56,40 @@ theme_override_font_sizes/font_size = 40
 text = "2000 M"
 metadata/_edit_use_anchors_ = true
 
-[node name="Btn_Gas" type="TouchScreenButton" parent="." unique_id=1828172449]
+[node name="WadahGas" type="Control" parent="." unique_id=362028902]
+layout_mode = 3
+anchor_left = 0.767
+anchor_top = 0.827
+anchor_right = 0.767
+anchor_bottom = 0.827
+offset_left = -85.640015
+offset_top = -93.160034
+offset_right = 86.359985
+offset_bottom = 98.839966
+
+[node name="Btn_Gas" type="TouchScreenButton" parent="WadahGas" unique_id=1828172449]
 process_mode = 1
-position = Vector2(1387.0001, 800)
+position = Vector2(0.00012207031, 0)
 scale = Vector2(0.909, 0.784)
 texture_normal = ExtResource("1_0i1j5")
 texture_pressed = ExtResource("2_mphia")
 shape_centered = false
 action = "gas"
 
-[node name="Btn_Rem" type="TouchScreenButton" parent="." unique_id=1272095381]
+[node name="WadahRem" type="Control" parent="." unique_id=698472356]
+layout_mode = 3
+anchor_left = 0.23600002
+anchor_top = 0.83000004
+anchor_right = 0.23600002
+anchor_bottom = 0.83000004
+offset_left = -85.120026
+offset_top = -95.400024
+offset_right = 86.879974
+offset_bottom = 95.599976
+
+[node name="Btn_Rem" type="TouchScreenButton" parent="WadahRem" unique_id=1272095381]
 process_mode = 1
-position = Vector2(368, 800)
+position = Vector2(0, -1)
 scale = Vector2(0.909, 0.784)
 texture_normal = ExtResource("3_0m4u7")
 texture_pressed = ExtResource("4_apjy4")
@@ -88,24 +110,48 @@ texture_under = ExtResource("5_5n1hp")
 texture_progress = ExtResource("6_eld54")
 
 [node name="Speedometer" type="TextureRect" parent="." unique_id=2081854972]
-offset_left = 812.0
-offset_top = 801.0
-offset_right = 1324.0
-offset_bottom = 1313.0
+anchors_preset = -1
+anchor_left = 0.503
+anchor_top = 0.87600005
+anchor_right = 0.503
+anchor_bottom = 0.87600005
+offset_left = -153.76001
+offset_top = -145.08008
+offset_right = 358.24
+offset_bottom = 366.91992
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("7_3swnk")
 
 [node name="Jarum" type="TextureRect" parent="Speedometer" unique_id=978806875]
-layout_mode = 0
-offset_top = 75.0
-offset_right = 512.0
-offset_bottom = 587.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.47200003
+anchor_right = 0.5
+anchor_bottom = 0.47200003
+offset_left = -256.0
+offset_top = -241.66402
+offset_right = 256.0
+offset_bottom = 270.336
+grow_horizontal = 2
+grow_vertical = 0
 pivot_offset = Vector2(257, 232.56)
 texture = ExtResource("8_qkknv")
 
-[node name="Btn_Pause" type="TouchScreenButton" parent="." unique_id=1762584504]
+[node name="WadahPause" type="Control" parent="." unique_id=806916527]
+layout_mode = 3
+anchor_left = 0.933
+anchor_top = 0.089
+anchor_right = 0.933
+anchor_bottom = 0.089
+offset_left = -41.360107
+offset_top = -43.120003
+offset_right = 41.639893
+offset_bottom = 43.879997
+
+[node name="Btn_Pause" type="TouchScreenButton" parent="WadahPause" unique_id=1762584504]
 process_mode = 1
-position = Vector2(1744, 50)
+position = Vector2(-6, -3)
 texture_normal = ExtResource("9_uxdf7")
 texture_pressed = ExtResource("9_uxdf7")
 
@@ -128,4 +174,4 @@ visible = false
 offset_top = 2.0
 offset_bottom = 2.0
 
-[connection signal="pressed" from="Btn_Pause" to="." method="_on_btn_pause_pressed"]
+[connection signal="pressed" from="WadahPause/Btn_Pause" to="." method="_on_btn_pause_pressed"]

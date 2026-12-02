@@ -37,7 +37,7 @@
 [ext_resource type="PackedScene" uid="uid://dpwhdn6pyvyin" path="res://BegalBerdua.tscn" id="35_pc36r"]
 [ext_resource type="AudioStream" uid="uid://baknicoivlopk" path="res://assets/Sound/Game Theme/Game_Theme 1.mp3" id="35_t76r5"]
 [ext_resource type="PackedScene" uid="uid://cnxagrxv7wcaj" path="res://assets/Video/cutscene_intro.tscn" id="36_pc36r"]
-[ext_resource type="VideoStream" uid="uid://cr4da38c3ieyl" path="res://assets/Video/Cp 2.ogv" id="37_a5pj6"]
+[ext_resource type="VideoStream" uid="uid://q6u44ya2y6mu" path="res://Cp-2.ogv" id="38_enmlp"]
 [ext_resource type="Texture2D" uid="uid://byswivct2d8tm" path="res://assets/sprites/Asset/characters/NPC/Polri — Pixel 2D.png" id="39_enmlp"]
 [ext_resource type="Texture2D" uid="uid://dmnr2d35xbmyk" path="res://assets/sprites/Asset/characters/NPC/Warga — Pixel 2D.png" id="40_fq5rp"]
 
@@ -702,34 +702,34 @@ parameters/looping = true
 position = Vector2(-2164, -69)
 
 [node name="CutsceneIntro" parent="." unique_id=1482650492 instance=ExtResource("36_pc36r")]
-video_stream = ExtResource("37_a5pj6")
+video_stream = ExtResource("38_enmlp")
 
-[node name="Polri—Pixel2d" type="Sprite2D" parent="." unique_id=1870656172]
+[node name="Polri-01" type="Sprite2D" parent="." unique_id=1870656172]
 position = Vector2(47614, 43.999992)
 scale = Vector2(-0.41174954, 0.4358347)
 texture = ExtResource("39_enmlp")
 
-[node name="Polri—Pixel2d2" type="Sprite2D" parent="." unique_id=58771262]
+[node name="Polri-02" type="Sprite2D" parent="." unique_id=58771262]
 position = Vector2(47655, -51.999992)
 scale = Vector2(-0.41174954, 0.4358347)
 texture = ExtResource("39_enmlp")
 
-[node name="Polri—Pixel2d3" type="Sprite2D" parent="." unique_id=668552535]
+[node name="Polri-03" type="Sprite2D" parent="." unique_id=668552535]
 position = Vector2(47417, -54)
 scale = Vector2(-0.41174954, 0.4358347)
 texture = ExtResource("39_enmlp")
 
-[node name="Warga—Pixel2d" type="Sprite2D" parent="." unique_id=142059412]
+[node name="Warga-01" type="Sprite2D" parent="." unique_id=142059412]
 position = Vector2(47666, 44.000004)
 scale = Vector2(-0.39652088, 0.43100095)
 texture = ExtResource("40_fq5rp")
 
-[node name="Warga—Pixel2d2" type="Sprite2D" parent="." unique_id=1264633209]
+[node name="Warga-02" type="Sprite2D" parent="." unique_id=1264633209]
 position = Vector2(47704, -49.99999)
 scale = Vector2(-0.39652088, 0.43100095)
 texture = ExtResource("40_fq5rp")
 
-[node name="Warga—Pixel2d3" type="Sprite2D" parent="." unique_id=191406651]
+[node name="Warga-03" type="Sprite2D" parent="." unique_id=191406651]
 position = Vector2(47721, 39.99999)
 scale = Vector2(-0.39652088, 0.43100095)
 texture = ExtResource("40_fq5rp")

@@ -88,38 +88,58 @@ offset_bottom = 137.0
 texture = ExtResource("2_g7dbl")
 
 [node name="Btn_Resume" type="TextureButton" parent="Popup_Paused" unique_id=1954770676]
-layout_mode = 0
-offset_left = 533.5
-offset_top = 294.0
-offset_right = 677.5
-offset_bottom = 334.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.38900003
+anchor_right = 0.5
+anchor_bottom = 0.38900003
+offset_left = -72.5
+offset_top = -20.312012
+offset_right = 71.5
+offset_bottom = 19.687988
 texture_normal = ExtResource("3_lv42l")
 texture_pressed = ExtResource("4_ub45p")
 
 [node name="Btn_Restart" type="TextureButton" parent="Popup_Paused" unique_id=311050545]
-layout_mode = 0
-offset_left = 523.0
-offset_top = 394.0
-offset_right = 688.0
-offset_bottom = 434.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.512
+anchor_right = 0.5
+anchor_bottom = 0.512
+offset_left = -83.0
+offset_top = -19.696014
+offset_right = 82.0
+offset_bottom = 20.303986
 texture_normal = ExtResource("5_42xcf")
 texture_pressed = ExtResource("6_1meuf")
 
 [node name="Btn_Settings2" type="TextureButton" parent="Popup_Paused" unique_id=898145333]
-layout_mode = 0
-offset_left = 511.0
-offset_top = 494.0
-offset_right = 700.0
-offset_bottom = 534.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.63600004
+anchor_right = 0.5
+anchor_bottom = 0.63600004
+offset_left = -95.0
+offset_top = -19.888
+offset_right = 94.0
+offset_bottom = 20.112
 texture_normal = ExtResource("7_0q2ao")
 texture_pressed = ExtResource("8_oasv2")
 
 [node name="Btn_MainMenu" type="TextureButton" parent="Popup_Paused" unique_id=1205579387]
-layout_mode = 0
-offset_left = 504.0
-offset_top = 616.0
-offset_right = 710.0
-offset_bottom = 702.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.81600004
+anchor_right = 0.5
+anchor_bottom = 0.81600004
+offset_left = -102.0
+offset_top = -43.328064
+offset_right = 104.0
+offset_bottom = 42.671936
 texture_normal = ExtResource("10_jpy7o")
 texture_pressed = ExtResource("11_dhsdr")
 
@@ -140,38 +160,58 @@ grow_vertical = 2
 texture = ExtResource("1_a32ks")
 
 [node name="Btn_Close" type="TextureButton" parent="Popup_Settings" unique_id=1920721678]
-layout_mode = 0
-offset_left = 170.0
-offset_top = 68.0
-offset_right = 250.0
-offset_bottom = 148.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.17300001
+anchor_top = 0.134
+anchor_right = 0.17300001
+anchor_bottom = 0.134
+offset_left = -39.67601
+offset_top = -40.272003
+offset_right = 40.32399
+offset_bottom = 39.727997
 texture_normal = ExtResource("11_jpy7o")
 texture_pressed = ExtResource("12_dhsdr")
 
 [node name="Title_Settings" type="TextureRect" parent="Popup_Settings" unique_id=80973321]
-layout_mode = 0
-offset_left = 456.0
-offset_top = 83.0
-offset_right = 755.0
-offset_bottom = 133.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.134
+anchor_right = 0.5
+anchor_bottom = 0.134
+offset_left = -150.0
+offset_top = -25.272003
+offset_right = 149.0
+offset_bottom = 24.727997
 texture = ExtResource("13_do3q5")
 
 [node name="Music" type="TextureRect" parent="Popup_Settings" unique_id=765999719]
-layout_mode = 0
-offset_left = 137.0
-offset_top = 244.0
-offset_right = 1111.0
-offset_bottom = 294.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.51500005
+anchor_top = 0.333
+anchor_right = 0.51500005
+anchor_bottom = 0.333
+offset_left = -487.18005
+offset_top = -25.063995
+offset_right = 486.81995
+offset_bottom = 24.936005
 texture = ExtResource("14_yx0aj")
 
 [node name="Slider_Music" type="HSlider" parent="Popup_Settings" unique_id=2097880156]
 custom_minimum_size = Vector2(900, 0)
 custom_maximum_size = Vector2(900, -1)
-layout_mode = 0
-offset_left = 174.0
-offset_top = 306.0
-offset_right = 1074.0
-offset_bottom = 340.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.51500005
+anchor_top = 0.4
+anchor_right = 0.51500005
+anchor_bottom = 0.4
+offset_left = -450.18005
+offset_top = -17.200012
+offset_right = 449.81995
+offset_bottom = 16.799988
 theme_override_icons/grabber = ExtResource("15_0cee4")
 theme_override_icons/grabber_highlight = ExtResource("15_0cee4")
 theme_override_styles/slider = SubResource("StyleBoxFlat_2aoyq")
@@ -180,21 +220,31 @@ theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_0uddq")
 value = 50.0
 
 [node name="SFX" type="TextureRect" parent="Popup_Settings" unique_id=2030903148]
-layout_mode = 0
-offset_left = 137.0
-offset_top = 371.0
-offset_right = 1111.0
-offset_bottom = 421.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.51500005
+anchor_top = 0.49
+anchor_right = 0.51500005
+anchor_bottom = 0.49
+offset_left = -487.18005
+offset_top = -24.920013
+offset_right = 486.81995
+offset_bottom = 25.079987
 texture = ExtResource("16_q77ma")
 
 [node name="Slider_SFX" type="HSlider" parent="Popup_Settings" unique_id=226856665]
 custom_minimum_size = Vector2(900, 0)
 custom_maximum_size = Vector2(900, -1)
-layout_mode = 0
-offset_left = 174.0
-offset_top = 441.0
-offset_right = 1074.0
-offset_bottom = 475.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.51500005
+anchor_top = 0.56700003
+anchor_right = 0.51500005
+anchor_bottom = 0.56700003
+offset_left = -450.18005
+offset_top = -17.136017
+offset_right = 449.81995
+offset_bottom = 16.863983
 theme_override_icons/grabber = ExtResource("15_0cee4")
 theme_override_icons/grabber_highlight = ExtResource("15_0cee4")
 theme_override_styles/slider = SubResource("StyleBoxFlat_2aoyq")
@@ -203,11 +253,16 @@ theme_override_styles/grabber_area_highlight = SubResource("StyleBoxFlat_0uddq")
 value = 50.0
 
 [node name="Credits" type="TextureRect" parent="Popup_Settings" unique_id=2064447589]
-layout_mode = 0
-offset_left = 137.0
-offset_top = 498.0
-offset_right = 1111.0
-offset_bottom = 753.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.51500005
+anchor_top = 0.77400005
+anchor_right = 0.51500005
+anchor_bottom = 0.77400005
+offset_left = -487.18005
+offset_top = -127.39203
+offset_right = 486.81995
+offset_bottom = 127.60797
 texture = ExtResource("17_jpy7o")
 
 [node name="Popup_MainMenu" type="TextureRect" parent="." unique_id=908045011]
@@ -227,36 +282,56 @@ grow_vertical = 2
 texture = ExtResource("1_a32ks")
 
 [node name="Title_MainMenu" type="TextureRect" parent="Popup_MainMenu" unique_id=1961248292]
-layout_mode = 0
-offset_left = 445.0
-offset_top = 80.0
-offset_right = 766.0
-offset_bottom = 139.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.136
+anchor_right = 0.5
+anchor_bottom = 0.136
+offset_left = -161.0
+offset_top = -29.888008
+offset_right = 160.0
+offset_bottom = 29.111992
 texture = ExtResource("19_dhsdr")
 
 [node name="MainMenuConfirm" type="TextureRect" parent="Popup_MainMenu" unique_id=1097196453]
-layout_mode = 0
-offset_left = 283.5
-offset_top = 374.0
-offset_right = 925.5
-offset_bottom = 449.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.499
+anchor_top = 0.509
+anchor_right = 0.499
+anchor_bottom = 0.509
+offset_left = -321.28802
+offset_top = -37.272003
+offset_right = 320.71198
+offset_bottom = 37.727997
 texture = ExtResource("19_jpy7o")
 
 [node name="Btn_MainMenuYes" type="TextureButton" parent="Popup_MainMenu" unique_id=1181361350]
-layout_mode = 0
-offset_left = 391.0
-offset_top = 535.5
-offset_right = 484.0
-offset_bottom = 610.5
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.36100003
+anchor_top = 0.70900005
+anchor_right = 0.36100003
+anchor_bottom = 0.70900005
+offset_left = -46.532043
+offset_top = -37.37207
+offset_right = 46.467957
+offset_bottom = 37.62793
 texture_normal = ExtResource("20_g8p0d")
 texture_pressed = ExtResource("21_fgo16")
 
 [node name="Btn_MainMenuNo" type="TextureButton" parent="Popup_MainMenu" unique_id=1650945250]
-layout_mode = 0
-offset_left = 731.0
-offset_top = 535.5
-offset_right = 824.0
-offset_bottom = 610.5
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.642
+anchor_top = 0.70900005
+anchor_right = 0.642
+anchor_bottom = 0.70900005
+offset_left = -47.104004
+offset_top = -37.37207
+offset_right = 45.895996
+offset_bottom = 37.62793
 texture_normal = ExtResource("22_gb0yf")
 texture_pressed = ExtResource("23_cyhcl")
 
@@ -285,28 +360,43 @@ offset_bottom = 133.0
 texture = ExtResource("24_jpy7o")
 
 [node name="RestartConfirm" type="TextureRect" parent="Popup_Restart" unique_id=1362454838]
-layout_mode = 0
-offset_left = 224.0
-offset_top = 347.0
-offset_right = 985.0
-offset_bottom = 431.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.499
+anchor_top = 0.48100004
+anchor_right = 0.499
+anchor_bottom = 0.48100004
+offset_left = -380.78802
+offset_top = -41.64804
+offset_right = 380.21198
+offset_bottom = 42.35196
 texture = ExtResource("25_dhsdr")
 
 [node name="Btn_Restart2" type="TextureButton" parent="Popup_Restart" unique_id=897245045]
-layout_mode = 0
-offset_left = 316.5
-offset_top = 543.0
-offset_right = 459.5
-offset_bottom = 618.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.319
+anchor_top = 0.71800005
+anchor_right = 0.319
+anchor_bottom = 0.71800005
+offset_left = -70.12802
+offset_top = -37.144043
+offset_right = 72.87198
+offset_bottom = 37.855957
 texture_normal = ExtResource("26_wpuol")
 texture_pressed = ExtResource("27_g8p0d")
 
 [node name="Btn_Cancel" type="TextureButton" parent="Popup_Restart" unique_id=2069959944]
-layout_mode = 0
-offset_left = 756.5
-offset_top = 543.0
-offset_right = 899.5
-offset_bottom = 618.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.683
+anchor_top = 0.71800005
+anchor_right = 0.683
+anchor_bottom = 0.71800005
+offset_left = -71.29602
+offset_top = -37.144043
+offset_right = 71.70398
+offset_bottom = 37.855957
 texture_normal = ExtResource("28_fgo16")
 texture_pressed = ExtResource("29_gb0yf")
 
